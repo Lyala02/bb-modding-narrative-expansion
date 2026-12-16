@@ -1,0 +1,45 @@
+{
+  "schema_version": 2,
+  "template": "road_company",
+  "id": "event.ne_rival_account",
+  "state_prefix": "NE0115.Rival.rival_account",
+  "title": "Before the News Goes Round",
+  "image": "gfx/ui/events/ne_081_new_banner.png",
+  "weight": 2,
+  "text": "The man from %living_company% has folded the report to one line. He points to %player_company%, then %destroyed_company%, and looks from the page to your banner.\n\n\"Yours?\"\n\n%witness% asks who wants to know.\n\n\"The idiots behind me. They made me read it. Now every man who has never seen either company knows how the fight must have gone.\"\n\nHe glances towards their fire. A voice calls for him to ask about the charge. Another calls back that there was no charge. The reader lifts a hand without turning.\n\n\"One says numbers. One says better ground. One says a captain can see a rout coming by the birds. I would like to return with something that makes at least two of them shut up.\"\n\nHe asks whether the names are right and whether you will tell him the story. The report bends where he is gripping it. He has been sent to borrow your certainty and appears to be discovering that you may be short of it yourself.",
+  "schedule": {
+    "key": "rival_account",
+    "family": "company",
+    "minimum_day": 5,
+    "cooldown_days": 30,
+    "maximum_occurrences": 1
+  },
+  "setting": {
+    "terrain": "road",
+    "time": "night",
+    "minimum_roster": 2
+  },
+  "actors": [
+    {
+      "id": "witness",
+      "profile": "brother"
+    }
+  ],
+  "choices": [
+    {
+      "id": "Confirm",
+      "label": "That's our company. I'm not giving you a story.",
+      "text": "You confirm the company name and decline to give him a story. He looks disappointed until %witness% asks which of his companions has money on the birds.\n\n\"The one who never pays.\"\n\n\"Then don't lend him a victory.\"\n\nThe reader folds the page open again. Back at the fire he tells the company that he found the captain, checked the names and was refused the rest. When someone asks why he did not press you, he offers to send that man over instead. The questions become fewer."
+    },
+    {
+      "id": "Leave",
+      "label": "I'm not discussing it.",
+      "text": "You refuse to discuss it. The reader draws the report back before %witness% can return his finger to the line.\n\n\"They can have what is printed, then.\"\n\nHe goes back to the fire and calls for a man to hold the light. The first interruption earns its owner the sheet. You hear the new reader stumble over a company name, then begin insisting that everybody listen. The visitor finds himself a seat well outside the argument."
+    }
+  ],
+  "when": "RivalWhen",
+  "on_enter": "RivalPrepare",
+  "on_preflight": "RivalPreflight",
+  "on_choice": "RivalChoice",
+  "on_result": "RivalResult"
+}

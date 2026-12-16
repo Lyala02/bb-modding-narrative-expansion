@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_old_name_song",
+  "title": "The Name in the Chorus",
+  "image": "gfx/ui/events/ne_081_old_name.png",
+  "rarity": "uncommon",
+  "family": "company_outlook",
+  "tags": [
+    "camp",
+    "night",
+    "song"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 12,
+    "minimum_roster": 4,
+    "terrain": "forest",
+    "time": "night"
+  },
+  "participants": [
+    {
+      "id": "singer",
+      "query": "any",
+      "backgrounds": [
+        "background.minstrel"
+      ]
+    },
+    {
+      "id": "sellsword",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "old_name_song_opening",
+    "old_name_song_decision"
+  ],
+  "choices": [
+    {
+      "id": "stop",
+      "label": "Use his name. Find another way to sing it.",
+      "text": "{singer} stretches one note and drops another. {sellsword}'s name sits awkwardly in the line, but it fits by the second attempt.\n\nSomeone begins the old version. {singer} stops playing until the man catches up. {sellsword} picks up his cup and stays to hear the verse through.",
+      "effects": []
+    },
+    {
+      "id": "sing",
+      "label": "Keep the nickname in the song.",
+      "text": "{singer} sings the chorus as he wrote it. A few men join in. {sellsword} takes his cup to the baggage and leaves the fire to them.\n\nWhen the chorus comes around again, {singer} leaves a gap for the voices. Fewer men fill it this time. He finishes the tune himself.",
+      "effects": []
+    }
+  ],
+  "template": "old_name_song",
+  "tone": "wry",
+  "length": "short",
+  "review": {
+    "brief": "A new mocking nickname in a company chorus replaces unproved former-employer history. The captain chooses public teasing or respecting a brother's own name; no native rename or permanent social statistic is claimed.",
+    "status": "sampled",
+    "reviewer": "Codex editorial revision; independent root review pending",
+    "notes": "Complete prompt and both outcomes rewritten from the implementation candidate. Native acceptance and human taste remain unclaimed."
+  }
+}

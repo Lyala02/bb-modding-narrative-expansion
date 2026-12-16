@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_written_rate",
+  "title": "The Added Line",
+  "image": "gfx/ui/events/ne_road_letter.png",
+  "rarity": "uncommon",
+  "family": "company_accounts",
+  "tags": [
+    "camp",
+    "night",
+    "pay"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 18,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "night"
+  },
+  "participants": [
+    {
+      "id": "elder",
+      "query": "oldest"
+    },
+    {
+      "id": "recruit",
+      "query": "any",
+      "maximum_service": 15
+    }
+  ],
+  "text": [
+    "written_rate_opening",
+    "written_rate_decision"
+  ],
+  "choices": [
+    {
+      "id": "square",
+      "label": "Honor the joining payment this once. (20 crowns)",
+      "text": "You count twenty crowns onto the notice. {recruit} takes them and folds the paper around them.\n\n{elder} draws a line through the added promise and writes \"paid\" beside it. Before giving it back, he asks {recruit} to bring any new promises to you before believing them.\n\n\"I will bring the man who makes them,\" the recruit says.",
+      "effects": [
+        {
+          "id": "lose_crowns_small"
+        }
+      ]
+    },
+    {
+      "id": "book",
+      "label": "I agreed to the book, not his added promise.",
+      "text": "You return the notice. {recruit} reads the line once more, then puts it inside his coat.\n\n{elder} shows him the agreed wages in the book. The recruit says he understands what the company will pay. He asks where the contractor is likely to be hiring next. You tell him you do not know.",
+      "effects": []
+    }
+  ],
+  "template": "written_rate",
+  "tone": "reflective",
+  "length": "standard",
+  "review": {
+    "brief": "A fixed disputed joining payment replaces the unsupported recurring-wage promise and day-count arithmetic; only the existing twenty-crown effect remains.",
+    "status": "sampled",
+    "reviewer": "Codex editorial revision; independent root review pending",
+    "notes": "Complete prompt and both outcomes rewritten from the implementation candidate. Native acceptance and human taste remain unclaimed."
+  }
+}

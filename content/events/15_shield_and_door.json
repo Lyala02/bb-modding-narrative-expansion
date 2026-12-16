@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_shield_and_door",
+  "state_prefix": "NE.060.shield_and_door",
+  "title": "The Shield and the Door",
+  "image": "gfx/ui/events/ne_shield_and_door.png",
+  "weight": 6,
+  "pack": "Techniques",
+  "text": "The practice door hits the ground for the third time. %learner% is still behind his shield, which would be more impressive if the door were an enemy rather than a piece of company baggage.\n\n\"Again,\" he says.\n\n%teacher% puts a boot against the bottom edge. The next shove sends the learner sideways. His instructor catches the shield before it takes a second piece of equipment with it.\n\n\"You are lifting the door as well. Do you mean to carry every man you fight?\"\n\n%learner% says the grip is wrong. The instructor agrees, which plainly was not the answer he wanted. He shows him where the arm should bear, then makes him push with his feet under him. This time the door moves and the learner stays upright.\n\nThere is a proper lesson in it: grip, leverage and when to put the weight through. One hundred and fifty crowns will pay for the instructor's time and the repairs. %learner% has noticed you watching. He picks the door up before you can ask what the last three attempts have cost.",
+  "conditions": [
+    {
+      "type": "Once"
+    },
+    {
+      "type": "Unpaused"
+    },
+    {
+      "type": "Travelling"
+    },
+    {
+      "type": "CompanyPresent"
+    },
+    {
+      "type": "HasActor",
+      "actor": "teacher"
+    },
+    {
+      "type": "HasActor",
+      "actor": "learner"
+    },
+    {
+      "type": "TrainingEligible",
+      "technique": "shield_drill"
+    }
+  ],
+  "actors": [
+    {
+      "id": "teacher",
+      "select": {
+        "type": "TechniqueTeacher",
+        "technique": "shield_drill"
+      }
+    },
+    {
+      "id": "learner",
+      "select": {
+        "type": "TechniqueLearner",
+        "technique": "shield_drill",
+        "primary": "teacher"
+      }
+    }
+  ],
+  "choices": [
+    {
+      "id": "Learn",
+      "outcome": "technique_learned",
+      "label": "Pay 150 crowns. Let him finish the lesson.",
+      "text": "You pay 150 crowns. %teacher% makes %learner% begin with a small push. Every time he tries to turn it into a charge, the instructor puts the same boot against the door and lets him discover the problem.\n\nBy the end, the door has moved considerably less than on the first attempt. So has the learner. Asked whether this is progress, he plants his feet and demonstrates it on the instructor, who has to take a step.\n\nShield Drill is learned: Knock Back costs three less Fatigue before ordinary cost multipliers.",
+      "close": "Back to the road.",
+      "requires": [
+        {
+          "type": "Crowns",
+          "amount": 150
+        }
+      ],
+      "effects": [
+        {
+          "type": "SpendCrowns",
+          "amount": 150
+        },
+        {
+          "type": "LearnTechnique",
+          "technique": "shield_drill"
+        }
+      ]
+    },
+    {
+      "id": "Decline",
+      "outcome": "instruction_declined",
+      "label": "End the lesson. We have miles to make.",
+      "text": "You call the men back to their packs. %learner% rubs his shoulder and asks whether the door will be marching with them.\n\n%teacher% says it has made more progress than his pupil. The learner tells him to put a pack on it, then. They carry the practice gear back together, each waiting for the other to take the heavier end.",
+      "close": "Back to the road.",
+      "requires": [],
+      "effects": []
+    }
+  ],
+  "training": "shield_drill"
+}

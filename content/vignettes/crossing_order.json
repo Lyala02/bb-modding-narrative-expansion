@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_crossing_order",
+  "title": "The Right of Way",
+  "image": "gfx/ui/events/ne_081_dry_crossing.png",
+  "rarity": "uncommon",
+  "family": "civil_boundary",
+  "tags": [
+    "wilderness",
+    "bridge",
+    "order"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 12,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "day",
+    "location": "wilderness"
+  },
+  "participants": [
+    {
+      "id": "knight",
+      "query": "any",
+      "backgrounds": [
+        "background.hedge_knight"
+      ]
+    },
+    {
+      "id": "militia",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "crossing_order_opening",
+    "crossing_order_decision"
+  ],
+  "choices": [
+    {
+      "id": "militia",
+      "label": "Wait. He was on the bridge first.",
+      "text": "You tell the drover to keep going. {militia} passes the goat back and clears a path for the rest.\n\n{knight} stands aside, one hand on his belt. The last goat stops to look at him. The drover clicks his tongue until it follows.\n\nOnce the bridge is clear, you start the company across. {knight} goes without another word.",
+      "effects": []
+    },
+    {
+      "id": "knight",
+      "label": "Help him get the goats over, then bring the company.",
+      "text": "You send {knight} around the loose goats with the drover while {militia} holds the near end clear.\n\nThe knight starts by waving them forward. When they scatter, he has to catch the drover's rope and lead them. On the far bank he hands it back stiffly.\n\nThe drover thanks him. {militia} studies the water until he has stopped smiling.",
+      "effects": []
+    }
+  ],
+  "template": "crossing_order",
+  "tone": "tense",
+  "length": "short",
+  "review": {
+    "brief": "A rank-and-right-of-way dispute with a civilian drover replaces a second weak-footbridge safety test. Both outcomes let the drover finish; the captain decides whether the knight waits or helps.",
+    "status": "sampled",
+    "reviewer": "Codex editorial revision; independent root review pending",
+    "notes": "Complete prompt and both outcomes rewritten from the implementation candidate. Native acceptance and human taste remain unclaimed."
+  }
+}

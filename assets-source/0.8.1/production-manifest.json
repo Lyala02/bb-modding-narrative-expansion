@@ -1,0 +1,232 @@
+{
+  "version": "0.8.1",
+  "kind": "pending-review",
+  "tool": "built-in image_gen",
+  "prompts_sha256": "1aa7bf24a483534ca4c7f58479fb6b9ae854eed15a55b75ba9cb44c2a75302eb",
+  "assets": [
+    {
+      "master": "assets-source/0.8.1/masters/cantor_meeting.png",
+      "master_sha256": "5f238391b82a6aa4dc59be63d7e8b4d7020bcde616c77f57445511a3799ae342",
+      "file": "mod/gfx/ui/events/ne_081_cantor_meeting.png",
+      "sha256": "4693b72212ce3bdcd43b01033a8bc254a770c9df3f46b7fcfc587f708ebbe794",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.8.1/masters/rope_meeting.png",
+      "master_sha256": "299eea4d801df15dbb9690c141db4ee71db73994800174ad38ee1e9224c4da88",
+      "file": "mod/gfx/ui/events/ne_081_rope_meeting.png",
+      "sha256": "ef8b4c7facf40b99a187e9a6eb73d33679cbbe60252f727e0b6f36b9f4ce532b",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.8.1/masters/boots_chorus.png",
+      "master_sha256": "c0e5d442a1ba5ca5e5f57ec2b88e131546789d7c7b34082023f81e9d8217283f",
+      "file": "mod/gfx/ui/events/ne_081_boots_chorus.png",
+      "sha256": "fb19b6a9e33eb2132f04c085feee6be03ace097ad9953c3356aec9a5943a2336",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.8.1/masters/unfinished_song.png",
+      "master_sha256": "d4c9f5a6cad4d7b2b532f8f34db9327c8e1174c63a8a412d09fe61aa1401cf23",
+      "file": "mod/gfx/ui/events/ne_081_unfinished_song.png",
+      "sha256": "866dbfe0148b6e2a4d45ff9cfbc480c4ce1b76cb5c92ef29627dcf11f9b459e6",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.8.1/masters/rain_needle.png",
+      "master_sha256": "5f2f6a761bed32eeb2a2e7f7cc22dfe1b25eecdaa3872146070ab701585da8ec",
+      "file": "mod/gfx/ui/events/ne_081_rain_needle.png",
+      "sha256": "0896d2db42d0955641d734cbf08baf4e1882d0de07a90c6b22d471ac68b82799",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.8.1/masters/second_bell.png",
+      "master_sha256": "23537db86de8d124905908b91ddff4f04cd6889575f983b94e46f627a17607a1",
+      "file": "mod/gfx/ui/events/ne_081_second_bell.png",
+      "sha256": "919f87c46c84a6d3c98327973006d50f7549d4bce35b33465bcd4aaee37d2351",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.8.1/masters/name_rings.png",
+      "master_sha256": "9d24442b05396ffaf5bd8180d70a277efcc2dade475b7a993b9bc2942ee8b03a",
+      "file": "mod/gfx/ui/events/ne_081_name_rings.png",
+      "sha256": "8347560a5c93b411f41f35ce08baf8504cf97b2ced52b4c39e4e3a8a70dabcff",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.8.1/masters/no_refrain.png",
+      "master_sha256": "1008982279644b3d73953072100aa13cbd7a6977e02ead31746463e1c69db8b4",
+      "file": "mod/gfx/ui/events/ne_081_no_refrain.png",
+      "sha256": "dee753b076e89d7082013a4eb140ca9bc03f3429359a230f246c2a1daa02fcc7",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.8.1/masters/old_name.png",
+      "master_sha256": "65d58488295e16637359ef1b5727993a1f9867ba5de9044a02663ffd71597168",
+      "file": "mod/gfx/ui/events/ne_081_old_name.png",
+      "sha256": "a8c71fe041351170ec7ef732cd4f9b727277518834d6a2aae8a493449fd0f03a",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.8.1/masters/crown_chorus.png",
+      "master_sha256": "6a903e434a1b3030c23127915df44f4dce7cbc34c4ee256d64b91aef7e3595fe",
+      "file": "mod/gfx/ui/events/ne_081_crown_chorus.png",
+      "sha256": "8f1f2af297a83688400d7d482608d2eb7141acab7d5e99af285036684f525243",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.8.1/masters/new_banner.png",
+      "master_sha256": "3f8fbd973e6ade473c2dd671dfa23b35e2e0e0b71433589b2f5f0635349ebff6",
+      "file": "mod/gfx/ui/events/ne_081_new_banner.png",
+      "sha256": "93302fa96df2a062bd8b070b37bad02ba621744d37d5ba5e5bdfac948502718b",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.8.1/masters/watchman_dawn.png",
+      "master_sha256": "06e62c2d4e40680e920e6ac0ac17f0db5374ff81ff2e7f3c728a6cafafb18b59",
+      "file": "mod/gfx/ui/events/ne_081_watchman_dawn.png",
+      "sha256": "3b425a5cebb7868912a9730fe62f4137e1348a316cd741161d20b5696afac2a7",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.8.1/masters/carter_room.png",
+      "master_sha256": "47e912ed2236963774f08bce243d29df0ede1bba79b612d7baa66734b6ee1c22",
+      "file": "mod/gfx/ui/events/ne_081_carter_room.png",
+      "sha256": "a87515b62310064f12ac0071f31cfa3b0d1f6575002f831240a9b908071a6522",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.8.1/masters/dry_crossing.png",
+      "master_sha256": "5e4b1be5333aa4057ab4010e16eb2f1b60d06c1087b848ce2d485c561a90f355",
+      "file": "mod/gfx/ui/events/ne_081_dry_crossing.png",
+      "sha256": "113be86f697332c1cb6331696bac31f245db96c73eadd5e955d54c0414e8fe8a",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.8.1/masters/muster_name.png",
+      "master_sha256": "3be9db4dafcaa17a370f1428f67bb3d01955719fab10e5bd5e4a0fbc3e148cc2",
+      "file": "mod/gfx/ui/events/ne_081_muster_name.png",
+      "sha256": "95e47523a5833f37d019cd9dbd2ad5b7fdfb36f316d3304b3e62002ac99817bf",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.8.1/masters/kept_bandage.png",
+      "master_sha256": "53053bf85be34addbec12f1b45a95131c8c818aedc6d9180cc8ff3676c071a67",
+      "file": "mod/gfx/ui/events/ne_081_kept_bandage.png",
+      "sha256": "78cd2f22105b0581a0cd4260b3d1a0efacf5fbe021828f7d07c317c96e4cead7",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.8.1/masters/ninth_place.png",
+      "master_sha256": "f4262045bf3890c278b02361ced9cee5ea3fa0e7bfd3e30d36ae39e93d009415",
+      "file": "mod/gfx/ui/events/ne_081_ninth_place.png",
+      "sha256": "31dc5d4ff57c69b8b2e9d7d05ee00e7d80e495016cc391448901e0e1b734de32",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.8.1/masters/extra_spoon.png",
+      "master_sha256": "81c9862f5e10edb3c83fd3ab203a9ef69e1ccc25e06d9d14f2760b2d35f53ca4",
+      "file": "mod/gfx/ui/events/ne_081_extra_spoon.png",
+      "sha256": "66e27120ad35c2a83c434771b7ebc8eb3f911d2845a3111c5dfd4c92eaca48f5",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.8.1/masters/different_pay.png",
+      "master_sha256": "60ee38d9601f6d4a3c099e1def287668e2d67cbe55df66f4743e69c654397699",
+      "file": "mod/gfx/ui/events/ne_081_different_pay.png",
+      "sha256": "99db942db7d779228231cf3a16e424b5a614e0b1f593e688dd1b2a792f728528",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.8.1/masters/hundred_days.png",
+      "master_sha256": "2587a6af1dcb921f9749377ae0c644019a75fe4dd5f914a22a19502d787aef56",
+      "file": "mod/gfx/ui/events/ne_081_hundred_days.png",
+      "sha256": "b0c5645d3f8261e8272705e7c071323edb786328d4342594b6ee0b019e14f906",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.8.1/masters/cantor_background.png",
+      "master_sha256": "0144e09985715bfb5d547eaa17c2634c356afef2e78429d8f6f0c21d22b5675a",
+      "file": "mod/gfx/ui/backgrounds/ne_company_cantor.png",
+      "sha256": "92fd246be6bd10a390edf0272aa036e7d407aaebdf87989062b64718f2f99ad4",
+      "size": [
+        56,
+        56
+      ]
+    },
+    {
+      "master": "assets-source/0.8.1/masters/ropewalker_background.png",
+      "master_sha256": "cec515eb04d1bd873f62387fdcffabac6e5a4a21afe5b4d9de5bf4f746359f7f",
+      "file": "mod/gfx/ui/backgrounds/ne_caravan_ropewalker.png",
+      "sha256": "4a557c776f3de9c13c840a535f01047a2ebb0770d11357792a2f3f83f9000c8c",
+      "size": [
+        56,
+        56
+      ]
+    }
+  ],
+  "packed": {
+    "sources": {},
+    "outputs": {}
+  }
+}

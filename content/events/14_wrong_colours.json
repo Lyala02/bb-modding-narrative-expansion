@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_wrong_colours",
+  "state_prefix": "NE.060.wrong_colours",
+  "title": "The Wrong Colours",
+  "image": "gfx/ui/events/ne_wrong_colours.png",
+  "weight": 6,
+  "pack": "Backgrounds",
+  "text": "A former levy man asks to join the company. A brother with military experience stops to inspect his faded tabard. Neither man agrees about which colours it once bore. The stranger says he stood where he was told and was sent home without pay. He offers that much of his account without asking you to believe the rest.",
+  "conditions": [
+    {
+      "type": "Once"
+    },
+    {
+      "type": "Unpaused"
+    },
+    {
+      "type": "Travelling"
+    },
+    {
+      "type": "CompanyPresent"
+    },
+    {
+      "type": "HasActor",
+      "actor": "witness"
+    },
+    {
+      "type": "BackgroundAllowed",
+      "background": "disbanded_levy"
+    }
+  ],
+  "actors": [
+    {
+      "id": "witness",
+      "select": {
+        "type": "BackgroundWitness",
+        "kind": "military"
+      }
+    }
+  ],
+  "choices": [
+    {
+      "id": "Hire",
+      "outcome": "levy_hired",
+      "label": "One hundred and ten crowns. Our pay has no colours.",
+      "text": "The man accepts the terms. Your old soldier tests his shield stance instead of his memory, and finds less to quarrel with. Eberhard joins under the name he gives you. His old lord and old allegiance remain his account alone.",
+      "close": "Back to the road.",
+      "requires": [
+        {
+          "type": "Crowns",
+          "amount": 110
+        },
+        {
+          "type": "RosterRoom"
+        }
+      ],
+      "effects": [
+        {
+          "type": "SpendCrowns",
+          "amount": 110
+        },
+        {
+          "type": "Recruit",
+          "actor": "recruit",
+          "background": "disbanded_levy",
+          "name": "Eberhard",
+          "title": "the Disbanded Levy"
+        },
+        {
+          "type": "RecruitmentRecord",
+          "actor": "recruit",
+          "text": "The company hired him after a disputed account of his levy service; his former allegiance was not established."
+        }
+      ]
+    },
+    {
+      "id": "Fare",
+      "outcome": "levy_fare_paid",
+      "label": "Ten crowns to reach home. Keep the old colours there.",
+      "text": "The stranger folds his tabard and accepts the fare. The military brother watches him leave, still unconvinced. You bought him a road home, not an explanation.",
+      "close": "Back to the road.",
+      "requires": [
+        {
+          "type": "Crowns",
+          "amount": 10
+        }
+      ],
+      "effects": [
+        {
+          "type": "SpendCrowns",
+          "amount": 10
+        }
+      ]
+    },
+    {
+      "id": "Leave",
+      "outcome": "levy_refused",
+      "label": "We have no place for him.",
+      "text": "He knots the faded cloth around his bundle and walks on. Your brother starts another explanation of the colours. You let the road interrupt him.",
+      "close": "Back to the road.",
+      "requires": [],
+      "effects": []
+    }
+  ]
+}

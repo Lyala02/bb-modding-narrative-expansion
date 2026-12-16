@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_leftover_letter",
+  "title": "The Letter He Still Has",
+  "image": "gfx/ui/events/ne_road_letter.png",
+  "rarity": "uncommon",
+  "family": "correspondence",
+  "tags": [
+    "camp",
+    "night",
+    "errand"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 14,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "night"
+  },
+  "participants": [
+    {
+      "id": "messenger",
+      "query": "any",
+      "backgrounds": [
+        "background.messenger"
+      ]
+    },
+    {
+      "id": "servant",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "leftover_letter_opening",
+    "leftover_letter_decision"
+  ],
+  "choices": [
+    {
+      "id": "walk",
+      "label": "Keep it sealed. Ask another carrier when we find one.",
+      "text": "{messenger} wraps the letter in dry cloth. {servant} copies the readable part of the address onto a scrap so it can be shown without handling the original.\n\nThe messenger checks the copy against the stain. He puts both pieces away separately. Next time he asks directions, he will have something to show.",
+      "effects": []
+    },
+    {
+      "id": "open",
+      "label": "Open it and read the full address.",
+      "text": "{messenger} breaks the seal himself. The inner heading gives the town and the recipient's trade: Brenner the cooper. The message concerns payment for barrel hoops.\n\n{servant} reads the address aloud while {messenger} writes it on the outside. He folds the letter again and leaves the broken wax visible. He will have to explain that when it is delivered.",
+      "effects": []
+    }
+  ],
+  "template": "leftover_letter",
+  "tone": "mundane",
+  "length": "short",
+  "review": {
+    "brief": "A genuinely illegible outside address makes opening a sealed old letter intelligible. Neither branch fabricates immediate map travel, half-day cost or a completed delivery.",
+    "status": "sampled",
+    "reviewer": "Codex editorial revision; independent root review pending",
+    "notes": "Complete prompt and both outcomes rewritten from the implementation candidate. Native acceptance and human taste remain unclaimed."
+  }
+}

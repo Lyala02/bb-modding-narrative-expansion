@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_grip_lesson",
+  "title": "The Grip",
+  "image": "gfx/ui/events/ne_road_fencing.png",
+  "rarity": "uncommon",
+  "family": "practice_order",
+  "tags": [
+    "camp",
+    "drill",
+    "craft"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 16,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "day"
+  },
+  "participants": [
+    {
+      "id": "master",
+      "query": "any",
+      "backgrounds": [
+        "background.swordmaster"
+      ]
+    },
+    {
+      "id": "sellsword",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "grip_lesson_opening",
+    "grip_lesson_decision"
+  ],
+  "choices": [
+    {
+      "id": "stop",
+      "label": "Leave the lesson for another time.",
+      "text": "{master} lowers his blade. {sellsword} rolls his shoulder and starts putting the practice gear away.\n\nThe swordmaster shows the thumb position on his own hand once more. {sellsword} glances at it, then closes his fist and carries the blades back to the baggage.",
+      "effects": []
+    },
+    {
+      "id": "pass",
+      "label": "Let them make the test.",
+      "text": "{sellsword} presses into the bind. {master} turns his blade out and taps the other man's sleeve.\n\nFor a moment neither speaks. Then {sellsword} puts his thumb where he was shown and asks to try again.\n\n{master} looks at you. You hold up one finger. He keeps the second pass slow.",
+      "effects": []
+    }
+  ],
+  "template": "grip_lesson",
+  "tone": "tense",
+  "length": "short",
+  "review": {
+    "brief": "A swordmaster offers a specific correction to a resistant brother; the test can actually change his response. No second specialist background or unguaranteed audience is required.",
+    "status": "sampled",
+    "reviewer": "Codex editorial revision; independent root review pending",
+    "notes": "Complete prompt and both outcomes rewritten from the implementation candidate. Native acceptance and human taste remain unclaimed."
+  }
+}

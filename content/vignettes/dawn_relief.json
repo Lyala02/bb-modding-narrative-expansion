@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_dawn_relief",
+  "title": "Who Holds the Lantern?",
+  "image": "gfx/ui/events/ne_081_watchman_dawn.png",
+  "rarity": "common",
+  "family": "watch_routine",
+  "tags": [
+    "camp",
+    "watch",
+    "handover"
+  ],
+  "cooldown_days": 100,
+  "maximum_occurrences": 3,
+  "requirements": {
+    "minimum_day": 5,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "day"
+  },
+  "participants": [
+    {
+      "id": "outgoing",
+      "query": "any"
+    },
+    {
+      "id": "incoming",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "dawn_relief_opening",
+    "dawn_relief_decision"
+  ],
+  "choices": [
+    {
+      "id": "hand",
+      "label": "Stand up and hand it over. That is the change.",
+      "text": "{outgoing} gets up and places the handle in {incoming}'s hand. The new watchman blows it out. His predecessor objects that he could have done that. You wait. He looks at the unlit lantern, remembers his blanket and departs without another objection.",
+      "effects": []
+    },
+    {
+      "id": "captain",
+      "label": "Give me the lantern. Change places while I hold it.",
+      "text": "You take the lantern. {outgoing} is on his feet before you ask. {incoming} reports the camp quiet and accepts the handle. Halfway to his bedroll, the other man turns to check who has it. You point towards the tents. He completes the relief with unusual speed.",
+      "effects": []
+    }
+  ],
+  "template": "dawn_relief",
+  "tone": "wry",
+  "length": "short",
+  "review": {
+    "brief": "Two men both wait for the other to finish a dawn watch handover; define the handover or take the lantern.",
+    "status": "sampled",
+    "reviewer": "Codex editorial rewrite, 2 November 2026",
+    "notes": "Revised from the 2 November full-library assessment. Source and rendered checks are recorded in the new delivery receipt; historical R6 reviews do not certify these words. Human taste remains separate."
+  }
+}

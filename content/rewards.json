@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "rewards": [
+    {
+      "key": "red_anatomy",
+      "name": "Red Anatomy",
+      "description": "Damage is increased by 5%. The damage threshold for inflicting injuries is reduced by 20%; ordinary injury immunity still applies.",
+      "effects": [
+        {
+          "Stat": "DamageTotalMult",
+          "Value": 1.05,
+          "Condition": "always",
+          "Multiply": true
+        },
+        {
+          "Stat": "ThresholdToInflictInjuryMult",
+          "Value": 0.8,
+          "Condition": "always",
+          "Multiply": true
+        }
+      ],
+      "perk_tier": 1
+    },
+    {
+      "key": "close_measure",
+      "name": "Close Measure",
+      "description": "Gain +5 Melee Skill and +5 Melee Defence while using a one-handed melee weapon with an empty off hand.",
+      "effects": [
+        {
+          "Stat": "MeleeSkill",
+          "Value": 5,
+          "Condition": "one_hand_empty_offhand",
+          "Multiply": false
+        },
+        {
+          "Stat": "MeleeDefense",
+          "Value": 5,
+          "Condition": "one_hand_empty_offhand",
+          "Multiply": false
+        }
+      ],
+      "perk_tier": 4
+    },
+    {
+      "key": "last_lantern",
+      "name": "The Last Lantern",
+      "description": "Gain +15 Resolve while adjacent to another living company brother. Animals do not share this watch.",
+      "effects": [
+        {
+          "Stat": "Bravery",
+          "Value": 15,
+          "Condition": "formation",
+          "Multiply": false
+        }
+      ],
+      "perk_tier": 1
+    },
+    {
+      "key": "banked_breath",
+      "name": "Banked Breath",
+      "description": "Recover 2 additional Fatigue each turn and gain +5 maximum Fatigue.",
+      "effects": [
+        {
+          "Stat": "FatigueRecoveryRate",
+          "Value": 2,
+          "Condition": "always",
+          "Multiply": false
+        },
+        {
+          "Stat": "Stamina",
+          "Value": 5,
+          "Condition": "always",
+          "Multiply": false
+        }
+      ],
+      "perk_tier": 2
+    }
+  ]
+}

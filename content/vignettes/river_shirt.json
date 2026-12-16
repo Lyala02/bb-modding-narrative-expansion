@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_river_shirt",
+  "title": "The Shirt on the Bank",
+  "image": "gfx/ui/events/ne_road_swim.png",
+  "rarity": "common",
+  "family": "personal_upkeep",
+  "tags": [
+    "wilderness",
+    "river",
+    "background_work"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 8,
+    "minimum_roster": 2,
+    "terrain": "marsh",
+    "time": "day",
+    "location": "wilderness"
+  },
+  "participants": [
+    {
+      "id": "swimmer",
+      "query": "any",
+      "backgrounds": [
+        "background.fisherman"
+      ]
+    },
+    {
+      "id": "watcher",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "river_shirt_opening",
+    "river_shirt_decision"
+  ],
+  "choices": [
+    {
+      "id": "watch",
+      "label": "Guard his things while he checks the bottom.",
+      "text": "{watcher} picks up the clothes and waits. The boy watches him do it, then goes back up the bank.\n\n{swimmer} probes the channel until he finds a firm line across the bottom. He comes out shivering and points it out to the driver. {watcher} gives him his shirt with the sleeves already turned the right way out.\n\n\"That is extra,\" he says.",
+      "effects": []
+    },
+    {
+      "id": "out",
+      "label": "Call him out. Use the crossing we have.",
+      "text": "{swimmer} splashes back, annoyed. {watcher} hands over the boots before he can put wet feet into them.\n\nThe wagon uses the churned ford. You help steady its wheel where the mud is deepest. From the bank, {swimmer} starts to explain where the gravel was.\n\n{watcher} tells him he can explain while pushing.",
+      "effects": []
+    }
+  ],
+  "template": "river_shirt",
+  "tone": "mundane",
+  "length": "standard",
+  "review": {
+    "brief": "A fisherman probes a marsh channel while another brother guards his clothes. Terrain is genuinely marsh, not an invented river predicate. This differs from laundry by its crossing judgment and possible theft.",
+    "status": "sampled",
+    "reviewer": "Codex editorial revision; independent root review pending",
+    "notes": "Complete prompt and both outcomes rewritten from the implementation candidate. Native acceptance and human taste remain unclaimed."
+  }
+}

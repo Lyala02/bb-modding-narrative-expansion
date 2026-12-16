@@ -1,0 +1,345 @@
+{
+  "version": "0.9.0",
+  "kind": "pending-review",
+  "tool": "built-in image_gen",
+  "prompts_sha256": "de1ca4169043928a034537ad372ac666f7800a5f74db4680257d21eb41673f7c",
+  "assets": [
+    {
+      "master": "assets-source/0.9.0/masters/foundation_experiment.png",
+      "master_sha256": "8a3332905b645fc4f929cd5d7b4261967928dbfde3706d934033c6ec7192b84f",
+      "file": "mod/gfx/ui/items/consumables/ne_foundation_experiment.png",
+      "sha256": "3839136b7187e58022b298f9aca8bc0549276319822ceee439ea364393cac679",
+      "size": [
+        70,
+        70
+      ]
+    },
+    {
+      "master": "assets-source/0.9.0/masters/foundation_renewal.png",
+      "master_sha256": "0fe82c1c571ea0791c6a9ef4910c721df94b245f9227db92f8afd6cb461f6a73",
+      "file": "mod/gfx/ui/items/consumables/ne_foundation_renewal.png",
+      "sha256": "550504685bd3989f102a40a5560ae0fc65b0315609b3dd93c9251cff09a9eaf2",
+      "size": [
+        70,
+        70
+      ]
+    },
+    {
+      "master": "assets-source/0.9.0/masters/foundation_spring.png",
+      "master_sha256": "bf4c5a255c2dee150f6678f4f3cdaf1e4bc14fefaad064deb8bfadff7f952329",
+      "file": "mod/gfx/ui/items/consumables/ne_foundation_spring.png",
+      "sha256": "24c33059d5e68c55c6d17271c7d22b0ce089c4d710a89829c586e21cda32fd9b",
+      "size": [
+        70,
+        70
+      ]
+    },
+    {
+      "master": "assets-source/0.9.0/masters/foundation_wholeness.png",
+      "master_sha256": "07e95a1e1eb11dcd9ede77c6c1c73c272b3e7164a5ffcdb06ce20a9cbdf0b996",
+      "file": "mod/gfx/ui/items/consumables/ne_foundation_wholeness.png",
+      "sha256": "1fd2f374df8ccf25b93b7036dcc9b74076468194dd98f8ca65a1e042b2d9d54a",
+      "size": [
+        70,
+        70
+      ]
+    },
+    {
+      "master": "assets-source/0.9.0/masters/made_whole.png",
+      "master_sha256": "d3d94aada9f7c946b9cee2aade9e3bd10ca9587aed68915a0dd5de6cea396c16",
+      "file": "mod/gfx/ui/skills/ne_made_whole.png",
+      "sha256": "b27b06c5da915ece68fc1d21ca8040b644bea8fbe18ec2b5c7ceb38686b3c85e",
+      "size": [
+        56,
+        56
+      ]
+    },
+    {
+      "master": "assets-source/0.9.0/masters/oldcraft_alchemist.png",
+      "master_sha256": "ac2e24fcebb92dc47a5ab76c5b562fd6532fdda26bd640b7c767463e63264859",
+      "file": "mod/gfx/ui/events/ne_oldcraft_alchemist.png",
+      "sha256": "0b04c7b73a8109e3f5df2c77fdd60c4476731c58982e20988c0fda12fa16441d",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.9.0/masters/oldcraft_apprentice.png",
+      "master_sha256": "cf763bedaf37a82f12c8d71bce0c676f0eec5b646ddcff2ab7fc6482bb5fbd75",
+      "file": "mod/gfx/ui/events/ne_oldcraft_apprentice.png",
+      "sha256": "0c0b964e36926f60352797a9033ec3c6d94e634e695e214ac1cd3c74d8605ea6",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.9.0/masters/oldcraft_basin.png",
+      "master_sha256": "ca1923a52fb6ef9b348b5f77f62d96718f25a63ce828bbc80c093ad6b74fe086",
+      "file": "mod/gfx/ui/events/ne_oldcraft_basin.png",
+      "sha256": "fc28243b2991a675121743c00a3103a96bd512c7d72b40df6e77f0bcb0d523e1",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.9.0/masters/oldcraft_channel.png",
+      "master_sha256": "98c3c23511af323812c2975bcc39705992681bdca763f262ba02e5318b756c4c",
+      "file": "mod/gfx/ui/events/ne_oldcraft_channel.png",
+      "sha256": "31ce4b7e7c28ad43e6e7379044fa21303f319f2ab75effbc2f05d81b903f12a0",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.9.0/masters/oldcraft_fish.png",
+      "master_sha256": "d957035684c296760d78b425d497fc5e2bfa0566eb21ca2dc31c36f852502144",
+      "file": "mod/gfx/ui/events/ne_oldcraft_fish.png",
+      "sha256": "570c304491efb914a221cd097c59f4e1be2cfdc4302211e3528ed824bee9f3db",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.9.0/masters/oldcraft_formula_a.png",
+      "master_sha256": "dfb54a8902735c884926e68799c9434063dc3dd364d52f2ded07d3c651ac7f72",
+      "file": "mod/gfx/ui/events/ne_oldcraft_formula_a.png",
+      "sha256": "1e0742c0485f8491ebcfbf8e7addf27e55967d548bc621dd254d40498f6b01b3",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.9.0/masters/oldcraft_formula_b.png",
+      "master_sha256": "dfddfe19776e61168233bc9358d073c7c8f30759258389eaf8a109ebc2bf1ae0",
+      "file": "mod/gfx/ui/events/ne_oldcraft_formula_b.png",
+      "sha256": "3423bc67c26df491bc84e14ff325ac77f87b3777cf55f94d1321d062813beaae",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.9.0/masters/oldcraft_plates.png",
+      "master_sha256": "bd396c971831242cb928cbf3fe5b40e1e619883ac5c237f69485d467366b8073",
+      "file": "mod/gfx/ui/events/ne_oldcraft_plates.png",
+      "sha256": "ed2fd1f031af0858ef67f5783b717b826c6f5de35496e12cf5f6b227edc564b3",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.9.0/masters/oldcraft_restoration.png",
+      "master_sha256": "2d8d12db805737516447eca31b16ff23d0d9196cd8416e044125e7218f8f490e",
+      "file": "mod/gfx/ui/events/ne_oldcraft_restoration.png",
+      "sha256": "b08ac5e3339145806cac33219107ad54cd1c6337dcde5e0d3ff129b29863737b",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.9.0/masters/oldcraft_retort.png",
+      "master_sha256": "52d0c4290643cb26a77c39cf1c3263755d6c7fcc542cf2e1c8102e9c779ac9ce",
+      "file": "mod/gfx/ui/events/ne_oldcraft_retort.png",
+      "sha256": "9f208a105679350f062b1408af2cf6c6b933875535bc7064798f2f612e9e1486",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.9.0/masters/oldcraft_sage.png",
+      "master_sha256": "69fa248c59231eca00f5ba585ae97b844b682395d3e00f80546cd930d761c97b",
+      "file": "mod/gfx/ui/events/ne_oldcraft_sage.png",
+      "sha256": "a35484939388dccb1d64ebf78af256759c25586058aecdd5d761a588142c80f1",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.9.0/masters/oldcraft_toll.png",
+      "master_sha256": "cf8fff39743e3303dbb06c8d94f01dc32e549fa39dd556a236c355659b540d2c",
+      "file": "mod/gfx/ui/events/ne_oldcraft_toll.png",
+      "sha256": "921a97a57dac8b58ee0a01d05d05c3d9c8b244f61dc9b48db1e2a6dfd1c30b03",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.9.0/masters/oldcraft_treatment.png",
+      "master_sha256": "5ea5a1fa901484a6c86b14e8bda796ed5e7a03ba2a5b8b6096e5433bed2ed159",
+      "file": "mod/gfx/ui/events/ne_oldcraft_treatment.png",
+      "sha256": "2027686a716dedc6070cb4fbc51c6d1fbc956e660abf038eeb5aa62a37b6f128",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.9.0/masters/pearlshell_back.png",
+      "master_sha256": "dad3b333bfa4320fb10c073027e25f5180d703a3756c0ce9ca1ff3fdd6e4c396",
+      "file": "assets-source/0.9.0/sprites/ne_pearlshell_back.png",
+      "sha256": "d823b836408f94aa9e2c7f6ace47a560136f2026a34fc8367c81d1d9ccaa5f0d",
+      "size": [
+        26,
+        34
+      ]
+    },
+    {
+      "master": "assets-source/0.9.0/masters/pearlshell_back.png",
+      "master_sha256": "dad3b333bfa4320fb10c073027e25f5180d703a3756c0ce9ca1ff3fdd6e4c396",
+      "file": "assets-source/0.9.0/sprites/ne_pearlshell_back_damaged.png",
+      "sha256": "d823b836408f94aa9e2c7f6ace47a560136f2026a34fc8367c81d1d9ccaa5f0d",
+      "size": [
+        26,
+        34
+      ]
+    },
+    {
+      "master": "assets-source/0.9.0/masters/pearlshell_back.png",
+      "master_sha256": "dad3b333bfa4320fb10c073027e25f5180d703a3756c0ce9ca1ff3fdd6e4c396",
+      "file": "assets-source/0.9.0/sprites/ne_pearlshell_back_dead.png",
+      "sha256": "c81d26d743036be6ace64229fe64445c327910d4a5275c74f3207a76f2925d3a",
+      "size": [
+        22,
+        34
+      ]
+    },
+    {
+      "master": "assets-source/0.9.0/masters/pearlshell_front.png",
+      "master_sha256": "d57db6fbed61ec0a8969b7a671f04e5161512675021cd73afa6fef1f9f8c6e8d",
+      "file": "assets-source/0.9.0/sprites/ne_pearlshell_front.png",
+      "sha256": "b03325c4e2c0696653359e1f72edc77c75ef04245e808aa010fbf403a06d0e02",
+      "size": [
+        38,
+        42
+      ]
+    },
+    {
+      "master": "assets-source/0.9.0/masters/pearlshell_front.png",
+      "master_sha256": "d57db6fbed61ec0a8969b7a671f04e5161512675021cd73afa6fef1f9f8c6e8d",
+      "file": "assets-source/0.9.0/sprites/ne_pearlshell_front_damaged.png",
+      "sha256": "b03325c4e2c0696653359e1f72edc77c75ef04245e808aa010fbf403a06d0e02",
+      "size": [
+        38,
+        42
+      ]
+    },
+    {
+      "master": "assets-source/0.9.0/masters/pearlshell_front.png",
+      "master_sha256": "d57db6fbed61ec0a8969b7a671f04e5161512675021cd73afa6fef1f9f8c6e8d",
+      "file": "assets-source/0.9.0/sprites/ne_pearlshell_front_dead.png",
+      "sha256": "7a522a491aebfbbdc1d82c7305344bfc09847ae8f786d932d52cda1927080b36",
+      "size": [
+        42,
+        42
+      ]
+    },
+    {
+      "master": "assets-source/0.9.0/masters/pearlshell_front.png",
+      "master_sha256": "d57db6fbed61ec0a8969b7a671f04e5161512675021cd73afa6fef1f9f8c6e8d",
+      "file": "mod/gfx/ui/items/armor_upgrades/ne_pearlshell_plates.png",
+      "sha256": "6614a776d8d034eb907d80651a597d8f9c027a234a18b80868c4631f4ebd333e",
+      "size": [
+        70,
+        70
+      ]
+    },
+    {
+      "master": "assets-source/0.9.0/masters/pearlshell_front.png",
+      "master_sha256": "d57db6fbed61ec0a8969b7a671f04e5161512675021cd73afa6fef1f9f8c6e8d",
+      "file": "mod/gfx/ui/items/armor_upgrades/ne_pearlshell_icon.png",
+      "sha256": "fc0d27987974e0081e58f21fa619b6f1aee92d01ace81ddb4a485495da157c14",
+      "size": [
+        70,
+        70
+      ]
+    },
+    {
+      "master": "assets-source/0.9.0/masters/pearlshell_front.png",
+      "master_sha256": "d57db6fbed61ec0a8969b7a671f04e5161512675021cd73afa6fef1f9f8c6e8d",
+      "file": "mod/gfx/ui/items/armor_upgrades/ne_pearlshell_inventory.png",
+      "sha256": "b8f0c9ead87486c60837f9737bf35297a1e30fe790e6feee817bad7c19aaeef7",
+      "size": [
+        70,
+        140
+      ]
+    },
+    {
+      "master": "assets-source/0.9.0/masters/remembered_form.png",
+      "master_sha256": "af8515387c989b8362bd28995b0be6c69b65ceea2323716281bfa2f0b9df82fd",
+      "file": "mod/gfx/ui/skills/ne_remembered_form.png",
+      "sha256": "ef48a3852929241cc7253310e3708a389c1cff8666ce99ae35a6d389e537967f",
+      "size": [
+        56,
+        56
+      ]
+    },
+    {
+      "master": "assets-source/0.9.0/masters/restored_apprentice.png",
+      "master_sha256": "f856e153f47ad98894b4818f509b2d141f396a5311bd61deefc8f9e1203e7a63",
+      "file": "mod/gfx/ui/backgrounds/ne_restored_apprentice.png",
+      "sha256": "c09d866bf174e8025cae18ad929b4af66e3ac30e9cd15eda031757651c3e49ef",
+      "size": [
+        56,
+        56
+      ]
+    },
+    {
+      "master": "assets-source/0.9.0/masters/stillwater_keeper.png",
+      "master_sha256": "42eea4a8e4164fb2fffcdfa6d99101a3044c4308c1559c3e5e215584562409d8",
+      "file": "mod/gfx/ui/skills/ne_stillwater_keeper.png",
+      "sha256": "0bb5b7d68e2aeed5473db390cceccc0b73be5ec0977c5855959cc805540890bc",
+      "size": [
+        56,
+        56
+      ]
+    },
+    {
+      "master": "assets-source/0.9.0/masters/stillwater_world.png",
+      "master_sha256": "322263eaa339b758c2e070c73558ad423167a4f4dbeaf639ee1d2e78543dcd7b",
+      "file": "assets-source/0.9.0/sprites/ne_stillwater_world.png",
+      "sha256": "4c8b5d8cd803c7a04e7923f15413daa5299d1215e11eaf03c659f282eb9a0dcc",
+      "size": [
+        112,
+        90
+      ]
+    },
+    {
+      "master": "assets-source/0.9.0/masters/white_retort_world.png",
+      "master_sha256": "6948c53f1ac82576fcf842ef7a9cd01e1b749f311e390f50ab50e3e1daadbda7",
+      "file": "assets-source/0.9.0/sprites/ne_white_retort_world.png",
+      "sha256": "f5948c12978dfe2fdf9bbb6438f2e33e422888131a4df6d8eec0a712c510fe57",
+      "size": [
+        112,
+        90
+      ]
+    }
+  ],
+  "packed": {
+    "sources": {
+      "assets-source/0.9.0/sprites/metadata.xml": "addf5f22eec86e2bc526c12cfd0d94539e79a588a1436eba27cc7e1232cc639a",
+      "assets-source/0.9.0/sprites/ne_pearlshell_back.png": "d823b836408f94aa9e2c7f6ace47a560136f2026a34fc8367c81d1d9ccaa5f0d",
+      "assets-source/0.9.0/sprites/ne_pearlshell_back_damaged.png": "d823b836408f94aa9e2c7f6ace47a560136f2026a34fc8367c81d1d9ccaa5f0d",
+      "assets-source/0.9.0/sprites/ne_pearlshell_back_dead.png": "c81d26d743036be6ace64229fe64445c327910d4a5275c74f3207a76f2925d3a",
+      "assets-source/0.9.0/sprites/ne_pearlshell_front.png": "b03325c4e2c0696653359e1f72edc77c75ef04245e808aa010fbf403a06d0e02",
+      "assets-source/0.9.0/sprites/ne_pearlshell_front_damaged.png": "b03325c4e2c0696653359e1f72edc77c75ef04245e808aa010fbf403a06d0e02",
+      "assets-source/0.9.0/sprites/ne_pearlshell_front_dead.png": "7a522a491aebfbbdc1d82c7305344bfc09847ae8f786d932d52cda1927080b36",
+      "assets-source/0.9.0/sprites/ne_stillwater_world.png": "4c8b5d8cd803c7a04e7923f15413daa5299d1215e11eaf03c659f282eb9a0dcc",
+      "assets-source/0.9.0/sprites/ne_white_retort_world.png": "f5948c12978dfe2fdf9bbb6438f2e33e422888131a4df6d8eec0a712c510fe57"
+    },
+    "outputs": {
+      "mod/brushes/ne_090.brush": "c7ab497c5328f4e7f654474c40ef57ffc360c1dc6cc8f91633e2d634058b1976",
+      "mod/gfx/ne_090.png": "d9614761ee49f95ac8dcca2ec409fcbf50effb59ba04d9bdecc5910554845d58"
+    }
+  }
+}

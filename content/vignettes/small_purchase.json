@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_small_purchase",
+  "title": "A Small Purchase",
+  "image": "gfx/ui/events/ne_081_hundred_days.png",
+  "rarity": "common",
+  "family": "small_purchase",
+  "tags": [
+    "camp",
+    "small_purchase"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 20,
+  "requirements": {
+    "minimum_day": 5,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "any"
+  },
+  "participants": [
+    {
+      "id": "buyer",
+      "query": "newest"
+    },
+    {
+      "id": "witness",
+      "query": "oldest"
+    }
+  ],
+  "text": [
+    "whetstone_opening",
+    "whetstone_ending"
+  ],
+  "choices": [
+    {
+      "id": "buy",
+      "label": "Put it in the company stores. (20 crowns)",
+      "text": "You pay twenty crowns for the stores. {witness} wraps the stone before it can be borrowed. {buyer} asks whether he may now use company property on his own knife. The other man has to unwrap it again. He looks much less pleased with the sale.",
+      "effects": [
+        {
+          "id": "lose_crowns_small"
+        },
+        {
+          "id": "gain_tools_small"
+        }
+      ]
+    },
+    {
+      "id": "decline",
+      "label": "Keep your stone.",
+      "text": "You decline. {buyer} folds the cloth. {witness} offers one final assessment of the grit, which receives one final price. Later you find the two discussing a loan of the stone. They are no nearer agreement about whose knife goes first.",
+      "effects": []
+    }
+  ],
+  "template": "small_purchase",
+  "tone": "wry",
+  "length": "short",
+  "review": {
+    "brief": "A brother offers a small whetstone for company stores; fixed existing paid exchange and free refusal retained.",
+    "status": "sampled",
+    "reviewer": "Codex editorial rewrite, 2 November 2026",
+    "notes": "Revised from the 2 November full-library assessment. Source and rendered checks are recorded in the new delivery receipt; historical R6 reviews do not certify these words. Human taste remains separate."
+  }
+}

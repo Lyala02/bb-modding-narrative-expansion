@@ -1,0 +1,74 @@
+{
+  "schema_version": 2,
+  "template": "road_company",
+  "id": "event.ne_013_sapper_measure",
+  "state_prefix": "NE013.Personal.sapper_measure",
+  "title": "A Bad Measure",
+  "image": "gfx/ui/events/ne_013_sapper.png",
+  "weight": 2,
+  "text": "The visitor carries a broken brace beneath one arm. The other hand hangs stiffly at his side. He waits until %subject% comes from the baggage, then drops the timber between his boots.\n\n\"You said the packing would hold.\"\n\nYour man turns the piece over with his heel. He starts to ask who cut it out.\n\n\"I did. After they got me out. You can tell the owner that part as well.\"\n\nThe labourer says bad packing let the brace shift. When the gallery fell, the owner charged the failure to the crew. %subject% said little enough then. He is saying rather more now: about cheap timber, wet ground and an employer who wanted the approach finished before the next rain.\n\nThe visitor lets him finish. Then he tries to close his injured hand. Two fingers move.\n\nHe wants the account corrected and 120 crowns towards the work he has lost. %subject% disputes the sum. Neither man picks up the brace.\n\nFour tools would let them open the crushed joint and inspect its bearing. That might establish the mistake in front of you. It will not restore the hand, and the labourer says he has heard quite enough about what timber was supposed to do.",
+  "schedule": {
+    "key": "ne013_sapper_measure",
+    "family": "company",
+    "minimum_day": 15,
+    "cooldown_days": 30,
+    "maximum_occurrences": 1
+  },
+  "setting": {
+    "terrain": "any",
+    "time": "day",
+    "minimum_roster": 1
+  },
+  "actors": [
+    {
+      "id": "subject",
+      "profile": "brother",
+      "background": "siege_sapper",
+      "filter": "PersonalSubject",
+      "minimum_service": 10
+    }
+  ],
+  "choices": [
+    {
+      "id": "Inspect",
+      "label": "Examine it: 4 tools.",
+      "text": "The joint takes four tools and most of the men's patience. %subject% fits the pieces against a sound edge. The packing bears on a narrow corner. Under a changing load it could roll without anyone touching it.\n\n\"There,\" the labourer says. \"Tell him.\"\n\nYour brother keeps his thumb against the corner. \"I accepted that. I should have had it out.\"\n\nThe visitor asks him to put it in writing for the owner. He agrees. When your man reaches to help lift the broken brace, the labourer takes it himself. He wants the owner to see exactly what came apart.",
+      "requires": {
+        "tools": 4
+      },
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "tools",
+          "amount": -4
+        }
+      ]
+    },
+    {
+      "id": "Pay",
+      "label": "Pay 120 crowns.",
+      "text": "You put 120 crowns on the timber. The labourer crouches awkwardly and counts them with his sound hand.\n\n\"What am I to say when he asks where this came from?\"\n\n%subject% begins with the owner's choice of timber. You tap the coins. The labourer is still waiting.\n\n\"That I accepted the props,\" your man says. \"And thought the packing would do.\"\n\nThe labourer repeats this until he has it word for word. He takes the money and the brace. Your brother follows him a few paces, then comes back to fetch paper.",
+      "requires": {
+        "crowns": 120
+      },
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "crowns",
+          "amount": -120
+        }
+      ]
+    },
+    {
+      "id": "Refuse",
+      "label": "Refuse payment.",
+      "text": "You refuse payment. The labourer slides the brace under his sound arm. %subject% offers to carry it to the road and is told where to put that offer.\n\nAfter he leaves, your man says the owner saved a fortune on those props.\n\n\"Were they sound?\" you ask.\n\nHe looks towards the visitor's stiff hand, now disappearing behind the last cart.\n\n\"No.\"\n\nHe picks a splinter from his sleeve. For once he leaves it there when it refuses to come free."
+    }
+  ],
+  "when": "PersonalWhen",
+  "on_enter": "PersonalPrepare",
+  "on_preflight": "PersonalPreflight",
+  "on_prompt": "PersonalPrompt",
+  "on_choice": "PersonalChoice",
+  "on_result": "PersonalResult"
+}

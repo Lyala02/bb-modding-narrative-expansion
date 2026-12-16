@@ -1,0 +1,373 @@
+{
+  "schema_version": 1,
+  "pool_gap_days": 45,
+  "stories": [
+    {
+      "key": "mournmail",
+      "name": "Mournmail",
+      "min_day": 60,
+      "site_name": "The Ashen Family Crypt",
+      "terrain": "hills",
+      "enemy_group": "deserters",
+      "text": {
+        "rumor": "The innkeeper brings you two letters with the same seal. The first offers work on behalf of Lady Edda, heir to an estate that no longer has a roof. The second, delivered an hour later, calls her a fraud and names her cousin Berold as the lawful owner. Both want a suit of blackened mail recovered from the family crypt. Each mentions the other's hired men and neglects to mention their own. The innkeeper has already been paid to deliver the letters. He wants neither opened on his counter.",
+        "rumor_accept": "You keep both letters. A clerk who once collected rents on the estate has agreed to explain the roads. Hearing him will commit you to neither claimant, though reaching the crypt will be another matter.",
+        "rumor_decline": "You put both letters back in their envelopes. The innkeeper draws a line through your company's name in his delivery book. Let the cousins find other men to argue with their dead.",
+        "investigation": "The former rent clerk spreads the estate plan across an upturned barrel. The crypt stands beyond the burned orchard, far from the roads still used by carts. Armed men have been taking food there; one showed the clerk a warrant bearing Berold's seal. He remembers another member of the family, a younger cousin sent to hold the estate during its last siege. Neither letter names him. The clerk gives you the route and asks for the plan back. It is his only record of several unpaid rents.",
+        "investigation_accept": "You copy the route and return the plan. Whatever claim the cousins have on the mail, their armed men hold the approach. You will have to defeat them before examining the burial chamber. No cousin has paid your company an advance.",
+        "investigation_decline": "You return the plan without copying the route. The clerk folds the letters around it; perhaps they will be useful when somebody finally settles the estate. Your company accepts neither claim and receives nothing.",
+        "approach": "A wall of fallen stone narrows the way to the crypt. Men in mismatched military coats have barred the door with orchard timber. Their leader reads Berold's warrant through a gap, then asks which claimant sent you. He has no interest in the answer once he sees your company spreading out. His men lift their shields. The family argument has reached the people being paid to bleed for it.",
+        "victory": "Beyond the occupied passage you find a burial chamber opened from inside. A dead man lies against the foot of an empty stone coffin. His mail has been patched with rings from several different makers; soot has worked into every repair. A signet on his hand matches the estate seal. In the wall beside him, somebody scratched his name and a count of the men still holding the orchard. The last entry names only himself. You wrap the mail and take a copy of those marks. The two claimants will have to answer for the cousin omitted from their letters.",
+        "defeat": "The occupiers keep the crypt. Whoever reaches the road has to leave the burial chamber and its disputed mail behind. Neither warrant can pay for the fight already lost. Your company will not attempt this recovery again.",
+        "reward": "Berold's messenger finds your camp while the mail is being cleaned. He recognizes the dead cousin's name and asks whether you have told Lady Edda. You ask why it was missing from both letters. He offers six hundred crowns for the armour and the copied marks, with a receipt saying the estate's property has been returned. There is enough money in his purse to make good on it. Keeping the mail means refusing both written claims. Taking the money means letting Berold decide what the family will hear.",
+        "keep": "You put the copied marks beside the two letters and send the messenger away with all three. The company keeps the blackened mail. Its former owner now has a name in a place where the cousins cannot scrape it off a wall.",
+        "leave": "You wrap the mail with its owner's name written on the cloth and give it to the messenger, keeping a copy of the marks for yourself. He asks what to put on the receipt. You tell him to write that the armour was recovered, and whose body was found inside it. The company takes no payment."
+      },
+      "choices": {
+        "rumor_accept": "Hear the directions. We will decide after checking the account.",
+        "rumor_decline": "Keep our company out of this.",
+        "investigation_accept": "Mark the place. We will approach it on our own terms.",
+        "investigation_decline": "The account is not worth this fight. Close the matter.",
+        "fight": "Enter and fight the occupiers.",
+        "withdraw": "Leave the place alone. We will not return for the relic.",
+        "keep": "Keep Mournmail for the company.",
+        "leave": "Leave the relic and close the matter."
+      },
+      "alternate": {
+        "crowns": 600,
+        "label": "Take Berold's 600 crowns; surrender the mail and copied marks.",
+        "text": "The messenger counts six hundred crowns onto your blanket. You surrender the mail and the copied marks, then keep his signed receipt with the two letters. Berold has bought the property back; he has not bought your promise to believe either cousin."
+      }
+    },
+    {
+      "key": "nine_notches",
+      "name": "Nine Notches",
+      "min_day": 50,
+      "site_name": "The Deserters' Hearing Ground",
+      "terrain": "forest",
+      "enemy_group": "deserters",
+      "text": {
+        "rumor": "The executioner has retired badly. He still polishes his boots before breakfast and cuts his bread into pieces of equal width. Somebody stole the broad blade he kept above the hearth. He says there are eight notches in its spine, one for each sentence carried out under a proper warrant. He wants it found before the thieves use his name. When you ask whether a broad cleaver might have served before those eight sentences, he turns his bread over and checks the crust.",
+        "rumor_accept": "You ask him to find somebody who saw the thieves leave. He will receive no promise of a hanging, a pardon or a returned blade until you have heard that witness.",
+        "rumor_decline": "You leave him to finish breakfast. He sets the ninth piece of bread aside and asks the innkeeper whether another armed company is staying in town. The stolen blade will not be your concern.",
+        "investigation": "A charcoal burner saw the thieves establish a camp beside an unused weighing platform. They are soldiers who left their officers and brought several officers' coats with them. Travelers are being stopped, accused of supplying the enemy, and fined after a hearing conducted at the platform. The burner paid with the charcoal on his cart. He points out the track and describes a broad blade carried by the man reading the charges. Your retired executioner says only that those men have no authority to pass a sentence.",
+        "investigation_accept": "You mark the platform's approach. The deserters are armed and organized; they have been using the platform as a barricade. Reaching the blade will require a real fight, whatever its owner calls lawful.",
+        "investigation_decline": "You tell the executioner to take his complaint to a magistrate. He says the nearest magistrate is dead. That still does not make his complaint your company's obligation. You close the matter.",
+        "approach": "A clerk's chair stands on the old weighing platform. Below it, a traveler kneels with his wrists tied to a stake. The man with the broad blade stops reading when your company emerges from the trees. He offers to hear your complaint after the present case. His companions have already taken cover behind the platform. The prisoner lowers his head as the first bow is drawn.",
+        "victory": "The broad blade is lying beneath the platform when the fighting ends. Its edge has been honed for meat rather than a clean public execution. Along the spine you count nine notches, the newest cut bright through the dark finish. The traveler's rope can be untied; the charges against him consist of a list of things worth stealing from his cart. You wrap the blade separately from the deserters' papers. The retired executioner was precise about eight notches. He will have to look at the ninth himself.",
+        "defeat": "The company falls back from the weighing platform. The deserters keep the blade and their makeshift court. You have no recovery to show its former owner, and the way back has cost enough already.",
+        "reward": "The executioner visits your camp and asks to examine the blade before it is cleaned. You show him the fresh ninth notch. He puts his thumb beside it, carefully avoiding the edge, and says it was there before the theft. You remind him of his eight lawful sentences. He answers that you have heard him correctly, then pushes the wrapped weapon back across the table. He will not accept it or pay to have it destroyed. The stolen blade is yours to keep or abandon, with no warrant attached.",
+        "keep": "You keep the blade. The executioner leaves without asking whose hand will hold it next. Somebody in the company checks the handle binding before putting it away; the notches remain where they are.",
+        "leave": "You leave the wrapped blade beside the baggage fire when the company breaks camp. The executioner watches it until the last cart moves. Whether he follows the company or goes back for the weapon is his own business. You carry away neither the cleaver nor payment."
+      },
+      "choices": {
+        "rumor_accept": "Hear the directions. We will decide after checking the account.",
+        "rumor_decline": "Keep our company out of this.",
+        "investigation_accept": "Mark the place. We will approach it on our own terms.",
+        "investigation_decline": "The account is not worth this fight. Close the matter.",
+        "fight": "Enter and fight the occupiers.",
+        "withdraw": "Leave the place alone. We will not return for the relic.",
+        "keep": "Keep Nine Notches for the company.",
+        "leave": "Leave the relic and close the matter."
+      }
+    },
+    {
+      "key": "last_man_falchion",
+      "name": "Last Man's Falchion",
+      "min_day": 45,
+      "site_name": "The Deserted Stair Tower",
+      "terrain": "hills",
+      "enemy_group": "brigands",
+      "text": {
+        "rumor": "The shepherd wants a ruling on soldiers. Do they remain soldiers after the commander leaves? Can they charge a toll? Can a shepherd be charged once for himself and again for every animal? He has been saving the questions for someone with a sword.\n\nThere is smoke above the old stair tower. Its garrison left years ago. He remembers carrying bread to the last guard, who refused to come away, but the men charging on the road wear none of that watch's colours. When he asked about this they charged him for asking. He would like your opinion before taking the flock back.",
+        "rumor_accept": "You ask who knows the tower. The shepherd names a stoneworker who repaired the stair and is still willing to discuss the bill. He will bring the man if you are willing to hear him.",
+        "rumor_decline": "You recommend the higher grazing. The shepherd says he had reached that conclusion himself, but hoped an armed opinion might be more useful. He takes the flock away from the toll road.",
+        "investigation": "The stoneworker has brought two sheets. He holds up the unpaid bill first. You ask for the tower plan.\n\nOne guard ordered the last repair after the garrison went. The landing needed closing beside the stair, and the man paid in copper from his own purse. The stoneworker marks where the gap was. He remembers being asked to leave before dark.\n\nThe new men sleep in the yard and carry stolen saddlebags upstairs. He has seen their lookout from the road. Old equipment may remain in the store, but getting to it means fighting through the present occupants. He folds the bill round the sketch when he finishes. Apparently the two subjects remain connected.",
+        "investigation_accept": "You copy the yard approach. The company will have to defeat the thieves before searching the tower store. The stoneworker keeps his bill and asks whether anybody has yet thought to demand a toll from them.",
+        "investigation_decline": "You give the sketch back. The stoneworker has another look at the old bill, then puts both away. Whatever the guard left in the tower will stay beyond the occupied yard.",
+        "approach": "The yard gate has been repaired with wood taken from the upper floors. Armed men sit among unpacked saddlebags while their lookout watches the lower road. Your approach is noticed before you reach the arch. They drag a cart across the entrance and call for whoever is sleeping upstairs. The narrow stair may have sheltered one guard once; today you must first get through a yard full of thieves.",
+        "victory": "The tower store contains a short, broad sword wrapped in a rotted watch coat. Beside it lies the last guard's duty book. After the garrison's departure, each entry names the same man for the gate, the stair and the upper watch. The last page records a broken door and an order to keep the landing clear. There is no final account of the fight. You take the falchion and the book out into the yard, where the current occupiers' stolen saddlebags are scattered among their bedding.",
+        "defeat": "The company cannot hold the yard. The stair tower and whatever the last guard left inside remain with its present occupants. Your survivors have a road to reach, not another landing to defend.",
+        "reward": "The stoneworker finds the guard's name in the duty book and immediately remembers the little copper payments. He describes the man counting them twice, apologizing for the small pieces and asking him to leave before dark.\n\nYou turn to the final entries. One name for gate, stair and upper watch. The stoneworker stops explaining his repairs.\n\n\"Wanted that gap shut,\" he says. \"Never said what he'd do when the door went.\"\n\nThe falchion is sound beneath the old coat. He cleans a thread from the guard and lays it beside the book. You can keep the weapon or send the watch's belongings back with a man who remembers whom they served.",
+        "keep": "You keep the falchion and copy the last guard's name. The stoneworker asks whether you mean to hold a stair with it. You tell him that depends on the stair. He studies the repaired socket of his own tool before saying you should ask that question before the garrison leaves.",
+        "leave": "You put the falchion and duty book in the stoneworker's cloth. He adjusts the bundle so the blade cannot cut the cover. There is no purse for handing it over. He takes the weight carefully, then asks which way he ought to carry it past your men."
+      },
+      "choices": {
+        "rumor_accept": "Hear the directions. We will decide after checking the account.",
+        "rumor_decline": "Keep our company out of this.",
+        "investigation_accept": "Mark the place. We will approach it on our own terms.",
+        "investigation_decline": "The account is not worth this fight. Close the matter.",
+        "fight": "Enter and fight the occupiers.",
+        "withdraw": "Leave the place alone. We will not return for the relic.",
+        "keep": "Keep Last Man's Falchion for the company.",
+        "leave": "Leave the relic and close the matter."
+      }
+    },
+    {
+      "key": "pilgrims_coat",
+      "name": "Pilgrim's Coat",
+      "min_day": 50,
+      "site_name": "The Broken Road Hospice",
+      "terrain": "forest",
+      "enemy_group": "undead",
+      "text": {
+        "rumor": "A wagoner has three pairs of shoes and no owners to claim them. He was paid to carry the bundles ahead for people walking to a roadside hospice. None arrived to collect their things. The hospice used to take wounded soldiers as well as pilgrims, so he waited several days before asking questions. Somebody has since nailed its shutters closed. He does not want to sell the shoes while their owners might still be walking barefoot. He asks whether your company can learn what has happened there.",
+        "rumor_accept": "You ask the wagoner to find someone who knows the hospice. The shoes stay on his wagon. You promise an inquiry, not the return of travelers whose fate nobody has yet established.",
+        "rumor_decline": "You leave the bundles tied under the wagon. The driver has been paid for their carriage and keeps them there. Your company will not follow the missing pilgrims' road.",
+        "investigation": "A woman who once carried flour to the hospice describes a side gate beside its herb beds. She found it barred on her last visit. Through a shutter she heard something dragging on the floor; when she knocked, a hand came through the boards with no skin left on its fingers. She dropped the flour and ran. The old caretaker may have escaped through the garden, but she cannot tell you that he did. You have directions to the place and a clear reason to approach it armed.",
+        "investigation_accept": "You mark the hospice. The company will clear its approach before looking for the missing travelers. There is no promise that anyone inside can still be brought out alive.",
+        "investigation_decline": "You tell the wagoner what the flour carrier saw. He unties the shoe bundles to look for names before finding somebody else willing to carry the inquiry further. Your company closes the matter.",
+        "approach": "The hospice smells of wet straw and spoiled flour. Its side gate hangs open over a torn vegetable bed. Something inside the yard strikes a shutter until one of the nails gives way. The dead have been moving between the rooms and the burial ground behind them. There is no way to search the hospice safely while they remain on their feet.",
+        "victory": "In a pantry behind a bolted door you find a living caretaker with a pot of rainwater. He had been too weak to move the bodies and had watched them rise. He points out where the travelers' belongings were stored; the shoes from the wagon now have names to return to. At the foot of a narrow bed lies a patched travelling coat. The caretaker says it belonged to an old soldier who reached the hospice with a ruined foot and stayed to repair its roof. The man died before the dead began walking.",
+        "defeat": "The hospice remains occupied by its dead. The company withdraws without completing the search. The wagoner will receive no certain account of the people whose bundles he carries, and the coat is not recovered.",
+        "reward": "The caretaker sits outside your cook tent with the travelling coat across his knees. He has washed the straw out of its lining and sewn a split seam with borrowed thread. Its old owner left it for the next person who needed one; there is no relative named in the hospice book. When a brother asks how a man with that foot could have repaired a roof, the caretaker shows him the broad leather loops inside the coat. The veteran tied his tools there and took the ladder one rung at a time. He offers you the garment, then asks for his needle back.",
+        "keep": "You accept the coat. The caretaker folds the repaired seam inward before handing it over, as though the next wearer might judge his sewing. The company keeps the garment; the dead travelers' belongings go back with their names.",
+        "leave": "You ask the caretaker to keep the coat for somebody who reaches the hospice without one. He puts it beside the other washed clothes. The company takes no garment and claims no payment for leaving it there."
+      },
+      "choices": {
+        "rumor_accept": "Hear the directions. We will decide after checking the account.",
+        "rumor_decline": "Keep our company out of this.",
+        "investigation_accept": "Mark the place. We will approach it on our own terms.",
+        "investigation_decline": "The account is not worth this fight. Close the matter.",
+        "fight": "Enter and fight the occupiers.",
+        "withdraw": "Leave the place alone. We will not return for the relic.",
+        "keep": "Keep Pilgrim's Coat for the company.",
+        "leave": "Leave the relic and close the matter."
+      }
+    },
+    {
+      "key": "bridgekeeper_spear",
+      "name": "Bridgekeeper's Spear",
+      "min_day": 55,
+      "site_name": "The Keeper's Crossing",
+      "terrain": "plains",
+      "enemy_group": "goblins",
+      "text": {
+        "rumor": "The carrier drops bent nails on your table. They cost him provisions at the first barricade and another demand at the second. He displayed the nail as instructed. The little fellow behind the shields said the first payment was for reaching the next payment.\n\nHe thinks goblins are using the old crossing's stores. He turned the load back before the arrows and has spent the return journey collecting opinions about the toll.\n\nOne of your men asks why he kept the nails. The carrier gathers them up. He has paid for very little else lately and intends to own these until someone gives him a better answer.",
+        "rumor_accept": "You ask how the keeper reached the workroom beneath the bridge. The carrier remembers a retired road mason and goes to find him, taking every one of the nails.",
+        "rumor_decline": "You push the nails back. The carrier says the long ford will cost him time, then finds himself unable to explain why time would be worse than another barricade. He leaves to try the ford.",
+        "investigation": "The mason's plan puts a broad working bank below the narrow bridge. His former apprentice has approached it recently and seen small shields, hooked spears and rebuilt screens where the keeper stored timber.\n\nThe old mason taps the firing lanes. He helped set them out for a garrison, and is offended to hear how well the occupiers have used them. His apprentice says this is an excellent reason not to stand in front of them.\n\nA maintenance chest may remain in the workroom. You can reach the bank from land, but no hidden path removes the goblin force between you and the door. The mason makes you copy the direction of the slope correctly before surrendering his plan.",
+        "investigation_accept": "You mark the landward approach and the repaired screens. The bank must be taken in a real fight before the chest can be searched. The mason asks you to bring back a description of what they have done to his barriers.",
+        "investigation_decline": "The plan goes back into its tube. The apprentice seems pleased you have accepted his opinion of the firing lanes. The keeper's room will stay unsearched by your company.",
+        "approach": "The landward bank has been cut into little firing positions. A loose plank rattles under a goblin's foot as it ducks behind a repaired screen. Others are moving out from the workroom with weapons ready. The bridge stands beyond them, but the ground your company must cross is open enough for arrows. There is no abandoned maintenance path that will spare you this fight.",
+        "victory": "The workroom's maintenance chest has survived under a collapsed shelf. Inside are spare pegs, a roll of copper wire and a spear with a socket repaired so often that the maker's mark is hidden. The keeper's book lists paid ferrymen, unpaid garrison wages and timber issued for emergency barriers. Its final instruction is to leave room behind the spear points for men driven back from the outer bank. A later hand has written that the garrison left first. The goblins used the barriers; they never opened the chest beneath them.",
+        "defeat": "The bank remains in the occupiers' hands. The company withdraws from the rebuilt barriers without reaching the maintenance chest. The carriers have not gained a safe road, and you have recovered no spear.",
+        "reward": "The mason pulls at the old wire round the spear socket. It holds. He points out the smith's collar beneath it, then a repair a keeper could have made without a forge.\n\nIn the book, men driven back from the outer bank are to find room behind the spearpoints. The mason reads the later complaint that the garrison left first. He closes the cover with a dusty palm.\n\n\"Good room to fall back into. We made certain of that.\"\n\nHe asks for a copy of the measurements. The spear lies on your blanket while he draws. Once finished, he picks his ruler up and leaves the weapon where you must decide what to do with it.",
+        "keep": "You keep the spear after the measurements are copied. The mason gives the binding one last pull. He says the man who tightened it knew how little wire was left. He takes his ruler and leaves you to find someone who can use the other end.",
+        "leave": "You bind the spear to the keeper's book for the mason. He has to change shoulders twice to find a comfortable way to carry it. Giving it back earns no payment; when he suggests the crossing will need another watch, you let the suggestion pass."
+      },
+      "choices": {
+        "rumor_accept": "Hear the directions. We will decide after checking the account.",
+        "rumor_decline": "Keep our company out of this.",
+        "investigation_accept": "Mark the place. We will approach it on our own terms.",
+        "investigation_decline": "The account is not worth this fight. Close the matter.",
+        "fight": "Enter and fight the occupiers.",
+        "withdraw": "Leave the place alone. We will not return for the relic.",
+        "keep": "Keep Bridgekeeper's Spear for the company.",
+        "leave": "Leave the relic and close the matter."
+      }
+    },
+    {
+      "key": "ashglass_crossbow",
+      "name": "Ashglass Crossbow",
+      "min_day": 60,
+      "site_name": "The Roofless Observatory",
+      "terrain": "hills",
+      "enemy_group": "ancient_dead",
+      "text": {
+        "rumor": "The instrument-maker asks to borrow a window. He has already scratched three trying to show his black glass against the light. The innkeeper tells him to borrow a wall instead.\n\nSold as part of an astronomer's sight, the fragment passes no light at all. Tilted sideways it shows fine ruled lines. He wants the matching piece from a ruined observatory, and has a rubbing which the dealer swore was a reliable guide.\n\nYour brother asks whether the dealer swore before or after being paid. The maker puts the glass away. That question has apparently occurred to him rather late.",
+        "rumor_accept": "You have him check the rubbing against the roads. He leaves a cloth on the table for the fragment you may recover, then remembers to take his own piece out of it before going.",
+        "rumor_decline": "You return the glass. The maker turns it once more towards the window. The innkeeper puts a hand over that part of the frame and suggests he look through the door on his way out.",
+        "investigation": "The observatory is on a ridge. The dealer's mountain is visible from it, which the maker admits was a less exact description than he paid for.\n\nA quarryman saw armoured figures among the fallen columns. Scavengers abandoned their picks on the track and have not collected them. He draws the service approach and refuses to draw any closer than his own boots reached.\n\nThe maker shows you the ruled edge and a piece of felt to protect it. He has copied the lines so often the wrong ones appear in his notes as well. He crosses those out. The Ancient Dead at the ruin will need defeating before anyone can collect the right fragment.",
+        "investigation_accept": "You take the felt and mark the service track. There is a real force of Ancient Dead on the ridge. The maker's proposed payment is work on the recovered glass, not a crown advance.",
+        "investigation_decline": "You hand the felt back. The quarryman pockets his chalk and leaves at once. The maker remains over the rubbing, trying to extract a better road from a line that has already disappointed him.",
+        "approach": "A broken ring of columns stands above the service track. Between them, armoured skeletons turn as the company comes onto the ridge. Several carry shields scarred by recent picks. The quarryman's account was accurate about the occupants, at least. The glass will have to wait until there is nobody left standing between your men and the fallen instrument mount.",
+        "victory": "The instrument mount lies on its side, its bronze fittings twisted around a heap of opaque glass. Most fragments have plain broken edges. One has ruled lines matching the maker's rubbing, protected beneath the lip of a stone socket. You lift it into the felt rather than trying to see through it. Nearby, a scavenger's notebook shows a drawing of the same mount with an eye pressed to the wrong end. There is no account of what he expected to see. You have the piece the maker described, but its intended use still needs explaining.",
+        "defeat": "The company comes off the ridge without the ruled fragment. The observatory's defenders have not been overcome. Whatever the maker could have built from its glass will remain an unfinished proposal.",
+        "reward": "The maker has a stock, a bow and an argument ready. The recovered lines are not a star chart. They are corrections, each scratched across an earlier error. He shows you three in his own notes before admitting that these were made this morning.\n\nHe fits the glass into the crossbow's sight and aims at a split plank. The first bolt misses. He adjusts, shoots again and puts the second nearer the split. Your brother asks which marks he will scratch out now.\n\nThe maker offers the finished weapon for the recovered piece and permission to keep the notes. The first bolt remains in the fencepost where everyone can see the need for his work.",
+        "keep": "You accept the crossbow. He wraps the sight and follows it towards the baggage until a brother tells him they know glass breaks. The maker says people who know this are usually the ones who do it. He returns to his notes before you can charge him for the fencepost.",
+        "leave": "You decline the crossbow and leave him the fragments. There is no other payment. He sets the weapon beside the failed first shot and begins another measurement, apparently finding the refusal a less troublesome correction."
+      },
+      "choices": {
+        "rumor_accept": "Hear the directions. We will decide after checking the account.",
+        "rumor_decline": "Keep our company out of this.",
+        "investigation_accept": "Mark the place. We will approach it on our own terms.",
+        "investigation_decline": "The account is not worth this fight. Close the matter.",
+        "fight": "Enter and fight the occupiers.",
+        "withdraw": "Leave the place alone. We will not return for the relic.",
+        "keep": "Keep Ashglass Crossbow for the company.",
+        "leave": "Leave the relic and close the matter."
+      }
+    },
+    {
+      "key": "hollow_kings_buckler",
+      "name": "The Hollow King's Buckler",
+      "min_day": 65,
+      "site_name": "The Small King's Barrow",
+      "terrain": "hills",
+      "enemy_group": "ancient_dead",
+      "text": {
+        "rumor": "The antiquarian wants to show you a king who could afford almost no shield. The burial rubbing depicts a man with a crown, a spear and a little round buckler held close to his ribs. The title beneath him translates, by the antiquarian's account, as king of a single valley. His neighbors remembered a shield that refused to die. The dealer who sold the rubbing remembered a mound that still had something walking inside. The antiquarian has paid for the paper already and has no wish to pay for an armed recovery before hearing your view.",
+        "rumor_accept": "You ask where the rubbing was made. The antiquarian will consult the dealer's notes and bring a route rather than another translation. No king's possession has yet been promised to the company.",
+        "rumor_decline": "You leave him to measure the shield on his paper. He has a ruler ready and seems content to argue with it. Your company will not open the barrow for him.",
+        "investigation": "The dealer's notes identify a low barrow beside a collapsed stone boundary. The antiquarian has checked the symbols against two older rubbings and points out the same small shield in all three. The last visitors heard armoured feet below the mound and fled before finishing their work. You would be entering an occupied burial, not excavating an empty field. The antiquarian asks for an account of the shield's construction if it survives. He does not ask you to preserve the people or things still carrying weapons inside.",
+        "investigation_accept": "You copy the boundary stones and approach. The Ancient Dead must be defeated before the burial can be examined. The antiquarian will be allowed to study what you find, not to claim it by having bought the first rubbing.",
+        "investigation_decline": "You give back the notes. A king of one valley can keep his burial unopened by your company. The antiquarian rolls his paper around the ruler and begins looking for a different expedition.",
+        "approach": "Loose soil has fallen across the barrow's threshold. Beneath it, iron moves against stone. The first armoured figure climbs into the light carrying a shield broader than the one on the rubbing. Others follow behind it. The mound contains more than its king, and none of its armed occupants is waiting for a translation before advancing.",
+        "victory": "The little buckler is fixed to the inside of a broken stone lid. Its leather has rotted, but the bronze boss is intact. When you lift it, something rattles inside. A slit beneath the rim opens onto repair strips, spare rivets and a narrow punch. Around the boss are holes from several successive fittings, some neatly filled and others merely covered. The king's household kept enough material inside the shield to mend it again. That explains part of its reputation. It does not explain why the repair strips are cleaner than the lining that held them.",
+        "defeat": "The company withdraws from the mound before the burial can be searched. The little shield remains unexamined. You have no recovered buckler to offer the antiquarian, and the barrow will not be attempted again.",
+        "reward": "The antiquarian lays the repair strips beside his rubbing. He counts three different patterns of rivet holes and stops calling the shield indestructible. Generations of work could account for the fittings, though he cannot date the last repair. He asks permission to copy the marks on the boss. Its small size still troubles him: a ruler who expected to survive should have carried something larger. You have a buckler that was kept useful long after most shields would have been burned. He puts down his ruler and threads a fresh strap through the fittings. It takes him two tries to find holes that still hold.",
+        "keep": "You keep the buckler after the antiquarian finishes his copy. Its little store of repair metal remains inside the boss. The company gains the shield itself, with no promise that its old reputation will save a careless wearer.",
+        "leave": "You entrust the buckler to the antiquarian for preservation with the burial account. He wraps the repair strips separately so they will not be lost in the boss. The company takes no shield or payment."
+      },
+      "choices": {
+        "rumor_accept": "Hear the directions. We will decide after checking the account.",
+        "rumor_decline": "Keep our company out of this.",
+        "investigation_accept": "Mark the place. We will approach it on our own terms.",
+        "investigation_decline": "The account is not worth this fight. Close the matter.",
+        "fight": "Enter and fight the occupiers.",
+        "withdraw": "Leave the place alone. We will not return for the relic.",
+        "keep": "Keep The Hollow King's Buckler for the company.",
+        "leave": "Leave the relic and close the matter."
+      }
+    },
+    {
+      "key": "late_bell",
+      "name": "The Late Bell",
+      "min_day": 55,
+      "site_name": "The Abandoned Bell Foundry",
+      "terrain": "hills",
+      "enemy_group": "brigands",
+      "text": {
+        "rumor": "The carter insists that the foundry bell rings after sunset. Its master died in a bad casting, and the bell cracked before anybody raised it into a tower. He would like somebody to explain the noise without sending him back to hear it.\n\nThere were men shouting as well. About a mule, he thinks. Your brother asks whether the mule was ringing the bell. The carter says the animal sounded frightened enough to try.\n\nThe foundry has metal worth finding and people already finding it. He supplies that part after you begin to lose interest in the bell.",
+        "rumor_accept": "You ask who worked there. The carter names a moulder with a long opinion of the dead master and promises to bring him when he can be persuaded to discuss the lower stores instead.",
+        "rumor_decline": "You recommend the longer road. The carter agrees so promptly that your brother asks why he stopped to tell you. He says good advice sometimes sounds better from someone armed.",
+        "investigation": "The moulder draws the cart gate large enough for you to understand what can pass through it, then makes the stair to the pattern room very small. He used to carry heavy work down it and has not forgiven whoever designed it.\n\nThe present occupants cut lead from the roof and strike the cracked bell to drive frightened pack animals towards the yard. Brigands, the moulder says; proper workmen would know what a roof costs.\n\nBelow, his master kept a short mace with bell-metal flanges around an iron core. It was never sold by weight. He draws its socket beside the stair. To reach it, you must first clear the armed men living in the workshops.",
+        "investigation_accept": "You copy the gate and lower stair. The brigands must be defeated before the pattern room can be searched. The moulder asks you to leave the cupboard hinges alone if there is any other way in.",
+        "investigation_decline": "The moulder erases the little stair with his thumb. He has work elsewhere and prefers discussing a foundry he can enter without an armed company. The old mace remains beneath its present occupants.",
+        "approach": "The cracked bell hangs crookedly from a beam above the yard. A man with a hammer is striking it while his companions drive a stolen mule between the sheds. They stop when your company reaches the gate. The hammerman drops his tool and takes up a proper weapon. Whatever the foundry used to make, its current tenants know what the yard is useful for now.",
+        "victory": "In the pattern room a cracked ceremonial bell rests on its side above a closed cupboard. The short mace is wrapped in sacking inside. Its dull yellow flanges meet an iron collar above the socket. A file has left bright marks along one casting seam. A scrap of instruction is pinned to the cupboard: the bellman is to follow the first ranks, carry a spare light and strike after the front has made room. Below it are tool accounts, not a sacred rule. The foundry gave one man a job that began after everybody else had rushed forward.",
+        "defeat": "The company leaves the yard without securing the lower stores. The bell foundry and its old weapon remain in the brigands' hands. Any metal taken from there will belong to another recovery.",
+        "reward": "The moulder tests the mace socket with an awl and announces that something in the foundry was cast properly. He expected a crack. His old master, he says, would have asked whether he intended to be disappointed by that as well.\n\nIn militia practice the bellman followed the first ranks, carrying a spare light and waiting until there was room to strike. The moulder demonstrates the wait more convincingly than the blow. Your nearest brother moves out of reach.\n\nSomeone called the bell metal lucky once. The moulder says his master had a great deal of it and charged for its reputation afterwards. He puts the heavy little weapon down. No surviving foundry owner is offering to buy it from you.",
+        "keep": "You keep the mace. The moulder waits beside the baggage until the awl is found and returned. He has seen what happens to tools near a company packing a valuable object. With it back in his sleeve he considers the day's instruction complete.",
+        "leave": "You give him the mace to carry with the surviving patterns. He suggests somebody might reopen the foundry. You suggest somebody else might carry the bell. Neither proposal attracts money, and he leaves with the smaller piece of metal."
+      },
+      "choices": {
+        "rumor_accept": "Hear the directions. We will decide after checking the account.",
+        "rumor_decline": "Keep our company out of this.",
+        "investigation_accept": "Mark the place. We will approach it on our own terms.",
+        "investigation_decline": "The account is not worth this fight. Close the matter.",
+        "fight": "Enter and fight the occupiers.",
+        "withdraw": "Leave the place alone. We will not return for the relic.",
+        "keep": "Keep The Late Bell for the company.",
+        "leave": "Leave the relic and close the matter."
+      }
+    },
+    {
+      "key": "watchmans_token",
+      "name": "Watchman's Token",
+      "min_day": 40,
+      "site_name": "The Silent Toll Fort",
+      "terrain": "plains",
+      "enemy_group": "undead",
+      "text": {
+        "rumor": "The tax driver has empty chests and a cousin missing from the toll fort. The collection slate is six days old. The gate remained shut however loudly he explained what the wagon had come for.\n\nTravellers are using the ditch around the place. He says the cousin's family may be charged if someone calls it desertion. Asked whether he thinks that is what happened, he begins describing the locked gate again.\n\nHe has no purse for a rescue. He offers to repeat everything he saw, if you will listen without first deciding what an empty tax chest means.",
+        "rumor_accept": "You ask for the last carrier to enter the fort. The driver knows who brought the lamp oil and goes to find him, leaving the chests open as though someone might otherwise accuse him of hiding what is missing.",
+        "rumor_decline": "You leave him with the empty wagon. He shuts the chests one at a time, stopping at each latch to make certain. The fort will have to receive its inquiry from someone else.",
+        "investigation": "The oil carrier remembers the captain paying in the yard. His men were still eating when he ordered the shutters barred. Fresh marks crossed the ditch wall; a body was caught beneath the footbridge.\n\nHe told the carrier that attacks had come after sunset for several nights. Leave by daylight, he said, and bring no more oil until summoned.\n\nThe carrier has kept the unused space in his wagon since. No summons came. He can show a landward approach and the gate he used. He will not guess whether the captain, the driver's cousin or anyone else remains alive inside. When the tax driver asks him again, he gives the same answer with less patience.",
+        "investigation_accept": "You mark the landward approach. The yard must be cleared by force before the rooms can be searched. The tax driver asks you to bring the names you can establish. You promise him that much.",
+        "investigation_decline": "You let the carrier go and tell the driver what you have heard. He asks whether he may repeat it to the families. You give him the account without giving the missing men an ending.",
+        "approach": "The collection slate is still hanging outside the gate. Through a split board you can see bodies moving in the yard, wearing pieces of the watch's coats. One has caught its sleeve on the broken footbridge and keeps pulling. Others turn toward the sound of your company. The fort has stopped collecting tolls for a reason the driver would not have wanted confirmed this way.",
+        "victory": "The captain is among the dead in the inner watch room. His duty token lies under the overturned table, a little piece of metal notched down both sides. On the wall beside it are the night assignments. He kept several men resting while others watched, then changed their places without putting the whole garrison to work at once. The final slate has no relieving names. You search the rooms for survivors and gather the papers that can be read. The token is small enough to carry back with the account of what happened here.",
+        "defeat": "The dead still hold the toll fort when the company falls back. You cannot give the driver an account from the inner rooms, and no duty token has been recovered. The inquiry ends short of the watch captain's table.",
+        "reward": "The driver reads the copied watch slate. He stops at the captain, then asks which other names you can match to bodies. You mark the ones you know. He puts a finger over a blank and asks once more. You leave it blank.\n\nThe duty token rests on the table. Its notches are worn where a thumb could follow the watches without leaving a spear. The driver tries the motion, then sets it down.\n\n\"They'll ask about the money first.\"\n\nHe takes the papers for the families. The token was issued for counting nights, not struck for the tax chest. You may keep it or send it back with the known names.",
+        "keep": "You keep the token. The driver separates the identified names from the unanswered ones before folding the papers. A brother reaches for the little metal piece and finds its notches with his thumb. He puts it away when the next watch is called.",
+        "leave": "You put the token with the driver's papers. Its edges catch a fold; he wraps it separately and checks the names beneath. Nothing from the tax chest changes hands. He goes back to the wagon carrying the part he did not come to collect."
+      },
+      "choices": {
+        "rumor_accept": "Hear the directions. We will decide after checking the account.",
+        "rumor_decline": "Keep our company out of this.",
+        "investigation_accept": "Mark the place. We will approach it on our own terms.",
+        "investigation_decline": "The account is not worth this fight. Close the matter.",
+        "fight": "Enter and fight the occupiers.",
+        "withdraw": "Leave the place alone. We will not return for the relic.",
+        "keep": "Keep Watchman's Token for the company.",
+        "leave": "Leave the relic and close the matter."
+      }
+    },
+    {
+      "key": "saints_rib",
+      "name": "Saint's Rib",
+      "min_day": 80,
+      "site_name": "The Surgeon's Ossuary",
+      "terrain": "hills",
+      "enemy_group": "undead",
+      "text": {
+        "rumor": "The grave robber has three finger bones for sale. One is horn. He tells you this himself, hoping you will admire the honesty before asking about the other two.\n\nHis inventory of misplaced property is shaped much like a map. Below the old field hospital lies an ossuary with relics of a battlefield saint, carried by men said to have survived fatal wounds. He would rather sell directions than another finger.\n\nYour brother asks what stopped him bringing the rest. The robber shows the door on the inventory and says something below it was feeding. He thinks a company should be able to make a better inspection.",
+        "rumor_accept": "You ask him to find someone who can read the burial marks. He packs the fingers away with the horn one separate, apparently considering the distinction an important first step in your agreement.",
+        "rumor_decline": "You return the false finger. He says it was plainly marked as a copy until somebody lost the label. Your brother asks whether the map has its own label. The robber folds it before leaving.",
+        "investigation": "The former army surgeon identifies a dressing station where the robber saw a saint's chamber. Some burial marks are places; others list splints, dressings and clean water. He follows them into the room below the old hospital.\n\nThe robber describes bodies climbing between the graves and feeding near the lower door. The surgeon asks what he left behind. The man begins to list fingers. Your brother makes him start with the dead.\n\nThere is a real ossuary, and undead occupants to defeat before it can be searched. The surgeon asks you to keep any written treatment notes apart from the saints. He has already seen enough of the fingers.",
+        "investigation_accept": "You copy the lower approach. The company must fight the undead before examining the burial. The surgeon lends clean wrapping and asks that anyone finding a text refrain from using it to pack a loose bone.",
+        "investigation_decline": "You leave the burial inventory. The surgeon keeps a copy of the supply marks. The robber asks whether that part has any value; the answer is more about work than he hoped to hear.",
+        "approach": "The ossuary's lower door has been forced inward. Bones lie mixed with the splinters, and the air beyond it smells worse than an old burial ought to smell. Figures in torn hospital wrappings move among the graves. The robber did not invent the danger to improve the price of his paper. You will have to clear the approach before deciding how much else he got wrong.",
+        "victory": "The lower room contains enough relics for several saints. Finger bones have been cut from horn, teeth drilled to fit new roots, and strips of rusty iron labelled as instruments of a martyrdom. In an unadorned box you find a rib with a healed fracture held by a little iron pin. The supply marks continue inside the lid, alongside notes on setting jaws and draining wounds. Whoever kept this box knew the work of a battlefield surgeon. The rib may be that person's own, though nothing in the room proves it. You wrap it separately from the false fingers.",
+        "defeat": "The company withdraws before the lower room is secured. The ossuary keeps its bones, its forgeries and whatever else the grave robber feared. No relic was recovered, and this expedition will not be repeated.",
+        "reward": "Under the cooking lamp the surgeon shows you where bone healed round the pin. Whoever bore the fracture lived with it afterwards. He turns the little rib so you can see without pretending that this settles the saint.\n\nThe notes use field-surgeon shorthand. One mark makes him laugh, briefly: a familiar complaint about bandages written by a hand long dead. He asks to keep a copy.\n\nHe will mount the bone so it can be carried without breaking. While finding a fit he pushes the horn fingers away from the lamp. Your brother asks whether they should be buried as well. The surgeon recommends the fire and gets back to the genuine fracture.",
+        "keep": "You take the mounted rib. The surgeon shows the old pin through its wrapping and makes no promise for the next man wearing it. He copies the treatment notes while a brother watches the horn fingers burn. One curls before either of the others does.",
+        "leave": "You leave the rib for burial without a saint's price. The surgeon keeps the pin in place while wrapping it. The notes stay beside his lamp. When your men gather the other false relics, he points out which scraps are worth burning for ordinary heat."
+      },
+      "choices": {
+        "rumor_accept": "Hear the directions. We will decide after checking the account.",
+        "rumor_decline": "Keep our company out of this.",
+        "investigation_accept": "Mark the place. We will approach it on our own terms.",
+        "investigation_decline": "The account is not worth this fight. Close the matter.",
+        "fight": "Enter and fight the occupiers.",
+        "withdraw": "Leave the place alone. We will not return for the relic.",
+        "keep": "Keep Saint's Rib for the company.",
+        "leave": "Leave the relic and close the matter."
+      }
+    },
+    {
+      "key": "last_yew",
+      "name": "The Last Yew",
+      "min_day": 60,
+      "site_name": "The Far Hunter's Lodge",
+      "terrain": "forest",
+      "enemy_group": "deserters",
+      "text": {
+        "rumor": "An old forester sits down at your table without being invited. He lays an arrow beside your cup. Its head has been driven clean through a piece of mule harness.\n\n\"They killed the beast from the watch shelter,\" he says. \"We were still below the boundary stone. No bow ought to carry that far.\"\n\nThe men at the next table have been listening. One makes a sign with two fingers and names the Far Hunter. The forester tells him to shut his mouth.\n\n\"My father called him that. His father called him something else. Doesn't matter. Armed men have taken our lodge, and they've found the bow we kept there.\"\n\nHe turns the harness over. There is dried blood in the seam. He would like you to speak to the woman who lost the mule.",
+        "rumor_accept": "You slide the arrow back across the table. The forester leaves it there.\n\n\"So she knows you heard me,\" he says.\n\nHe gives you the woman's name, Marta, and the place where the charcoal carts stop. Before leaving, he covers the arrowhead with a scrap of leather. Your innkeeper has been watching its point near his table.",
+        "rumor_decline": "You push the arrow back. The forester starts to speak, then gathers it up with both hands.\n\nAt the next table somebody asks what the Far Hunter charges for mercenaries. The old man stops beside him. For a moment the room waits. Then he walks out, taking the bloodied harness with him.",
+        "investigation": "Marta meets you beside a cart with one mule in traces made for two. The old forester has told her to expect you. She listens while you describe the watch shelter, then shakes her head.\n\n\"Hunting lodge. The lord's men called it a watch shelter when they started charging us to pass it. The lord's dead. His men still want their money.\"\n\nShe draws the trail in charcoal on a plank. Beyond a stand of windfallen trees lies the lodge and a little stone altar. Her grandfather tended it. He left one arrow there after every winter hunt.\n\n\"For an old god?\" you ask.\n\n\"For coming home. That's what he told us. The priest said the Far Hunter was a man. Grandfather let him say it.\"\n\nShe marks a second approach behind the charcoal pits. The bow, she says, was wrapped in red cloth above the hearth. The men have already shot one person who went to ask for it back.",
+        "investigation_accept": "You copy the approach behind the pits. Marta rubs the drawing from the plank before a passing carter can study it.\n\n\"If the cloth is still there, bring that too. My mother stitched it.\"\n\nShe takes the surviving mule by its bridle and leads it away from the road. The cart will have to wait.",
+        "investigation_decline": "You leave the plank where it lies. Marta studies the marks, then wipes them away with a handful of damp ash.\n\n\"I'll tell them you heard us,\" she says.\n\nThe old forester is waiting beside the mule. He looks at your hands before he looks at your face. Neither asks you a second time.",
+        "approach": "The little altar has been used as a chopping block. Arrow shafts lie mixed with split kindling, their feathers crushed into the mud. Above it, smoke rises from a low stone lodge.\n\nA sentry calls down that the road is closed. Behind him a man in a faded military coat brings a long bow to the doorway. Its upper nock is pale horn, carved with an antler. He does not draw it. He has enough men coming out of the lodge to make a show of letting them work instead.\n\nYou tell him the people below want their bow and their road back. He asks how much they paid you. When you make no answer, he grins and orders his men down the slope.\n\nOne of them kicks the ruined arrows aside to find his footing.",
+        "victory": "Inside the lodge you find the red cloth under a heap of confiscated coats. A woman has repaired it so often that almost none of the first stitching remains. The bow lies across the hearthstones, unstrung, its dark wood polished smooth where generations of hands have held it.\n\nThe man in the military coat kept a list of payments. Beside some names are measures of charcoal and venison. Beside others, small crosses. You put the book with the cloth.\n\nOutside, a brother draws the bow far enough to test the limbs. They bend evenly, without a creak. He lets the string forward with care.\n\nThe stone beneath the chopping marks bears the same little antler as the horn nock. Some of the arrows in the mud are too old and weathered to have been brought by the men you killed. You have the company gather those apart from the firewood.",
+        "defeat": "The company falls back below the lodge. A shot follows the last man into the trees, and wood chips sting his neck where it strikes the trunk beside him.\n\nThe men on the slope do not pursue far. They have their fire, their road and the bow. You get the wounded moving before they decide to come farther. The old forester will have to hear that the lodge is still occupied.",
+        "reward": "Marta reaches your camp with two charcoal burners and a small iron-bound box. They have already seen the bodies at the lodge. Before she asks about the bow, she asks for the names in the book.\n\nYou give it to her. The burners stand close while she turns the pages. Once, she touches a cross with her thumb.\n\nThe box holds twelve hundred crowns. The villages have sold their winter cutting rights to raise it. Marta offers the money for the bow, to be returned to the lodge with the cloth and the old arrows.\n\n\"Will anyone shoot it?\" you ask.\n\n\"If somebody comes up the road again.\"\n\nThe old forester has come too. He stays behind the others, looking at the bow rather than the money. Asked whether it belongs to his Far Hunter, he gives a tired shrug.\n\n\"Never met him. I know whose hands have kept it.\"\n\nYou can keep what the company recovered, take the villagers' price, or send the bow home without emptying their box.",
+        "keep": "You return the book and the old arrows. The bow stays with the company.\n\nMarta closes the money box. She asks for her mother's cloth, and you have it brought to her. There is no argument, which makes the packing take longer than it should.\n\nThe forester remains until the others have gone. He runs a finger along the little antler in the horn.\n\n\"Oil the wood,\" he says. \"Don't leave it strung in the rain.\"\n\nThen he follows the charcoal burners back down the road.",
+        "leave": "You wrap the bow in the repaired cloth and lay the old arrows beside it. Marta begins to open the box. You put your hand on the lid.\n\nShe looks at the company, then at the bow. The burners have enough sense to say nothing. They carry it between them when they leave, although either could have managed it alone.\n\nThe forester stays a moment to collect a strip of leather from the ground. He binds the arrowheads so they will not cut the cloth."
+      },
+      "choices": {
+        "rumor_accept": "We will hear her account.",
+        "rumor_decline": "Find another company.",
+        "investigation_accept": "Show us the approach behind the pits.",
+        "investigation_decline": "We cannot take this on.",
+        "fight": "Take the lodge.",
+        "withdraw": "Withdraw. The lodge stays theirs.",
+        "keep": "Keep The Last Yew for the company.",
+        "leave": "Return the bow and refuse the money."
+      },
+      "alternate": {
+        "crowns": 1200,
+        "label": "Return the bow for 1,200 crowns.",
+        "text": "The charcoal burners count the money while Marta wraps the bow. A few of the coins are green from having lain buried. Several are worn nearly smooth.\n\nShe gives you the last stack and asks whether the count is right. It is.\n\nThe forester shoulders the bundle. As they leave, one of your men asks whether a god's bow is worth twelve hundred crowns. Marta hears him. She says that was all they could raise."
+      },
+      "followup": {
+        "text": "While the company is checking its weapons, a brother brings you a narrow strip of linen. It was caught beneath the bow's leather grip. On it, somebody stitched the same little antler that marked the altar above the charcoal pits.\n\nHe asks whether you want it cut away. The leather will sit flatter without it.\n\nYou turn the bow in your hands. The grip has been renewed several times. Each repairer worked around that scrap of cloth. It would have taken less trouble to cut it off years ago.\n\nOne of the men remembers the old forester's instructions: oil the wood, keep the string out of the rain. Nothing about prayers. Another says a man who lived beside an altar might not think to explain those.\n\nThe brother waits with his knife shut. Whatever name the hunters gave the thing in their woods, they kept this bow long enough for the first leather to wear through. Now the company has it, and the next repair is yours.",
+        "label": "Work around the cloth. It can stay.",
+        "receipt": "The brother puts his knife away and threads a fresh binding round the old linen. Before returning the bow, he presses the grip between his palms to make certain nothing slips.\n\nThe little antler disappears beneath the leather again."
+      }
+    }
+  ]
+}

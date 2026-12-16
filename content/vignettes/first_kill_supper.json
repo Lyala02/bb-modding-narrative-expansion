@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_first_kill_supper",
+  "title": "Before His Supper Cools",
+  "image": "gfx/ui/events/ne_081_extra_spoon.png",
+  "rarity": "uncommon",
+  "family": "battle_aftermath",
+  "tags": [
+    "camp",
+    "history",
+    "food"
+  ],
+  "cooldown_days": 180,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 5,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "night"
+  },
+  "participants": [
+    {
+      "id": "brother",
+      "query": "any",
+      "recent_fact": {
+        "id": "first_lifetime_kill",
+        "within_days": 3
+      }
+    }
+  ],
+  "text": [
+    "first_kill_supper_opening",
+    "first_kill_supper_decision"
+  ],
+  "choices": [
+    {
+      "id": "bench",
+      "label": "Sit here with us. Pass him the bread.",
+      "text": "You make room on the bench and give him the bread. The man with the question is told to pass a bowl instead. Talk turns to a broken cup, and {brother} points out that it was broken when he borrowed it. He starts eating while two men dispute this.",
+      "effects": [
+        {
+          "id": "mood_small_up",
+          "actor": "brother"
+        }
+      ]
+    },
+    {
+      "id": "quiet",
+      "label": "Take the warm place by the baggage. Eat in your own time.",
+      "text": "You put his bowl by the sheltered baggage and set the bread beside it. He moves over without explaining. Later a man comes for the serving bowl and finds it scraped clean. {brother} asks for another piece of bread before the fellow can ask anything else.",
+      "effects": []
+    }
+  ],
+  "template": "first_kill_supper",
+  "tone": "reflective",
+  "length": "short",
+  "review": {
+    "brief": "A brother with a newly observed first lifetime kill has left his supper untouched; offer company or a quiet place.",
+    "status": "sampled",
+    "reviewer": "Codex targeted follow-up, 3 November 2026",
+    "notes": "Targeted response to docs/PROSE_REVIEW_0_15_6.md. Complete branches and conditional compositions checked; only prose and this editorial metadata are revised. Existing selectors, freshness, tokens and effects are preserved. Source/rendered qualification is recorded in the 0.15.7 receipt; human prose acceptance remains open."
+  },
+  "freshness": {
+    "actor": "brother",
+    "fact": {
+      "id": "first_lifetime_kill",
+      "within_days": 3
+    }
+  }
+}

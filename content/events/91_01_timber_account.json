@@ -1,0 +1,56 @@
+{
+  "schema_version": 2,
+  "template": "road_company",
+  "id": "event.ne_pilot_timber_account",
+  "state_prefix": "NE.Pilot.timber_account",
+  "title": "The Timber Account",
+  "image": "gfx/ui/events/ne_road_mire.png",
+  "weight": 2,
+  "text": "The carpenter sets a notched strip beside your wages. You move it out of the way. He moves it back.\n\n\"Twelve boards. Forty crowns.\"\n\nYour baggage went into a flooded yard. The boards went beneath its wheels. Some broke; the rest are still in mud your men declined to dig. Forty crowns was the price before the first one went down.\n\n%witness% recognizes the strip. He helped carry the timber and remembers promising to return the sound pieces. He looks at the wagon's drying wheels.\n\n\"None sound?\" the carpenter asks.\n\nYour brother shakes his head.\n\n\"Then it was a useful yard. I've had men break fewer getting out of worse.\"\n\nHe takes his cap off, sees the time you are taking with the wages and puts it on again. There is work waiting for him. He would rather be paid for this work before leaving to be paid for that.",
+  "schedule": {
+    "key": "timber_account",
+    "family": "company",
+    "minimum_day": 10,
+    "cooldown_days": 30,
+    "maximum_occurrences": 1
+  },
+  "setting": {
+    "terrain": "any",
+    "time": "day",
+    "minimum_roster": 2
+  },
+  "actors": [
+    {
+      "id": "witness",
+      "profile": "brother"
+    }
+  ],
+  "choices": [
+    {
+      "id": "Pay",
+      "label": "Forty crowns. The company used the timber.",
+      "text": "You count forty crowns into his hand. He cuts across all twelve notches and leaves the strip beside your book.\n\n%witness% asks whether the broken boards can stay in the yard.\n\n\"Fetch them out if you like. I'll sell you the next twelve a little cheaper.\"\n\nYour brother declines. The carpenter counts his coins once more while walking away, managing it without the strip you have just bought.",
+      "requires": {
+        "crowns": 40
+      },
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "crowns",
+          "amount": -40
+        }
+      ]
+    },
+    {
+      "id": "Refuse",
+      "label": "The boards are still in the yard. Take them back.",
+      "text": "The carpenter asks whether you would care to dig the boards out. When you refuse that as well, he takes his tally and puts it beneath the band of his cap.\n\n\"Easy to find next time.\"\n\n%witness% follows him as far as the last cart. When he returns he checks the lashings without asking for help. Before the column moves, he asks which boards you intend to borrow when the wheels go in again."
+    }
+  ],
+  "when": "PilotWhen",
+  "on_enter": "PilotPrepare",
+  "on_preflight": "PilotPreflight",
+  "on_prompt": "PilotPrompt",
+  "on_choice": "PilotChoice",
+  "on_result": "PilotResult"
+}

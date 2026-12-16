@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_kindling_stack",
+  "title": "The Wood Underneath",
+  "image": "gfx/ui/events/ne_081_new_banner.png",
+  "rarity": "common",
+  "family": "camp_fuel",
+  "tags": [
+    "camp",
+    "fire",
+    "background_work"
+  ],
+  "cooldown_days": 110,
+  "maximum_occurrences": 3,
+  "requirements": {
+    "minimum_day": 5,
+    "minimum_roster": 3,
+    "terrain": "any",
+    "time": "any"
+  },
+  "participants": [
+    {
+      "id": "woodman",
+      "query": "any",
+      "backgrounds": [
+        "background.lumberjack"
+      ]
+    },
+    {
+      "id": "stacker",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "kindling_stack_opening",
+    "kindling_stack_decision"
+  ],
+  "choices": [
+    {
+      "id": "restack",
+      "label": "Restack it. Small wood at the sheltered end.",
+      "text": "You hold the pile while the twigs come out. {woodman} roofs that end with broad split pieces. A man comes for fuel and immediately reaches for the roof. {stacker} stops him with such force that the lumberjack has to turn away to hide his grin.",
+      "effects": []
+    },
+    {
+      "id": "split",
+      "label": "Split enough for the next watch. Leave the pile standing.",
+      "text": "{woodman} finds a crack and lets {stacker} do the splitting. Dry pieces go beside the coals. On the last swing the stacker asks whether his original pile may be left alone now. The lumberjack makes a great show of checking whether it is still upright.",
+      "effects": []
+    }
+  ],
+  "template": "kindling_stack",
+  "tone": "mundane",
+  "length": "short",
+  "review": {
+    "brief": "A lumberjack finds the dry kindling buried under wet logs; reorder the stack or split a little dry heartwood.",
+    "status": "sampled",
+    "reviewer": "Codex editorial rewrite, 2 November 2026",
+    "notes": "Revised from the 2 November full-library assessment. Source and rendered checks are recorded in the new delivery receipt; historical R6 reviews do not certify these words. Human taste remains separate."
+  }
+}

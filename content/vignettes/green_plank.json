@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_green_plank",
+  "title": "The Green Plank",
+  "image": "gfx/ui/events/ne_081_carter_room.png",
+  "rarity": "common",
+  "family": "camp_stores",
+  "tags": [
+    "camp",
+    "wagon",
+    "craft"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 9,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "day"
+  },
+  "participants": [
+    {
+      "id": "cutter",
+      "query": "any",
+      "backgrounds": [
+        "background.lumberjack"
+      ]
+    },
+    {
+      "id": "carter",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "green_plank_opening",
+    "green_plank_decision"
+  ],
+  "choices": [
+    {
+      "id": "fit",
+      "label": "Nail it in. We will watch for the warp.",
+      "text": "{cutter} lets the plank down. {carter} drives the nail, seats the board and adds another fastening.\n\nThe sacks go back onto a closed bed. {cutter} marks the new board with chalk and tells {carter} to look at it when the wood dries. {carter} checks the underside of the load before agreeing.",
+      "effects": []
+    },
+    {
+      "id": "open",
+      "label": "Rope the sacks onto the sound boards for now.",
+      "text": "{carter} pulls the nail and lays the green plank on top of the load. {cutter} shows him how to keep the smaller bundles from working toward the gap.\n\nThey both test the lashings. {carter} makes one of the knots again after {cutter} has turned away, then climbs down and takes the reins.",
+      "effects": []
+    }
+  ],
+  "template": "green_plank",
+  "tone": "mundane",
+  "length": "short",
+  "review": {
+    "brief": "A lumberjack's knowledge supports an immediate cart repair versus temporary restraint decision. The other man needs no caravan-hand background.",
+    "status": "sampled",
+    "reviewer": "Codex editorial revision; independent root review pending",
+    "notes": "Complete prompt and both outcomes rewritten from the implementation candidate. Native acceptance and human taste remain unclaimed."
+  }
+}

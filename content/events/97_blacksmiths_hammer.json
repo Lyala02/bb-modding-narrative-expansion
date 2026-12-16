@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_blacksmiths_hammer",
+  "state_prefix": "NE.BlacksmithsHammer",
+  "title": "The Blacksmith's Hammer",
+  "image": "gfx/ui/events/ne_blacksmiths_hammer.png",
+  "weight": 2,
+  "pack": "Stories",
+  "text": "You stop at a burned smithy to ask about the road ahead. The smith is pulling nails from the door with one hand. The other is bound up in a dirty rag.\n\n\"The man who set the fire was still here when I got back. I went at him with my hammer. One blow and the rivets came out of both our coats. His fell open. So did mine. I hadn't seen his knife.\"\n\nHe points to the hammer on the anvil. \"You can take it. I've got a lighter one at my sister's place. Might still be able to work with that.\"",
+  "conditions": [
+    {"type": "Once"},
+    {"type": "MinimumDay", "day": 45},
+    {"type": "Unpaused"},
+    {"type": "Travelling"},
+    {"type": "CompanyPresent"},
+    {"type": "StashRoom"}
+  ],
+  "actors": [],
+  "choices": [
+    {
+      "id": "Take",
+      "outcome": "kept",
+      "label": "We'll take it.",
+      "text": "One of your men takes the hammer down. The smith puts his pliers back to the door. You hear him swearing at a bent nail all the way to the turn in the road.",
+      "close": "Onward.",
+      "requires": [{"type": "StashRoom"}],
+      "effects": [{"type": "AddItem", "actor": "hammer", "item": "blacksmiths_hammer"}]
+    },
+    {
+      "id": "Leave",
+      "outcome": "left",
+      "label": "Best leave it here.",
+      "text": "The smith leaves the hammer where it is. He tells you which road is dry and asks you to pull the last nail for him before you go.",
+      "close": "Onward.",
+      "requires": [],
+      "effects": []
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "template": "persistent_story",
+  "id": "event.ne_later_oath_master",
+  "state_prefix": "NE0118.LaterOath.master",
+  "title": "What the Lane Heard",
+  "image": "gfx/ui/events/ne_road_letter.png",
+  "weight": 15,
+  "text": "The nephew stands beside his uncle, rolling the donor list until the paper begins to split. Your men have kept his printed promise for the brother who tried the mountain stone.\n\n%oath_fact%\n\nHe has a proposal. The village roadman will give him ordinary paid work. His wages can replace the money spent on printing while his uncle returns what remains. He has even brought a letter about tools and food, having discovered that a road requires both.\n\nThe repayment, he asks, could be made quietly.\n\n\"They paid for a blessing,\" the drover says. \"You mean to hand back a coin and hope they forget the rest?\"\n\nThe boy says they will be angry. Nobody disputes it. He looks down at the printed blade, then back at you. He wants to know what he is to tell the first village.\n\nThe uncle sets the remaining purse down with the roadman's letter. He wants an answer he can take home, and has stopped letting the nephew give one for you.",
+  "chain": {
+    "id": "later_oath",
+    "stage": "master",
+    "delay_days": 1
+  },
+  "conditions": [
+    {
+      "type": "Unpaused"
+    },
+    {
+      "type": "Travelling"
+    },
+    {
+      "type": "CompanyPresent"
+    },
+    {
+      "type": "MinimumDay",
+      "day": 24
+    },
+    {
+      "type": "HasActor",
+      "actor": "witness"
+    }
+  ],
+  "actors": [
+    {
+      "id": "witness",
+      "select": {
+        "type": "FirstWithoutTrait",
+        "trait": "ruthless",
+        "fallback": true
+      }
+    },
+    {
+      "id": "master",
+      "select": {
+        "type": "AshenRecipient"
+      }
+    }
+  ],
+  "choices": [
+    {
+      "id": "LetSpeak",
+      "outcome": "NE0118.LaterOath.LetSpeak",
+      "label": "%master% will hear the proposal. Accept the supervised work.",
+      "text": "%master% asks who buys the tools and feeds the workers. The boy hands over the letter. This time there is an employer, a wage and work the employer actually wants done.\n\nYou accept the supervised arrangement. The drover keeps the money and the wage account. His nephew asks how long it will take. Your brother hands the letter back and tells him to count the days as they come.\n\nThey leave the pilgrimage sheets behind.",
+      "close": "Onward.",
+      "requires": [
+        {
+          "type": "HasActor",
+          "actor": "master"
+        }
+      ],
+      "effects": [],
+      "transition": {
+        "stage": "master",
+        "status": "success",
+        "postpone": false
+      }
+    },
+    {
+      "id": "StopHim",
+      "outcome": "NE0118.LaterOath.StopHim",
+      "label": "Have %master% confront the claim before we send him back.",
+      "text": "You have %master% set the print beside the donor list. The boy starts describing what he hoped the blade would mean to people. Your brother turns the picture face down.\n\n\"What did you tell them?\"\n\nThe answer comes without the road this time. His uncle makes him practise the correction until it sounds like something he can say in front of an angry neighbour. They take the list and your warning with them. Nobody offers to carry the first sentence for him.",
+      "close": "Onward.",
+      "requires": [
+        {
+          "type": "HasActor",
+          "actor": "master"
+        }
+      ],
+      "effects": [],
+      "transition": {
+        "stage": "master",
+        "status": "success",
+        "postpone": false
+      }
+    },
+    {
+      "id": "LeaveFact",
+      "outcome": "NE0118.LaterOath.LeaveFact",
+      "label": "I will settle it. Return the money and read the correction.",
+      "text": "You settle it yourself: return the remaining money, explain the false promise wherever it was made, and have the uncle supervise it.\n\nThe boy repeats the terms. When he tries to ask about keeping it quiet, his uncle opens the donor list to the first name.\n\n%witness% gives them the original warning. It goes beside the money, rather than in the bag with the pictures. The drover leads the boy out before a new proposal can occur to him.",
+      "close": "Onward.",
+      "requires": [],
+      "effects": [],
+      "transition": {
+        "stage": "master",
+        "status": "success",
+        "postpone": false
+      }
+    }
+  ]
+}

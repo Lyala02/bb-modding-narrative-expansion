@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "mutations": [
+    {
+      "item": "scripts/items/misc/anatomist/alp_potion_item",
+      "script": "scripts/skills/effects/alp_potion_effect",
+      "id": "effects.alp_potion"
+    },
+    {
+      "item": "scripts/items/misc/anatomist/ancient_priest_potion_item",
+      "script": "scripts/skills/effects/ancient_priest_potion_effect",
+      "id": "effects.ancient_priest_potion"
+    },
+    {
+      "item": "scripts/items/misc/anatomist/apotheosis_potion_item",
+      "script": "scripts/skills/effects/apotheosis_potion_effect",
+      "id": "effects.apotheosis_potion"
+    },
+    {
+      "item": "scripts/items/misc/anatomist/direwolf_potion_item",
+      "script": "scripts/skills/effects/direwolf_potion_effect",
+      "id": "effects.direwolf_potion"
+    },
+    {
+      "item": "scripts/items/misc/anatomist/fallen_hero_potion_item",
+      "script": "scripts/skills/effects/fallen_hero_potion_effect",
+      "id": "effects.fallen_hero_potion"
+    },
+    {
+      "item": "scripts/items/misc/anatomist/geist_potion_item",
+      "script": "scripts/skills/effects/geist_potion_effect",
+      "id": "effects.geist_potion"
+    },
+    {
+      "item": "scripts/items/misc/anatomist/goblin_grunt_potion_item",
+      "script": "scripts/skills/effects/goblin_grunt_potion_effect",
+      "id": "effects.goblin_grunt_potion"
+    },
+    {
+      "item": "scripts/items/misc/anatomist/goblin_overseer_potion_item",
+      "script": "scripts/skills/effects/goblin_overseer_potion_effect",
+      "id": "effects.goblin_overseer_potion"
+    },
+    {
+      "item": "scripts/items/misc/anatomist/goblin_shaman_potion_item",
+      "script": "scripts/skills/effects/goblin_shaman_potion_effect",
+      "id": "effects.goblin_shaman_potion"
+    },
+    {
+      "item": "scripts/items/misc/anatomist/grand_diviner_potion_item",
+      "script": "scripts/skills/effects/grand_diviner_potion_effect",
+      "id": "effects.grand_diviner_potion"
+    },
+    {
+      "item": "scripts/items/misc/anatomist/greater_flesh_golem_potion_item",
+      "script": "scripts/skills/effects/greater_flesh_golem_potion_effect",
+      "id": "effects.greater_flesh_golem_potion"
+    },
+    {
+      "item": "scripts/items/misc/anatomist/hexe_potion_item",
+      "script": "scripts/skills/effects/hexe_potion_effect",
+      "id": "effects.hexe_potion"
+    },
+    {
+      "item": "scripts/items/misc/anatomist/honor_guard_potion_item",
+      "script": "scripts/skills/effects/honor_guard_potion_effect",
+      "id": "effects.honor_guard_potion"
+    },
+    {
+      "item": "scripts/items/misc/anatomist/hyena_potion_item",
+      "script": "scripts/skills/effects/hyena_potion_effect",
+      "id": "effects.hyena_potion"
+    },
+    {
+      "item": "scripts/items/misc/anatomist/ifrit_potion_item",
+      "script": "scripts/skills/effects/ifrit_potion_effect",
+      "id": "effects.ifrit_potion"
+    },
+    {
+      "item": "scripts/items/misc/anatomist/ijirok_potion_item",
+      "script": "scripts/skills/effects/ijirok_potion_effect",
+      "id": "effects.ijirok_potion"
+    },
+    {
+      "item": "scripts/items/misc/anatomist/kraken_potion_item",
+      "script": "scripts/skills/effects/kraken_potion_effect",
+      "id": "effects.kraken_potion"
+    },
+    {
+      "item": "scripts/items/misc/anatomist/lesser_flesh_golem_potion_item",
+      "script": "scripts/skills/effects/lesser_flesh_golem_potion_effect",
+      "id": "effects.lesser_flesh_golem_potion"
+    },
+    {
+      "item": "scripts/items/misc/anatomist/lindwurm_potion_item",
+      "script": "scripts/skills/effects/lindwurm_potion_effect",
+      "id": "effects.lindwurm_potion"
+    },
+    {
+      "item": "scripts/items/misc/anatomist/lorekeeper_potion_item",
+      "script": "scripts/skills/effects/lorekeeper_potion_effect",
+      "id": "effects.lorekeeper_potion"
+    },
+    {
+      "item": "scripts/items/misc/anatomist/nachzehrer_potion_item",
+      "script": "scripts/skills/effects/nachzehrer_potion_effect",
+      "id": "effects.nachzehrer_potion"
+    },
+    {
+      "item": "scripts/items/misc/anatomist/necromancer_potion_item",
+      "script": "scripts/skills/effects/necromancer_potion_effect",
+      "id": "effects.necromancer_potion"
+    },
+    {
+      "item": "scripts/items/misc/anatomist/necrosavant_potion_item",
+      "script": "scripts/skills/effects/necrosavant_potion_effect",
+      "id": "effects.necrosavant_potion"
+    },
+    {
+      "item": "scripts/items/misc/anatomist/orc_berserker_potion_item",
+      "script": "scripts/skills/effects/orc_berserker_potion_effect",
+      "id": "effects.orc_berserker_potion"
+    },
+    {
+      "item": "scripts/items/misc/anatomist/orc_warlord_potion_item",
+      "script": "scripts/skills/effects/orc_warlord_potion_effect",
+      "id": "effects.orc_warlord_potion"
+    },
+    {
+      "item": "scripts/items/misc/anatomist/orc_warrior_potion_item",
+      "script": "scripts/skills/effects/orc_warrior_potion_effect",
+      "id": "effects.orc_warrior_potion"
+    },
+    {
+      "item": "scripts/items/misc/anatomist/orc_young_potion_item",
+      "script": "scripts/skills/effects/orc_young_potion_effect",
+      "id": "effects.orc_young_potion"
+    },
+    {
+      "item": "scripts/items/misc/anatomist/rachegeist_potion_item",
+      "script": "scripts/skills/effects/rachegeist_potion_effect",
+      "id": "effects.rachegeist_potion"
+    },
+    {
+      "item": "scripts/items/misc/anatomist/schrat_potion_item",
+      "script": "scripts/skills/effects/schrat_potion_effect",
+      "id": "effects.schrat_potion"
+    },
+    {
+      "item": "scripts/items/misc/anatomist/serpent_potion_item",
+      "script": "scripts/skills/effects/serpent_potion_effect",
+      "id": "effects.serpent_potion"
+    },
+    {
+      "item": "scripts/items/misc/anatomist/skeleton_warrior_potion_item",
+      "script": "scripts/skills/effects/skeleton_warrior_potion_effect",
+      "id": "effects.skeleton_warrior_potion"
+    },
+    {
+      "item": "scripts/items/misc/anatomist/unhold_potion_item",
+      "script": "scripts/skills/effects/unhold_potion_effect",
+      "id": "effects.unhold_potion"
+    },
+    {
+      "item": "scripts/items/misc/anatomist/webknecht_potion_item",
+      "script": "scripts/skills/effects/webknecht_potion_effect",
+      "id": "effects.webknecht_potion"
+    },
+    {
+      "item": "scripts/items/misc/anatomist/wiederganger_potion_item",
+      "script": "scripts/skills/effects/wiederganger_potion_effect",
+      "id": "effects.wiederganger_potion"
+    }
+  ]
+}

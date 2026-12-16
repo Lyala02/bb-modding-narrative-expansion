@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_bowl_measure",
+  "title": "The Bigger Bowl",
+  "image": "gfx/ui/events/ne_road_onion.png",
+  "rarity": "common",
+  "family": "rationing",
+  "tags": [
+    "camp",
+    "food",
+    "fairness"
+  ],
+  "cooldown_days": 80,
+  "maximum_occurrences": 3,
+  "requirements": {
+    "minimum_day": 5,
+    "minimum_roster": 3,
+    "terrain": "any",
+    "time": "any"
+  },
+  "participants": [
+    {
+      "id": "server",
+      "query": "any"
+    },
+    {
+      "id": "complainer",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "bowl_measure_opening",
+    "bowl_measure_decision"
+  ],
+  "choices": [
+    {
+      "id": "ladle",
+      "label": "One level ladle each. Use the ladle to measure.",
+      "text": "You order one level ladle each. {server} tips the disputed helpings back and begins again. The shallow bowl looks magnificent. {complainer}'s deep one looks poor. He asks for the bowls to be exchanged. The men waiting behind him enjoy this request more than the stew.",
+      "effects": []
+    },
+    {
+      "id": "turns",
+      "label": "Swap the bowls tonight. Reverse the serving order tomorrow.",
+      "text": "They exchange bowls tonight and reverse the serving order tomorrow. {complainer}'s new portion cools remarkably fast. {server} scratches the order on a chip and props it where everyone can see. The next man asks whether tomorrow's argument will be served first as well.",
+      "effects": []
+    }
+  ],
+  "template": "bowl_measure",
+  "tone": "wry",
+  "length": "short",
+  "review": {
+    "brief": "Unequal bowls cause a ration complaint; settle equal serving by ladle or rotate the first turn.",
+    "status": "sampled",
+    "reviewer": "Codex editorial rewrite, 2 November 2026",
+    "notes": "Revised from the 2 November full-library assessment. Source and rendered checks are recorded in the new delivery receipt; historical R6 reviews do not certify these words. Human taste remains separate."
+  }
+}

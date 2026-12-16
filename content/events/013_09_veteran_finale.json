@@ -1,0 +1,84 @@
+{
+  "schema_version": 2,
+  "template": "road_company",
+  "id": "event.ne_013_veteran_finale",
+  "state_prefix": "NE013.Personal.veteran_finale",
+  "title": "The Names at Supper",
+  "image": "gfx/ui/events/ne_013_veteran.png",
+  "weight": 2,
+  "text": "%subject% has brought the pennon out without its sack. He lays it beside a list, smooths a fold through the copper bird and asks the cook when the pot will be ready.\n\nThe cook says the same thing he told him a little while ago. Your brother accepts this as though it were new information.\n\nOswin has a burial place. Dietmar still has no news. Rolf can be reached at the inn written beneath the list. There are other names, some with a short note, some with nothing. %subject% has left enough room to add to them.\n\n%personal_approach%\n\nHe would like to read the names over supper. A modest remembrance would cost 120 crowns. It need not be grand: better food, a little time and permission to keep the Rooks at your fire for an evening.\n\n\"What do you say about a man you never found?\" a brother asks.\n\nYour veteran puts his finger beside Dietmar.\n\n\"That. Until someone knows more.\"\n\nHe can also keep the list privately, with no paid gathering. Or he can fold the pennon away. The cook calls that supper is ready. Your man has heard him, but waits for your answer before lifting the cloth.",
+  "schedule": {
+    "key": "ne013_veteran_finale",
+    "family": "company",
+    "minimum_day": 20,
+    "cooldown_days": 30,
+    "maximum_occurrences": 1
+  },
+  "setting": {
+    "terrain": "any",
+    "time": "night",
+    "minimum_roster": 1
+  },
+  "actors": [
+    {
+      "id": "subject",
+      "profile": "brother",
+      "background": "broken_banner_veteran",
+      "filter": "PersonalSubject",
+      "minimum_service": 35
+    }
+  ],
+  "choices": [
+    {
+      "id": "Remembrance",
+      "label": "Remember them (120 crowns).",
+      "text": "You spend 120 crowns on the supper. %subject% reads the names with his finger beneath them. The known dead and the missing get different words.\n\nAt first the men listen as they would to a roll. Then someone asks whether the Rooks' cook was any good. Your veteran describes a fellow who lost every argument until he held the ladle. A brother suggests that this is a common military arrangement. Your own cook tells him to bring his bowl over and say it again.\n\nThe names lead to other memories. %subject% leaves the pennon beside his plate until the last serving is gone.",
+      "requires": {
+        "crowns": 120
+      },
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "crowns",
+          "amount": -120
+        },
+        {
+          "type": "Mood",
+          "actor": "subject",
+          "amount": 0.2,
+          "reason": "Remembered his former company at supper"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "subject",
+          "key": "remembered",
+          "memory": "Read the Copper Rooks' names at a company-funded supper, distinguishing the witnessed dead from men whose fate remained unknown."
+        }
+      ]
+    },
+    {
+      "id": "Names",
+      "label": "Keep the names.",
+      "text": "You sit with %subject% while he puts the list in order. He remembers a nickname after writing the proper name and asks whether there is room for both.\n\n\"Your list.\"\n\nHe adds it. Oswin's burial goes on the back, with directions as far as he can give them. Rolf's inn stays where it can be found quickly. Dietmar gets the empty space your man has been keeping for him.\n\nHe folds the page loosely inside the pennon. When the cook calls again, he packs it away before going for his bowl.",
+      "dcd": [
+        {
+          "actor": "subject",
+          "key": "names",
+          "memory": "Preserved the Copper Rooks' names privately, keeping witnessed burials separate from the missing and retaining a way for news to reach a former comrade."
+        }
+      ]
+    },
+    {
+      "id": "PutAway",
+      "label": "Put it away.",
+      "text": "%subject% folds the pennon along its worn creases. The list goes inside, unread.\n\nAt supper he asks which road you mean to take. A brother begins to ask about the copper bird, catches his expression and asks for the salt instead.\n\nYour veteran passes it. Later he checks that the sack is tied, then puts it beneath his place in the baggage where it will not have to be moved again tonight."
+    }
+  ],
+  "when": "PersonalWhen",
+  "on_enter": "PersonalPrepare",
+  "on_preflight": "PersonalPreflight",
+  "on_prompt": "PersonalPrompt",
+  "on_choice": "PersonalChoice",
+  "on_result": "PersonalResult"
+}

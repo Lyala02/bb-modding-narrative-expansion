@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "template": "road_company",
+  "id": "event.ne_pilot_survey_book",
+  "state_prefix": "NE.Pilot.survey_book",
+  "title": "The Survey Book",
+  "image": "gfx/ui/events/ne_0115_survey_book.png",
+  "weight": 2,
+  "text": "A man beside the road is searching the ditch with a stick. He has lost a leather survey book, dropped when his pack strap broke. He shows you the broken end before you have asked.\n\n%witness% spots the book beneath a flattened clump of grass. Its cord has kept it shut. Inside are measurements of fields, bridges and the corners of somebody else's disputed property. The pages are damp at the edges, but the figures remain legible.\n\nThe surveyor starts toward him, stops at the sight of the company and asks whether you will return it. He has spent weeks taking those measurements. Repeating the work would mean finding each boundary stone again and persuading the same neighbours to stand beside it without moving it.\n\n%witness% turns the book over, looking for anything that might make it useful to mercenaries. The surveyor says there are no buried purses in it. There are three measurements of a miller's fence, however, because the miller kept objecting to the first two.",
+  "schedule": {
+    "key": "survey_book",
+    "family": "company",
+    "minimum_day": 13,
+    "cooldown_days": 30,
+    "maximum_occurrences": 1
+  },
+  "setting": {
+    "terrain": "any",
+    "time": "day",
+    "minimum_roster": 2
+  },
+  "actors": [
+    {
+      "id": "witness",
+      "profile": "brother"
+    }
+  ],
+  "choices": [
+    {
+      "id": "Return",
+      "label": "Give it back. He has measured enough fences.",
+      "text": "%witness% hands over the book. The surveyor checks each page, flattening the damp corners with his thumb. When he reaches the last measurement, he thanks the men and reties the cord twice.\n\nHe accepts a length of the broken strap back from %witness% and knots it through the binding. The book will hang inside his coat for the rest of the journey. Before you leave, he asks which way the company is going, so that he can avoid asking you to find it a second time."
+    },
+    {
+      "id": "Keep",
+      "label": "We found it. Keep it with the baggage.",
+      "text": "The surveyor asks once more. Then he looks at the men behind you and takes his stick out of the ditch. He says the miller will be delighted to see him again.\n\n%witness% puts the book among the baggage. It contains exactly what its owner said: distances, corners and fences, set down in a cramped hand. Whatever use you may find for it, there is no hidden map or purse between the pages. The surveyor walks back the way he came."
+    }
+  ],
+  "when": "PilotWhen",
+  "on_enter": "PilotPrepare",
+  "on_preflight": "PilotPreflight",
+  "on_prompt": "PilotPrompt",
+  "on_choice": "PilotChoice",
+  "on_result": "PilotResult"
+}

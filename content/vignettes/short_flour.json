@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_short_flour",
+  "title": "The Captain's Loaf",
+  "image": "gfx/ui/events/ne_0115_market_corner.png",
+  "rarity": "uncommon",
+  "family": "civil_boundary",
+  "tags": [
+    "settlement",
+    "market",
+    "trade"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 10,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "day",
+    "location": "settlement"
+  },
+  "participants": [
+    {
+      "id": "miller",
+      "query": "any",
+      "backgrounds": [
+        "background.miller"
+      ]
+    },
+    {
+      "id": "peddler",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "short_flour_opening",
+    "short_flour_decision"
+  ],
+  "choices": [
+    {
+      "id": "open",
+      "label": "Taste it. He may use that name for the loaf.",
+      "text": "You take a piece. The crust is thick and the middle is still warm. The baker hangs his board while the customers watch you chew.\n\n{miller} asks for the price. The baker names it. He asks for the price of the loaf without the sword on the board. The baker has to smile before answering that it is the same loaf.",
+      "effects": []
+    },
+    {
+      "id": "leave",
+      "label": "Leave the captain out of his bread.",
+      "text": "You hand the piece back. The baker looks at his board, then takes it down onto his knees and rubs at the wet word with his sleeve.\n\n{peddler} finishes the crust he already took. {miller} points to a plain loaf and asks its price. The baker sells it to him without offering another title.",
+      "effects": []
+    }
+  ],
+  "template": "short_flour",
+  "tone": "tense",
+  "length": "short",
+  "review": {
+    "brief": "A baker borrows military prestige for a new product and invites a public taste; the company decides whether to lend that impression. Replaces the duplicate short-flour inspection and captured-brother-as-stallholder defect.",
+    "status": "sampled",
+    "reviewer": "Codex editorial revision; independent root review pending",
+    "notes": "Complete prompt and both outcomes rewritten from the implementation candidate. Native acceptance and human taste remain unclaimed."
+  }
+}

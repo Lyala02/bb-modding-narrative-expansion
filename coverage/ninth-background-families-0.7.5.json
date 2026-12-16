@@ -1,0 +1,606 @@
+{
+  "version": "0.7.5",
+  "rule": "Explicit native IDs; shared native companion ID belongs to War. Inherited southern variants retain their actual parent ID.",
+  "rows": [
+    {
+      "path": "scripts/skills/backgrounds/adventurous_noble_background",
+      "sha256": "ac472d18cab9a9b8aaf496a23050cddc6a73697adcac521862d85c78b73311dc",
+      "id": "background.adventurous_noble",
+      "family": "counsel"
+    },
+    {
+      "path": "scripts/skills/backgrounds/anatomist_background",
+      "sha256": "7f2ecb5d327d5f8bb527db39eb852fe1b56bec742c56528e28c21845bd8c956f",
+      "id": "background.anatomist",
+      "family": "counsel"
+    },
+    {
+      "path": "scripts/skills/backgrounds/apprentice_background",
+      "sha256": "21934d9cae595c2360472a50142b50d7a3c52b0896ff2e5be8bea4f2ffc71ee7",
+      "id": "background.apprentice",
+      "family": "labour"
+    },
+    {
+      "path": "scripts/skills/backgrounds/assassin_background",
+      "sha256": "2e63529204a6f3749d6bc475bb3d8bd472d20b9e9fc9fe678ee8f11ebcdb9658",
+      "id": "background.assassin",
+      "family": "war"
+    },
+    {
+      "path": "scripts/skills/backgrounds/assassin_southern_background",
+      "sha256": "216f2306555ade10af7617554b436f46a05aa949308d762bd427796ee5d48d56",
+      "id": "background.assassin_southern",
+      "family": "war"
+    },
+    {
+      "path": "scripts/skills/backgrounds/barbarian_background",
+      "sha256": "836a13540ce7f8e35a1040cef48729bd038dfa519ec0316651dfc4486c7cd6d8",
+      "id": "background.barbarian",
+      "family": "war"
+    },
+    {
+      "path": "scripts/skills/backgrounds/bastard_background",
+      "sha256": "ddaa49eca3df1d690832cf3c1ce3b733a40e540a3ef148f6dda42630f62738f7",
+      "id": "background.bastard",
+      "family": "counsel"
+    },
+    {
+      "path": "scripts/skills/backgrounds/beast_hunter_background",
+      "sha256": "bb2f70091e58539c78187d60f2517d3321747058c53578f8cff49e450fb5a1b1",
+      "id": "background.beast_slayer",
+      "family": "hunt"
+    },
+    {
+      "path": "scripts/skills/backgrounds/beggar_background",
+      "sha256": "95f67247a239195b5b6d89319c00af5277337ea6a02204bb86a5aab735d7d142",
+      "id": "background.beggar",
+      "family": "labour"
+    },
+    {
+      "path": "scripts/skills/backgrounds/beggar_southern_background",
+      "sha256": "72fe50522715dd38f9ba43d322571b0734b773e973e1013e8ec71289d97e21cf",
+      "id": "background.beggar",
+      "family": "labour"
+    },
+    {
+      "path": "scripts/skills/backgrounds/belly_dancer_background",
+      "sha256": "c8afa3e8365177cca568f55f4da82c2b4185a366e12e30f0541ac63630536e69",
+      "id": "background.belly_dancer",
+      "family": "counsel"
+    },
+    {
+      "path": "scripts/skills/backgrounds/bowyer_background",
+      "sha256": "d183483d23818b43887562d06012bac3b9f411599db95b573cf1210d21cff910",
+      "id": "background.bowyer",
+      "family": "hunt"
+    },
+    {
+      "path": "scripts/skills/backgrounds/brawler_background",
+      "sha256": "fb0829865262c96f291be689df32bec0ce2ffcd6aa889d587833fa771c43c5e7",
+      "id": "background.brawler",
+      "family": "war"
+    },
+    {
+      "path": "scripts/skills/backgrounds/butcher_background",
+      "sha256": "8475ed76ca5358b779ccb74bf936a294123efae577f0b9cc125eda324ca69015",
+      "id": "background.butcher",
+      "family": "labour"
+    },
+    {
+      "path": "scripts/skills/backgrounds/butcher_southern_background",
+      "sha256": "17b63ab392eb7627c5563ba6d698c1348dd2a6ab79a4cb7352028e5f86ed8830",
+      "id": "background.butcher",
+      "family": "labour"
+    },
+    {
+      "path": "scripts/skills/backgrounds/caravan_hand_background",
+      "sha256": "66051f335b02d73fba5e8e7af02ee11b388f2694ae511db8db8ebcd5f40021e0",
+      "id": "background.caravan_hand",
+      "family": "labour"
+    },
+    {
+      "path": "scripts/skills/backgrounds/caravan_hand_southern_background",
+      "sha256": "4e205cf44390a856aeee7607e834c7d391e3da21717edadda08134fd89e7962c",
+      "id": "background.caravan_hand",
+      "family": "labour"
+    },
+    {
+      "path": "scripts/skills/backgrounds/companion_1h_background",
+      "sha256": "47c52350cac3903898abd6e52d7064d0060b16ec4c6faf978f73e158b9b8dd73",
+      "id": "background.companion",
+      "family": "war"
+    },
+    {
+      "path": "scripts/skills/backgrounds/companion_1h_southern_background",
+      "sha256": "6848b4ded79fa87343b3ad70de950debd375429fef934f152343f88ee4ab31c7",
+      "id": "background.companion",
+      "family": "war"
+    },
+    {
+      "path": "scripts/skills/backgrounds/companion_2h_background",
+      "sha256": "1ff04492362562d39d4fe4c581d3e6954081f55400f2e628c469845fcd4eb6de",
+      "id": "background.companion",
+      "family": "war"
+    },
+    {
+      "path": "scripts/skills/backgrounds/companion_2h_southern_background",
+      "sha256": "6d25846dfba9e6b017616de4794a6f74f46999c4cb074dde7a66549a9777cf29",
+      "id": "background.companion",
+      "family": "war"
+    },
+    {
+      "path": "scripts/skills/backgrounds/companion_ranged_background",
+      "sha256": "375c07591eb5d53a085405edb9e420fd442a776bf8919a7c5caddfd8b4934559",
+      "id": "background.companion",
+      "family": "war"
+    },
+    {
+      "path": "scripts/skills/backgrounds/companion_ranged_southern_background",
+      "sha256": "6ec04eae341d3ff0ed22bac6f71d68d331b4b7ac4cd8d73be6025132495e4624",
+      "id": "background.companion",
+      "family": "war"
+    },
+    {
+      "path": "scripts/skills/backgrounds/converted_cultist_background",
+      "sha256": "dcc7a493474b902d0a7382c03fca9fdbf7cefece3a96271c14f466e6b703865b",
+      "id": "background.converted_cultist",
+      "family": "counsel"
+    },
+    {
+      "path": "scripts/skills/backgrounds/cripple_background",
+      "sha256": "0e765059488cb1e0ecc1c5d23367ea8281712dde94ae2791a2cb96a16be7f3b9",
+      "id": "background.cripple",
+      "family": "labour"
+    },
+    {
+      "path": "scripts/skills/backgrounds/cripple_southern_background",
+      "sha256": "3bbbb2cdf4cde40f39ce9c2533608ffcfdc1c30638e77c60d44da9365409f091",
+      "id": "background.cripple",
+      "family": "labour"
+    },
+    {
+      "path": "scripts/skills/backgrounds/crucified_background",
+      "sha256": "b20fb4434a3c4a594794d3b6731d1f3f876a8f8b867b09819b78c68306af58e7",
+      "id": "background.crucified",
+      "family": "labour"
+    },
+    {
+      "path": "scripts/skills/backgrounds/crusader_background",
+      "sha256": "fd4af90af672ef380beb9c842615a9e1cab6fb01ffb6657b8910be2fb1693904",
+      "id": "background.crusader",
+      "family": "war"
+    },
+    {
+      "path": "scripts/skills/backgrounds/cultist_background",
+      "sha256": "608081e63d457c41b03f8fd5b72bc93bede765da28b11f5a7e71db6e2e8de72f",
+      "id": "background.cultist",
+      "family": "counsel"
+    },
+    {
+      "path": "scripts/skills/backgrounds/daytaler_background",
+      "sha256": "cde4c411347b162f81a9cf6d2684250f8d605461c29545e800d1ccdc6c5dcaad",
+      "id": "background.daytaler",
+      "family": "labour"
+    },
+    {
+      "path": "scripts/skills/backgrounds/daytaler_southern_background",
+      "sha256": "184e56674b8430c0a8db1905ad8a401fb9c9680accb0e4c3558eea345c87044a",
+      "id": "background.daytaler",
+      "family": "labour"
+    },
+    {
+      "path": "scripts/skills/backgrounds/deserter_background",
+      "sha256": "71d8ee50944d33378758649a4387a74c0cb841e3b106a18005d828232a499715",
+      "id": "background.deserter",
+      "family": "war"
+    },
+    {
+      "path": "scripts/skills/backgrounds/disowned_noble_background",
+      "sha256": "05a07845a99e86eb48f1c2a5606b6fbde6e0402bf0befe1b24f5c6c6cd4257fd",
+      "id": "background.disowned_noble",
+      "family": "counsel"
+    },
+    {
+      "path": "scripts/skills/backgrounds/eunuch_background",
+      "sha256": "e006e06369df4bb675a8e6a2f1da2916d0667da8fcb5b4a982dcaece28a25253",
+      "id": "background.eunuch",
+      "family": "counsel"
+    },
+    {
+      "path": "scripts/skills/backgrounds/eunuch_southern_background",
+      "sha256": "7b9f9d864d9959f44be0143663ee15490ee433e86544bd28209d4ad4dff0c63a",
+      "id": "background.eunuch",
+      "family": "counsel"
+    },
+    {
+      "path": "scripts/skills/backgrounds/executioner_background",
+      "sha256": "78420cf59111e011bfb9dea6b98732809b9e8e9757d5b6ada358b64dca4c4f05",
+      "id": "background.executioner",
+      "family": "war"
+    },
+    {
+      "path": "scripts/skills/backgrounds/executioner_southern_background",
+      "sha256": "a1feb1dade551527140599890630ffee30199d7d2a5a121e88773f1d21f9e253",
+      "id": "background.executioner",
+      "family": "war"
+    },
+    {
+      "path": "scripts/skills/backgrounds/farmhand_background",
+      "sha256": "71a8f191b8d94e717fab480ea20fed1ba6df9297095683be262b7bd1a811f8df",
+      "id": "background.farmhand",
+      "family": "labour"
+    },
+    {
+      "path": "scripts/skills/backgrounds/fisherman_background",
+      "sha256": "1151dd48508ec0f8c1f304434e2174df4ce8de4053d4d26c24d5cd29fd3ac460",
+      "id": "background.fisherman",
+      "family": "labour"
+    },
+    {
+      "path": "scripts/skills/backgrounds/fisherman_southern_background",
+      "sha256": "f1aae8433d428ce6779a1cd2b64f3057774c7d1d0922c94576b7a44b5bfdc585",
+      "id": "background.fisherman",
+      "family": "labour"
+    },
+    {
+      "path": "scripts/skills/backgrounds/flagellant_background",
+      "sha256": "df5f622ded27e9e49648d616915cebbdb98ec9e1fa239f29a6b4a034264ed90b",
+      "id": "background.flagellant",
+      "family": "counsel"
+    },
+    {
+      "path": "scripts/skills/backgrounds/gambler_background",
+      "sha256": "47142c38907517411080b72926822219a1b2f2a3f69f8900883d671d82f4def1",
+      "id": "background.gambler",
+      "family": "counsel"
+    },
+    {
+      "path": "scripts/skills/backgrounds/gambler_southern_background",
+      "sha256": "9287f67b5234cdafec4a67f9cd8b6e58d5ac7f2a42b4e7779b59f80ae3f28ada",
+      "id": "background.gambler",
+      "family": "counsel"
+    },
+    {
+      "path": "scripts/skills/backgrounds/gladiator_background",
+      "sha256": "92d0f296c5ebcbde9bb2f1f49eebe32052ea5b15ddad06cc0a1894b26cda583c",
+      "id": "background.gladiator",
+      "family": "war"
+    },
+    {
+      "path": "scripts/skills/backgrounds/gladiator_origin_background",
+      "sha256": "c23e11fb71fdb7a836fb73a78ecb3a981e9b3bea90f9334844740abfbc40a047",
+      "id": "background.gladiator",
+      "family": "war"
+    },
+    {
+      "path": "scripts/skills/backgrounds/gravedigger_background",
+      "sha256": "e26b93faa7f1a938d6e3447848e6f26785a25cb386757d0a2f6ba0e36d4a35ba",
+      "id": "background.gravedigger",
+      "family": "labour"
+    },
+    {
+      "path": "scripts/skills/backgrounds/graverobber_background",
+      "sha256": "cf583a4fa2d965d3f17f0d71cac8850ce2c4ecc70d2d0c10ff569aded2824364",
+      "id": "background.graverobber",
+      "family": "labour"
+    },
+    {
+      "path": "scripts/skills/backgrounds/hedge_knight_background",
+      "sha256": "88c633faf4243b22f0ad40aec801fff2d13135836740124aca088d0551ce1503",
+      "id": "background.hedge_knight",
+      "family": "war"
+    },
+    {
+      "path": "scripts/skills/backgrounds/historian_background",
+      "sha256": "a2610a8c378d367e81b9bde9be33a2643bef437e774312861966a2a637e7903c",
+      "id": "background.historian",
+      "family": "counsel"
+    },
+    {
+      "path": "scripts/skills/backgrounds/historian_southern_background",
+      "sha256": "52a88574230725b51273e0a909c7d9b9e8f102f81fce8e218c93259084a82395",
+      "id": "background.historian",
+      "family": "counsel"
+    },
+    {
+      "path": "scripts/skills/backgrounds/houndmaster_background",
+      "sha256": "08b2dde687e8ef6d56b6b32bab1b5a7bf2b19ded4c12c0ff1f190e428a1ced60",
+      "id": "background.houndmaster",
+      "family": "hunt"
+    },
+    {
+      "path": "scripts/skills/backgrounds/hunter_background",
+      "sha256": "4f78ac6bc78d7473184eb5d822e6ce3a62e2d02e88bd3f833ef2bdb963e69b0b",
+      "id": "background.hunter",
+      "family": "hunt"
+    },
+    {
+      "path": "scripts/skills/backgrounds/juggler_background",
+      "sha256": "eb73f21b53017bf659363a368c578f0fffe270307626a3207687f14d4ad78795",
+      "id": "background.juggler",
+      "family": "counsel"
+    },
+    {
+      "path": "scripts/skills/backgrounds/juggler_southern_background",
+      "sha256": "8894a636396a470cb261b56241baed31c405b13f92d7b941aa04f4116d54fab3",
+      "id": "background.juggler",
+      "family": "counsel"
+    },
+    {
+      "path": "scripts/skills/backgrounds/killer_on_the_run_background",
+      "sha256": "818cb144cd248080fd727184e42fc91dc3d924e3ed3a1baa3d3909566208418e",
+      "id": "background.killer_on_the_run",
+      "family": "counsel"
+    },
+    {
+      "path": "scripts/skills/backgrounds/kings_guard_background",
+      "sha256": "3e3f774281a632b2d70b15c28974d037c87268ff9706f6b065310d65b9063d53",
+      "id": "background.kings_guard",
+      "family": "war"
+    },
+    {
+      "path": "scripts/skills/backgrounds/lindwurm_slayer_background",
+      "sha256": "096c11bcc5833b369f3f199ba00775054a8303ec4cf0ed17372ce51e8e690add",
+      "id": "background.lindwurm_slayer",
+      "family": "war"
+    },
+    {
+      "path": "scripts/skills/backgrounds/lumberjack_background",
+      "sha256": "2acdcfead6f51e11002306c1ee06c6296c2d2cd0413f0d226e902babc97e7c9e",
+      "id": "background.lumberjack",
+      "family": "labour"
+    },
+    {
+      "path": "scripts/skills/backgrounds/manhunter_background",
+      "sha256": "3bcc89b7ba6e38fba9ff1b79baf60eda2a22388cfa1d1a180c0da4be15be4505",
+      "id": "background.manhunter",
+      "family": "war"
+    },
+    {
+      "path": "scripts/skills/backgrounds/mason_background",
+      "sha256": "7e298ed93970efb928ccb03687f2752e509f4f59a5b053713dbe6f6a400f0e58",
+      "id": "background.mason",
+      "family": "labour"
+    },
+    {
+      "path": "scripts/skills/backgrounds/messenger_background",
+      "sha256": "f8e75bca79aa3f7981f2ba994de7e7956e834510c8dd16b46c5dd2f993e75e0a",
+      "id": "background.messenger",
+      "family": "labour"
+    },
+    {
+      "path": "scripts/skills/backgrounds/militia_background",
+      "sha256": "1f121c078d0b05480c70c48ec2031e4b75a8e2d1f14b31275a3c1c89ec172069",
+      "id": "background.militia",
+      "family": "war"
+    },
+    {
+      "path": "scripts/skills/backgrounds/miller_background",
+      "sha256": "76b8c68c265ff856d21faa5a9b769078b82d122a028e64e060de89d9a43897d0",
+      "id": "background.miller",
+      "family": "labour"
+    },
+    {
+      "path": "scripts/skills/backgrounds/miner_background",
+      "sha256": "464b78ee1246e8112a343495402db7707ac95513288daa31bdb528fc66c82c79",
+      "id": "background.miner",
+      "family": "labour"
+    },
+    {
+      "path": "scripts/skills/backgrounds/minstrel_background",
+      "sha256": "ef080f2acd64ceede4374a67d6c34a384595f94be831f41b3ccea4a3c4909115",
+      "id": "background.minstrel",
+      "family": "counsel"
+    },
+    {
+      "path": "scripts/skills/backgrounds/monk_background",
+      "sha256": "f1803ec022889f45ab8681a123606b4e9671010593f8fd5758d490b0f48936f7",
+      "id": "background.monk",
+      "family": "counsel"
+    },
+    {
+      "path": "scripts/skills/backgrounds/monk_turned_flagellant_background",
+      "sha256": "b260c7c4c9f4ea9e7365c73a96ab66f7f814c4aa6e57f7e8f9f850d28cf84c89",
+      "id": "background.monk_turned_flagellant",
+      "family": "counsel"
+    },
+    {
+      "path": "scripts/skills/backgrounds/nomad_background",
+      "sha256": "0c5d70c62f1ad1caf7092b1e0987177ca902df4f0ed05a321cd9f7357c9a0587",
+      "id": "background.nomad",
+      "family": "war"
+    },
+    {
+      "path": "scripts/skills/backgrounds/nomad_ranged_background",
+      "sha256": "06e390651f9ef0b8976a16cb2886bbeac174d581848ad6ac30c537b7c65ee8b9",
+      "id": "background.nomad",
+      "family": "war"
+    },
+    {
+      "path": "scripts/skills/backgrounds/old_gladiator_background",
+      "sha256": "9de343f35c41114d8f3151bdb5e0724a9cba890b081d31fb7610ca0e27c58f28",
+      "id": "background.gladiator",
+      "family": "war"
+    },
+    {
+      "path": "scripts/skills/backgrounds/old_paladin_background",
+      "sha256": "97720e561d97336ba0cf09351a2032fe76145e7e33353ae51cc214472aadc068",
+      "id": "background.paladin",
+      "family": "war"
+    },
+    {
+      "path": "scripts/skills/backgrounds/orc_slayer_background",
+      "sha256": "f7829380cf020ff97cce66068e21429a89622267d78e8e4e4961a03779656e8a",
+      "id": "background.orc_slayer",
+      "family": "war"
+    },
+    {
+      "path": "scripts/skills/backgrounds/pacified_flagellant_background",
+      "sha256": "8d2eac612fd79de42945163c320295e27bde1ec9baf9fa2265e14868f9a724bd",
+      "id": "background.pacified_flagellant",
+      "family": "counsel"
+    },
+    {
+      "path": "scripts/skills/backgrounds/paladin_background",
+      "sha256": "55d53dd26155b6f75aa7dcfda8c2960dccc7c7b39c477ca6a752a0371e78174c",
+      "id": "background.paladin",
+      "family": "war"
+    },
+    {
+      "path": "scripts/skills/backgrounds/peddler_background",
+      "sha256": "6bcb47beb36e9adb6ee53dd5a107304faefbcf27eb8144d405cfa818329f1c4c",
+      "id": "background.peddler",
+      "family": "counsel"
+    },
+    {
+      "path": "scripts/skills/backgrounds/peddler_southern_background",
+      "sha256": "1deb2840c34cb53bec50b4d6a66fb466bc47a9d9cb51c9ccb3e75b052580efe1",
+      "id": "background.peddler",
+      "family": "counsel"
+    },
+    {
+      "path": "scripts/skills/backgrounds/pimp_background",
+      "sha256": "8f55f16184b48c9e87e0c1ca917ea6c576e98ee54edde3969c2179c11041cec2",
+      "id": "background.pimp",
+      "family": "counsel"
+    },
+    {
+      "path": "scripts/skills/backgrounds/poacher_background",
+      "sha256": "c7a400ed10a112f55cac601975538e70f5caf1ebadc4f6a7126b7e8daeec610a",
+      "id": "background.poacher",
+      "family": "hunt"
+    },
+    {
+      "path": "scripts/skills/backgrounds/raider_background",
+      "sha256": "0e5da6419bc63db5352b4d05c4a3937f2d51cabad1ce78b2c76b201b60439ef3",
+      "id": "background.raider",
+      "family": "war"
+    },
+    {
+      "path": "scripts/skills/backgrounds/ratcatcher_background",
+      "sha256": "c5ad4b4da310548f9c15aa2a35f5d5b57de54f75ffa0e8f8cf7636303a1532aa",
+      "id": "background.ratcatcher",
+      "family": "hunt"
+    },
+    {
+      "path": "scripts/skills/backgrounds/refugee_background",
+      "sha256": "9eeb037cd9196f527f2ba66b3dec8667f9575bf420f93ad00e4aa304d6073d71",
+      "id": "background.refugee",
+      "family": "labour"
+    },
+    {
+      "path": "scripts/skills/backgrounds/regent_in_absentia_background",
+      "sha256": "679d9ddff34dee82ce5f4851fe17a9e6f7911c218d29ff4e41c8d88f87615c17",
+      "id": "background.regent_in_absentia",
+      "family": "counsel"
+    },
+    {
+      "path": "scripts/skills/backgrounds/retired_soldier_background",
+      "sha256": "c0a9366415ba51dd5d74e8b8036b258e6e95f19a4e3b0a4eb09fe22687859e91",
+      "id": "background.retired_soldier",
+      "family": "war"
+    },
+    {
+      "path": "scripts/skills/backgrounds/sellsword_background",
+      "sha256": "f89c0cd45fec76424c38db333bcaa93d738765116d220dff2d7b24d5011f5fad",
+      "id": "background.sellsword",
+      "family": "war"
+    },
+    {
+      "path": "scripts/skills/backgrounds/servant_background",
+      "sha256": "2cefd4050d1354592ec43786ad5a56040ce2e7831194bc1dfbc9b5b623a4a8fe",
+      "id": "background.servant",
+      "family": "labour"
+    },
+    {
+      "path": "scripts/skills/backgrounds/servant_southern_background",
+      "sha256": "fce81f3e61e0b4a5a22fee0b366aff4e0286d1a3cd2b0b956cbfc6141f95a785",
+      "id": "background.servant",
+      "family": "labour"
+    },
+    {
+      "path": "scripts/skills/backgrounds/shepherd_background",
+      "sha256": "15419fb270055ceb53311ce5179702be62096b04dd0a3d082577e76a36a3190b",
+      "id": "background.shepherd",
+      "family": "hunt"
+    },
+    {
+      "path": "scripts/skills/backgrounds/shepherd_southern_background",
+      "sha256": "5702ab50d91857cd85ee92532d6eed3a0d066756964297cea63c7aa633b47e95",
+      "id": "background.shepherd",
+      "family": "hunt"
+    },
+    {
+      "path": "scripts/skills/backgrounds/slave_background",
+      "sha256": "37ad8f60e055aebc14aea090d0d6c8f5835a36c010e695b05215befaeb13d0cc",
+      "id": "background.slave",
+      "family": "labour"
+    },
+    {
+      "path": "scripts/skills/backgrounds/slave_barbarian_background",
+      "sha256": "a243bda5229afc29a359a4f9830faa1712b64f93e37fc8b2a93b46af40d9b28c",
+      "id": "background.slave",
+      "family": "labour"
+    },
+    {
+      "path": "scripts/skills/backgrounds/slave_southern_background",
+      "sha256": "46976c7aaed568498267bd86024d7044498702e71a9a0de3b55702da9fe5e9c3",
+      "id": "background.slave",
+      "family": "labour"
+    },
+    {
+      "path": "scripts/skills/backgrounds/squire_background",
+      "sha256": "520a96ad7fd58af7355d04348740d62704ca3105638356bc89aa0764d69b1e38",
+      "id": "background.squire",
+      "family": "war"
+    },
+    {
+      "path": "scripts/skills/backgrounds/swordmaster_background",
+      "sha256": "9cfa2b363ff3524295361acc466d0114343ef274e45291037a578254e5ee45c7",
+      "id": "background.swordmaster",
+      "family": "war"
+    },
+    {
+      "path": "scripts/skills/backgrounds/tailor_background",
+      "sha256": "4055fb005b2b215b6dd9bd9caeb9eed8d0e75721f18315d8f2274f2ac16f3c7b",
+      "id": "background.tailor",
+      "family": "labour"
+    },
+    {
+      "path": "scripts/skills/backgrounds/tailor_southern_background",
+      "sha256": "646e8615f7619c180c869ee483e0040c9c74ddede5c09832102092d4de6072a1",
+      "id": "background.tailor",
+      "family": "labour"
+    },
+    {
+      "path": "scripts/skills/backgrounds/thief_background",
+      "sha256": "fa9a4be2b6440151770df8692856cca3bf24cbd8e688d9324bc6d66ba2864a6f",
+      "id": "background.thief",
+      "family": "counsel"
+    },
+    {
+      "path": "scripts/skills/backgrounds/thief_southern_background",
+      "sha256": "615aebf54b4091796c2cc96abf5f329b785aaaff00addc3d5c7b49fd5ec8dd9d",
+      "id": "background.thief",
+      "family": "counsel"
+    },
+    {
+      "path": "scripts/skills/backgrounds/vagabond_background",
+      "sha256": "fa0e8fd45bfea977af92abf2d8ec959860e086d7773f93097648cd2997cc456a",
+      "id": "background.vagabond",
+      "family": "labour"
+    },
+    {
+      "path": "scripts/skills/backgrounds/wildman_background",
+      "sha256": "24071eb8d37aa563103a76c33690c7a33954cd3c4ad1c0b3e520720624c88d22",
+      "id": "background.wildman",
+      "family": "hunt"
+    },
+    {
+      "path": "scripts/skills/backgrounds/witchhunter_background",
+      "sha256": "18a230aff44951e63320c554c345e41857af5da7f62149ec91d1a7b521dc9b54",
+      "id": "background.witchhunter",
+      "family": "hunt"
+    }
+  ]
+}

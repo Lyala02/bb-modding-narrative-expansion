@@ -1,0 +1,2 @@
+# Tested exact asset-export environment: Python 3.12
+Pillow==12.3.0

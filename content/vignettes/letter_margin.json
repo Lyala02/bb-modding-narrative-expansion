@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_letter_margin",
+  "title": "One More Line",
+  "image": "gfx/ui/events/ne_road_letter.png",
+  "rarity": "common",
+  "family": "correspondence",
+  "tags": [
+    "camp",
+    "letters",
+    "background_work"
+  ],
+  "cooldown_days": 90,
+  "maximum_occurrences": 3,
+  "requirements": {
+    "minimum_day": 5,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "any"
+  },
+  "participants": [
+    {
+      "id": "writer",
+      "query": "any"
+    },
+    {
+      "id": "reader",
+      "query": "any",
+      "backgrounds": [
+        "background.messenger"
+      ]
+    }
+  ],
+  "text": [
+    "letter_margin_opening",
+    "letter_margin_decision"
+  ],
+  "choices": [
+    {
+      "id": "shorten",
+      "label": "Keep the supper. Shorten the greetings.",
+      "text": "Three greetings become one. The supper and address both fit. {writer} reads the new ending aloud and asks whether it sounds cold. The former messenger points out that he has described the stew in more affectionate terms. One word is put back.",
+      "effects": []
+    },
+    {
+      "id": "small",
+      "label": "Turn the sheet. Put the last line along the edge.",
+      "text": "{writer} works along the margin. The last words turn the corner and climb towards the address. {reader} moves his thumb just in time to stop them. Reading the finished letter requires turning it twice. Its owner says his family has hands.",
+      "effects": []
+    }
+  ],
+  "template": "letter_margin",
+  "tone": "warm",
+  "length": "short",
+  "review": {
+    "brief": "A messenger helps a brother shorten an ordinary letter without choosing his words for him.",
+    "status": "sampled",
+    "reviewer": "Codex editorial rewrite, 2 November 2026",
+    "notes": "Revised from the 2 November full-library assessment. Source and rendered checks are recorded in the new delivery receipt; historical R6 reviews do not certify these words. Human taste remains separate."
+  }
+}

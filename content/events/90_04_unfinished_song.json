@@ -1,0 +1,62 @@
+{
+  "schema_version": 2,
+  "template": "road_company",
+  "id": "event.ne_081_unfinished_song",
+  "state_prefix": "NE081.Scene.unfinished_song",
+  "title": "The Song He Does Not Finish",
+  "image": "gfx/ui/events/ne_081_unfinished_song.png",
+  "weight": 2,
+  "text": "%cantor% begins a song at the fire, then stops where a name ought to have been. There are evenings when a good voice only makes silence more noticeable. He sets his fingers back upon the strings and waits.\n\nSupper has been served. Some men have not touched it. A companion turns a cup between his hands without drinking from it. Whatever the company does tomorrow, this evening will have to be lived through first. The cantor looks at you, asking without speaking what kind of comfort the men might bear.",
+  "schedule": {
+    "key": "unfinished_song",
+    "minimum_day": 20,
+    "maximum_occurrences": 3,
+    "cooldown_days": 40
+  },
+  "setting": {
+    "terrain": "any",
+    "time": "night",
+    "minimum_roster": 5,
+    "performer": true
+  },
+  "actors": [
+    {
+      "id": "cantor",
+      "profile": "brother",
+      "background": "company_cantor"
+    }
+  ],
+  "choices": [
+    {
+      "id": "Listen",
+      "label": "Leave the fire burning. Let them listen.",
+      "text": "He plays a tune that needs no words. Nobody is made into a hero, and nobody is asked to explain why he is still alive. Men drift toward the warmth a few at a time. They stay longer than they intended.",
+      "effects": [
+        {
+          "type": "MoodAll",
+          "amount": 0.15,
+          "reason": "Listened together after a hard loss"
+        }
+      ]
+    },
+    {
+      "id": "Foolish",
+      "label": "Something foolish. Give them a little room to breathe.",
+      "text": "%cantor% changes the tune. A familiar village fool enters the song, followed by a magistrate with an unfortunate appetite. The men listen to discover whether the old joke can still find them."
+    },
+    {
+      "id": "Sleep",
+      "label": "Let them sleep. There will be other evenings.",
+      "text": "He wraps the lute and lays it beside his blanket. You tell the men to bank the fire when they are ready. One stays to finish his cup; another takes his bowl away untouched. The cantor makes room beside him without asking either man to stay."
+    }
+  ],
+  "when": "CompanyWhen",
+  "on_enter": "CompanyPrepare",
+  "on_choice": "CompanyChoice",
+  "on_preflight": "CompanyPreflight",
+  "variants": [
+    "The fire has burned low before %cantor% touches the strings. A recent loss has left several places quieter than usual. He tries the beginning of a familiar tune, stops before its first name, and waits for your judgment.",
+    "%cantor% is asked for the song everyone knows. He starts, then realizes that its first joke will land among men who have spent the day remembering something else. His hand stills above the strings. Around the fire nobody asks why.",
+    "One of the men asks %cantor% whether he knows a song for getting away alive. Another says that depends on whom you left behind. The cantor does not answer either man. He moves a little closer to the fire and looks toward you."
+  ]
+}

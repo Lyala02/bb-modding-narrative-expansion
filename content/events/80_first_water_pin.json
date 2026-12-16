@@ -1,0 +1,42 @@
+{
+  "schema_version": 2,
+  "template": "road_adventure",
+  "id": "event.ne_rumor_first_water_pin",
+  "state_prefix": "NE080.Rumor.first_water_pin",
+  "title": "A Pin for the Current",
+  "image": "gfx/ui/events/ne_first_water_pin.png",
+  "weight": 1,
+  "text": "A boatwoman is pushing a narrow craft off the mud when one of your men offers to help. She sends him away so sharply that he shows her both empty hands. Only after laying an iron pin in the water does she accept his shoulder against the stern.\n\nThe pin vanishes without a ripple. The woman says the Lady of the First Water keeps an account of crossings. A pin on the outward journey, another on the return. A traveller who forgets the second has only paid for half a road.\n\nYour man asks whether the Lady has much use for pins. The woman looks at his mail, then at the river. Plenty of men have gone down wearing whole shirts of them, she says. None came up to complain of the price.\n\nShe has a longer story, if you have five crowns to make losing the morning worthwhile.",
+  "schedule": {
+    "key": "first_water_pin",
+    "minimum_day": 20
+  },
+  "setting": {
+    "terrain": "water",
+    "time": "day",
+    "minimum_roster": 3
+  },
+  "actors": [],
+  "choices": [
+    {
+      "id": "Listen",
+      "label": "Five crowns. Tell it properly.",
+      "text": "She pockets the money with a speed which suggests that the Lady's accounts are not her only concern. Her grandmother knew a verse about a drowned king who was lent a sword to finish an oath. Her mother said the king had killed the woman first and thrown the blade after her.\n\nBoth versions put the stone above a spring in the mountains. The boatwoman has never been there. She has crossed this river for forty years, however, and is not inclined to alter her arrangements now.",
+      "requires": {
+        "crowns": 5
+      },
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "crowns",
+          "amount": -5
+        }
+      ]
+    },
+    {
+      "id": "Leave",
+      "label": "We can listen while your boat is loaded.",
+      "text": "She considers your men, their swords and the easy work of lifting the last sacks. Then she gives you the short version: what goes into the Lady's keeping sometimes comes back, and sensible people do not put their hands out to catch it.\n\nThe boat leaves with a patched sail and an ordinary smell of fish. One of your men checks the fastening at his throat before turning away."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_market_witness",
+  "title": "Where the Price Ends",
+  "image": "gfx/ui/events/ne_0115_market_corner.png",
+  "rarity": "uncommon",
+  "family": "company_accounts",
+  "tags": [
+    "settlement",
+    "company_accounts"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 5,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "day",
+    "location": "settlement"
+  },
+  "participants": [
+    {
+      "id": "witness",
+      "query": "any"
+    },
+    {
+      "id": "companion",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "market_witness_opening",
+    "market_witness_decision"
+  ],
+  "choices": [
+    {
+      "id": "hear",
+      "label": "Can you agree on a delivery now?",
+      "text": "You ask the seller how far he would carry it now. “To the pump. No farther.” The buyer looks across the square. “I can take it from there.” The seller hoists the sack.",
+      "effects": []
+    },
+    {
+      "id": "witness",
+      "label": "I was not there. Ask your witness.",
+      "text": "The buyer turns to the woman next door. She makes him wait while she hands a customer a basket, then steps round her stall. The seller lets go of the sack to face her. You and {companion} pass through the gap they have left in the lane.",
+      "effects": []
+    }
+  ],
+  "template": "market_witness",
+  "tone": "reflective",
+  "length": "short",
+  "review": {
+    "brief": "Where the Price Ends",
+    "status": "sampled",
+    "reviewer": "Frozen R6 author and independent editorial review",
+    "notes": "Exact retained R6 text; independent editorial retention. Human taste and final native art/pacing review remain pending."
+  }
+}

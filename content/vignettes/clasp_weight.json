@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_clasp_weight",
+  "title": "The Clasp Weight",
+  "image": "gfx/ui/events/ne_road_tollhouse.png",
+  "rarity": "uncommon",
+  "family": "small_trade",
+  "tags": [
+    "settlement",
+    "trade"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 11,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "day",
+    "location": "settlement"
+  },
+  "participants": [
+    {
+      "id": "owner",
+      "query": "any"
+    },
+    {
+      "id": "witness",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "clasp_weight_opening",
+    "clasp_weight_decision"
+  ],
+  "choices": [
+    {
+      "id": "sell",
+      "label": "Sell the clasps for the company. (Gain 20 crowns)",
+      "text": "{owner} takes off the coat and nods to the broker. The snips close three times. You take the twenty crowns and put them with the company money.\n\n{witness} helps thread the thong through the empty fastenings. It closes the coat well enough, although {owner} has to pull it over his head to get it off again.",
+      "effects": [
+        {
+          "id": "gain_crowns_small"
+        }
+      ]
+    },
+    {
+      "id": "back",
+      "label": "Keep the clasps.",
+      "text": "{owner} lifts the attached clasp out of the scale and fastens the coat. The broker puts away his snips.\n\n\"Same price next market,\" he says.\n\n{witness} wipes the grease from his fingers on the broker's rag. {owner} leaves with his coat buttoned all the way up.",
+      "effects": []
+    }
+  ],
+  "template": "clasp_weight",
+  "tone": "mundane",
+  "length": "short",
+  "review": {
+    "brief": "A brother offers decorative clasps from an ordinary spare coat for a bounded company sale. The first clasp stays attached until the choice, so refusal leaves the coat intact.",
+    "status": "sampled",
+    "reviewer": "Codex editorial revision; independent root review pending",
+    "notes": "Complete prompt and both outcomes rewritten from the implementation candidate. Native acceptance and human taste remain unclaimed."
+  }
+}

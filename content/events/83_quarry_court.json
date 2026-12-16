@@ -1,0 +1,32 @@
+{
+  "schema_version": 2,
+  "template": "road_adventure",
+  "id": "event.ne_rumor_quarry_court",
+  "state_prefix": "NE080.Rumor.quarry_court",
+  "title": "The Quarry Court",
+  "image": "gfx/ui/events/ne_quarry_court.png",
+  "weight": 1,
+  "text": "The quarryman has built himself a shelter beneath a slab large enough to bury his workshop. He is sharpening a chisel on the threshold when your men stop for water. On a flat stone beside him someone has scratched eight little stools around a larger seat.\n\nHe says travellers keep asking whether he has seen the Keeper's court. In his grandfather's time they asked about a judge. Before that, according to the same grandfather, it was a foreman's chair. A man can find all sorts of gods by waiting long enough in one trade.\n\nYou ask whether he has seen the place himself. He holds the chisel against the light.\n\nHe has seen grooves cut into a mountain that no rain would make. The seats above them were bare in winter. He does not care to discuss where the grooves ended.",
+  "schedule": {
+    "key": "quarry_court",
+    "minimum_day": 50
+  },
+  "setting": {
+    "terrain": "mountains",
+    "time": "day",
+    "minimum_roster": 3
+  },
+  "actors": [],
+  "choices": [
+    {
+      "id": "Listen",
+      "label": "What was the empty place for?",
+      "text": "A clerk, perhaps, to write what the others said. Or the prisoner. His grandfather favoured a boy learning the work. Asked which work, the old man would say only that a young man should not have to make every mistake for himself.\n\nThe quarryman says the ninth seat has no back. He knows that much. He will not tell you whether he sat on it."
+    },
+    {
+      "id": "Leave",
+      "label": "Who could cut stone like that?",
+      "text": "Men with time, good tools and somebody willing to feed them, he says. Your brothers have a habit of making marvels out of any work they have not had to do.\n\nThen he adds that he has never found the marks of a chisel in those grooves. He turns his own tool over, rubs a thumb along its edge and asks whether you mean to buy anything."
+    }
+  ]
+}

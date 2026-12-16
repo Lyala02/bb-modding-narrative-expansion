@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_river_hitch",
+  "title": "A Poor Net",
+  "image": "gfx/ui/events/ne_road_swim.png",
+  "rarity": "common",
+  "family": "personal_upkeep",
+  "tags": [
+    "river",
+    "march",
+    "camp"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 9,
+    "minimum_roster": 2,
+    "terrain": "marsh",
+    "time": "day",
+    "location": "wilderness"
+  },
+  "participants": [
+    {
+      "id": "fisher",
+      "query": "any",
+      "backgrounds": [
+        "background.fisherman"
+      ]
+    },
+    {
+      "id": "swimmer",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "river_hitch_opening",
+    "river_hitch_decision"
+  ],
+  "choices": [
+    {
+      "id": "out",
+      "label": "He borrowed it. He can wear it back.",
+      "text": "{swimmer} climbs out and takes the shirt. It sticks to his shoulders and hangs open at the seam.\n\n{fisher} examines the damage while they walk. He says his next loan will be a needle. {swimmer} asks whether he can have it after his fingers warm up.",
+      "effects": []
+    },
+    {
+      "id": "step",
+      "label": "Hang it from the baggage. He helps mend it tonight.",
+      "text": "You find an empty peg at the back of a load. The shirt hangs there dripping while {swimmer} dresses in his own clothes.\n\n{fisher} makes him hold the torn seam together long enough to see the repair it needs. The first gust sends a last shower over both men.",
+      "effects": []
+    }
+  ],
+  "template": "river_hitch",
+  "tone": "mundane",
+  "length": "short",
+  "review": {
+    "brief": "A borrowed shirt has been torn in an improvised fishing net; its owner wants the borrower to carry and mend it.",
+    "status": "sampled",
+    "reviewer": "Codex independent editorial review and rewrite after Grok implementation",
+    "notes": "Complete prompt and both outcomes rewritten after independent audit. Existing exact selectors retained or corrected as recorded in JSON; no age or invented tracked achievement inferred. Reused owned artwork reviewed at native size; human taste and new native acceptance remain pending."
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_reed_track",
+  "title": "The Second Track",
+  "image": "gfx/ui/events/ne_0115_survey_book.png",
+  "rarity": "uncommon",
+  "family": "road_vigilance",
+  "tags": [
+    "marsh",
+    "road",
+    "hunt"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 15,
+    "minimum_roster": 2,
+    "terrain": "marsh",
+    "time": "day",
+    "location": "wilderness"
+  },
+  "participants": [
+    {
+      "id": "slayer",
+      "query": "any",
+      "backgrounds": [
+        "background.beast_slayer"
+      ]
+    },
+    {
+      "id": "poacher",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "reed_track_opening",
+    "reed_track_decision"
+  ],
+  "choices": [
+    {
+      "id": "follow",
+      "label": "Look as far as the pool. Stay together.",
+      "text": "They follow the flattened stems with you keeping them in sight from the track. At the pool, {slayer} lifts a broken fish trap from the water. Its willow frame has caught around a forked branch.\n\n{poacher} takes the branch out and shows how it made the broad mark. {slayer} turns the trap over before putting it back on the bank. Both return to the wagon with wet boots.",
+      "effects": []
+    },
+    {
+      "id": "stay",
+      "label": "Leave it. Keep the company together.",
+      "text": "You call them back. {slayer} scrapes mud off his fingers on a reed; {poacher} takes one last look at the cut willow.\n\nThey walk on opposite sides of the wagon through the next wet stretch. Whenever {slayer} stops to look behind, {poacher} stops too, but neither leaves the track.",
+      "effects": []
+    }
+  ],
+  "template": "reed_track",
+  "tone": "tense",
+  "length": "short",
+  "review": {
+    "brief": "A beast slayer investigates an ambiguous dragged trace rather than an invented monster or guaranteed fight. A real track-inspection painting replaces the stuck-cart painting; the second brother needs no poacher background.",
+    "status": "sampled",
+    "reviewer": "Codex editorial revision; independent root review pending",
+    "notes": "Complete prompt and both outcomes rewritten from the implementation candidate. Native acceptance and human taste remain unclaimed."
+  }
+}

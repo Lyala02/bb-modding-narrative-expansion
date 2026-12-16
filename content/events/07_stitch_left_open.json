@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_story_stitch_left_open",
+  "state_prefix": "NE.Stories.StitchLeftOpen",
+  "title": "A Stitch Left Open",
+  "image": "gfx/ui/events/ne_stitch_left_open.png",
+  "weight": 5,
+  "reaction": {
+    "actor": "brother",
+    "kind": "first_kill"
+  },
+  "text": "A brother has opened the seam of his cuff again. Since taking his first life he has picked out every dark thread, leaving a hole large enough for two fingers. He asks whether a stain counts as company equipment. The needle waits on his knee.",
+  "conditions": [
+    {
+      "type": "Once"
+    },
+    {
+      "type": "Unpaused"
+    },
+    {
+      "type": "Travelling"
+    },
+    {
+      "type": "CompanyPresent"
+    },
+    {
+      "type": "DeedReaction",
+      "actor": "brother",
+      "kind": "first_kill"
+    }
+  ],
+  "actors": [
+    {
+      "id": "brother",
+      "select": {
+        "type": "DeedBrother",
+        "kind": "first_kill"
+      }
+    }
+  ],
+  "choices": [
+    {
+      "id": "Tailor",
+      "outcome": "cuff_mended",
+      "label": "Twenty crowns. Let a tailor deal with the cloth.",
+      "text": "You pay a passing needle-worker to patch the cuff. She asks whether the cloth or the man is more worn out. Your brother offers his sleeve without answering. The patch is a poor match, but he leaves its stitches alone.",
+      "close": "Keep the sleeve.",
+      "requires": [
+        {
+          "type": "Crowns",
+          "amount": 20
+        }
+      ],
+      "effects": [
+        {
+          "type": "SpendCrowns",
+          "amount": 20
+        },
+        {
+          "type": "MoodChange",
+          "actor": "brother",
+          "amount": 0.2,
+          "reason": "The captain paid to mend the cuff he kept unpicking",
+          "optional": false
+        }
+      ],
+      "memory": "The captain paid a needle-worker to mend the cuff he kept unpicking after his first kill."
+    },
+    {
+      "id": "Sit",
+      "outcome": "needle_shared",
+      "label": "Give me the needle. Hold the cloth.",
+      "text": "You sit beside him and make a clumsy beginning. He takes the needle back before you stitch the sleeve shut. Between the two of you the hole becomes a patch. Neither of you finds much to say about the stain.",
+      "close": "Good enough for the road.",
+      "requires": [],
+      "effects": [
+        {
+          "type": "MoodChange",
+          "actor": "brother",
+          "amount": 0.1,
+          "reason": "The captain sat with him after his first kill",
+          "optional": false
+        }
+      ],
+      "memory": "The captain sat beside him while they mended the cuff he kept unpicking after his first kill."
+    },
+    {
+      "id": "Order",
+      "outcome": "cuff_ordered",
+      "label": "It is cloth. Mend it and stop wasting thread.",
+      "text": "He knots the seam tightly and snaps off the thread with his teeth. The cuff is closed. When you pass him later, his fingers are picking at the knot instead.",
+      "close": "We need to march.",
+      "requires": [],
+      "effects": [
+        {
+          "type": "MoodChange",
+          "actor": "brother",
+          "amount": -0.15,
+          "reason": "Was told to stop wasting thread after his first kill",
+          "optional": false
+        }
+      ],
+      "memory": "After his first kill, the captain ordered him to mend his stained cuff and stop wasting thread."
+    }
+  ],
+  "pack": "Stories"
+}

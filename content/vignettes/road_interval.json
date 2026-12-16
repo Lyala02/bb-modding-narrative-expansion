@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_road_interval",
+  "title": "Between Halts",
+  "image": "gfx/ui/events/ne_road_lost_road.png",
+  "rarity": "common",
+  "family": "road_interval",
+  "tags": [
+    "travel",
+    "road_interval"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 20,
+  "requirements": {
+    "minimum_day": 5,
+    "minimum_roster": 2,
+    "terrain": "road",
+    "time": "any"
+  },
+  "participants": [],
+  "text": [
+    "weather_opening",
+    "weather_ending"
+  ],
+  "choices": [
+    {
+      "id": "continue",
+      "label": "Keep moving.",
+      "text": "The column moves. For several paces everyone gives the man ahead a little more room than before. Then the road narrows and ordinary grievances resume their usual distance.",
+      "effects": []
+    }
+  ],
+  "template": "road_interval",
+  "tone": "wry",
+  "length": "short",
+  "review": {
+    "brief": "Dust or a loose stone briefly occupies a travelling company without adding a resource effect.",
+    "status": "sampled",
+    "reviewer": "Codex editorial rewrite, 2 November 2026",
+    "notes": "Revised from the 2 November full-library assessment. Source and rendered checks are recorded in the new delivery receipt; historical R6 reviews do not certify these words. Human taste remains separate."
+  }
+}

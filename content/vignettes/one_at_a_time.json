@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_one_at_a_time",
+  "title": "One at a Time",
+  "image": "gfx/ui/events/ne_081_dry_crossing.png",
+  "rarity": "common",
+  "family": "terrain_obstacle",
+  "tags": [
+    "wilderness",
+    "bridge",
+    "background_work"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 8,
+    "minimum_roster": 3,
+    "terrain": "any",
+    "time": "day",
+    "location": "wilderness"
+  },
+  "participants": [
+    {
+      "id": "guide",
+      "query": "any",
+      "backgrounds": [
+        "background.caravan_hand"
+      ]
+    },
+    {
+      "id": "crosser",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "one_at_a_time_opening",
+    "one_at_a_time_decision"
+  ],
+  "choices": [
+    {
+      "id": "single",
+      "label": "Pass the loads over first. Men cross light.",
+      "text": "{crosser} hauls the bundles while {guide} keeps them clear of the water. By the time the men cross unloaded, the fellow on the far bank is sweating enough to have lost interest in advice. He asks whether every pack has grown heavier. Nobody offers to untie one and check.",
+      "effects": []
+    },
+    {
+      "id": "pair",
+      "label": "Each man carries his own. Leave a full span between them.",
+      "text": "Each man waits until the one ahead is clear. The loose board taps once per crossing, and {crosser} counts every tap. You come last. He takes your pack at the end, then gives it back with the observation that the bridge was much stronger from this side.",
+      "effects": []
+    }
+  ],
+  "template": "one_at_a_time",
+  "tone": "tense",
+  "length": "short",
+  "review": {
+    "brief": "A caravan hand regulates load and spacing on a weak footbridge. The second bridge/status story is replaced separately so this is the only new physical footbridge premise.",
+    "status": "sampled",
+    "reviewer": "Codex editorial rewrite, 2 November 2026",
+    "notes": "Revised from the 2 November full-library assessment. Source and rendered checks are recorded in the new delivery receipt; historical R6 reviews do not certify these words. Human taste remains separate."
+  }
+}

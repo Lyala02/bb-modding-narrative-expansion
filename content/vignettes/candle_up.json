@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_candle_up",
+  "title": "A Little Light",
+  "image": "gfx/ui/events/ne_road_letter.png",
+  "rarity": "common",
+  "family": "ordinary_courtesy",
+  "tags": [
+    "camp",
+    "night",
+    "courtesy"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 9,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "night"
+  },
+  "participants": [
+    {
+      "id": "seated",
+      "query": "any",
+      "backgrounds": [
+        "background.historian"
+      ]
+    },
+    {
+      "id": "mate",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "candle_up_opening",
+    "candle_up_decision"
+  ],
+  "choices": [
+    {
+      "id": "finish",
+      "label": "Let him finish the line. Then find the button.",
+      "text": "{mate} sits on his hands while {seated} writes the last words. The historian reads them back under his breath, reaches for more ink and catches your expression.\n\nHe puts the pen down and hands over the candle. {mate} finds the button against a bench leg. Before setting the candle back, he moves the bench where nobody will kick it again.",
+      "effects": []
+    },
+    {
+      "id": "step",
+      "label": "Hold the light low. Find it, then finish the letter.",
+      "text": "You take the candlestick and lower it beside the bench. {mate} finds the button at once. {seated} covers the wet line with a clean scrap so it will not catch a sleeve.\n\nWhen the candle returns, he reads what he wrote before continuing. {mate} puts the button safely inside his coat and sits still until the letter is folded.",
+      "effects": []
+    }
+  ],
+  "template": "candle_up",
+  "tone": "wry",
+  "length": "short",
+  "review": {
+    "brief": "A historian finishing a private letter shares one candle with a brother searching for a dropped button. Replaces the repeated pan-performance/landlady scene with an immediate courtesy dispute.",
+    "status": "sampled",
+    "reviewer": "Codex independent editorial revision; root review pending",
+    "notes": "Distinct-premise rewrite after cross-wave overlap audit. Existing owned image visually inspected; illustrative people and ordinary scene props do not assert campaign inventory. Human taste and native acceptance remain pending."
+  }
+}

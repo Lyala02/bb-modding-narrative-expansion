@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "template": "persistent_story",
+  "id": "event.ne_tale_finale",
+  "state_prefix": "NE070.Event.last_tale.finale",
+  "title": "Beyond the Last Tale",
+  "weight": 15,
+  "text": "The room is gone. Your chosen brother stands on the ground described in the first account. He recognises it before you do. There is the stone at his knee, there the shallow mark where a heel will turn. Nothing has happened yet.\n\nThe chronicler holds the final page with both hands. Your brother reads the words you have already read, then looks beyond the old man's shoulder. There is room there for one more step. No words describe it.\n\nThe old man tells him to finish. He does not say whether he means the page or the life upon it. The company waits for your word. He may step beyond the written ending, or withdraw and close this path without its reward. The chronicler will offer no second man this choice.",
+  "chain": {
+    "id": "last_tale",
+    "stage": "finale",
+    "delay_days": 1
+  },
+  "actors": [
+    {
+      "id": "recipient",
+      "select": {
+        "type": "StoryRecipient"
+      }
+    }
+  ],
+  "choices": [
+    {
+      "id": "Reject",
+      "outcome": "NE070.Reject",
+      "label": "Reject the written ending.",
+      "text": "He takes the step. The chronicler turns the sheet over, quickly, as though the missing line might be on its back. Your brother is already past him.\n\nFor a moment nobody moves. Then he asks you for his pack. Its strap catches on an ordinary buckle and he swears at it with an ordinary man's impatience. The old man lowers the paper.\n\nYour brother has gone Beyond the Last Tale. He can still bleed, and he can still die. Whatever comes for him will have to meet him before writing the account.",
+      "close": "Continue",
+      "requires": [],
+      "effects": [],
+      "transition": {
+        "stage": "aftermath",
+        "status": "success",
+        "postpone": false
+      }
+    },
+    {
+      "id": "BackDown",
+      "outcome": "NE070.BackDown",
+      "label": "Back down and close the account.",
+      "text": "You call him back. He turns with the care of a man drawing a foot out of deep mud. The mark beside the stone remains empty.\n\nThe chronicler folds the page before you can read it again. He gives no warning and offers no bargain. Your brother rejoins the company alive. This path has closed without its reward, and the chair will not be offered to another man.",
+      "close": "Continue",
+      "requires": [],
+      "effects": [],
+      "transition": {
+        "stage": "aftermath",
+        "status": "abandoned",
+        "postpone": false
+      }
+    }
+  ]
+}

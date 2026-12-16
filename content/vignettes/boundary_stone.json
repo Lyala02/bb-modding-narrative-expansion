@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_boundary_stone",
+  "title": "The Boundary Stone",
+  "image": "gfx/ui/events/ne_road_stone.png",
+  "rarity": "common",
+  "family": "terrain_obstacle",
+  "tags": [
+    "mountains",
+    "boundary",
+    "background_work"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 10,
+    "minimum_roster": 2,
+    "terrain": "mountains",
+    "time": "day",
+    "location": "wilderness"
+  },
+  "participants": [
+    {
+      "id": "herder",
+      "query": "any",
+      "backgrounds": [
+        "background.shepherd"
+      ]
+    },
+    {
+      "id": "hauler",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "boundary_stone_opening",
+    "boundary_stone_decision"
+  ],
+  "choices": [
+    {
+      "id": "around",
+      "label": "Unload the heaviest bundles and go around.",
+      "text": "You pull the lever free. {hauler} passes down the bundles while {herder} checks the upper track with the local.\n\nThe unloaded wheel clears the bend. On the other side, {hauler} starts loading again without looking at the boulder. The shepherd helps lift the last bundle, then takes his staff back to the flock.",
+      "effects": []
+    },
+    {
+      "id": "shift",
+      "label": "Shift it just far enough, then put it back.",
+      "text": "{hauler} leans on the lever while you brace the wheel. The rock shifts enough to let the hub through. Once the wagon clears, {herder} helps work the boulder back against its old seat.\n\nThe shepherd checks the three cuts from both sides. He is still complaining when you leave, but he is complaining beside the same stone.",
+      "effects": []
+    }
+  ],
+  "template": "boundary_stone",
+  "tone": "tense",
+  "length": "short",
+  "review": {
+    "brief": "A local land boundary competes with wagon clearance. The roster shepherd advises; the local owns the flock, and no player brother departs.",
+    "status": "sampled",
+    "reviewer": "Codex editorial revision; independent root review pending",
+    "notes": "Complete prompt and both outcomes rewritten from the implementation candidate. Native acceptance and human taste remain unclaimed."
+  }
+}

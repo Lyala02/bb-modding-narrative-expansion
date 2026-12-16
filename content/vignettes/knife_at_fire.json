@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_knife_at_fire",
+  "title": "The Knife at the Fire",
+  "image": "gfx/ui/events/ne_road_brawl.png",
+  "rarity": "uncommon",
+  "family": "camp_discipline",
+  "tags": [
+    "camp",
+    "night",
+    "kit"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 13,
+    "minimum_roster": 3,
+    "terrain": "any",
+    "time": "night",
+    "location": "wilderness"
+  },
+  "participants": [
+    {
+      "id": "brawler",
+      "query": "any",
+      "backgrounds": [
+        "background.brawler"
+      ]
+    },
+    {
+      "id": "deserter",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "knife_at_fire_opening",
+    "knife_at_fire_decision"
+  ],
+  "choices": [
+    {
+      "id": "sit",
+      "label": "Put the knife away. Both of you sit down.",
+      "text": "{brawler} wipes the blade and puts it with his things. {deserter} smooths his coat and finds a seat on the other side of the fire.\n\nWhen the pot comes around, each asks someone else to pass it. You stay until both have a bowl. Neither man reaches toward the other's kit.",
+      "effects": []
+    },
+    {
+      "id": "picket",
+      "label": "Send the borrower to help the picket.",
+      "text": "You point {deserter} toward the camp entrance and tell {brawler} to keep his knife in his own kit.\n\nThe man leaving starts to say something about washing. You send him on before he can. The picket gives him a place to stand; {brawler} puts the knife away and avoids your eye.",
+      "effects": []
+    }
+  ],
+  "template": "knife_at_fire",
+  "tone": "tense",
+  "length": "short",
+  "review": {
+    "brief": "A dispute over an ordinary eating knife reveals company discipline and two defensible responses. The borrower is not assumed to have a deserter history merely because he is accused.",
+    "status": "sampled",
+    "reviewer": "Codex editorial revision; independent root review pending",
+    "notes": "Complete prompt and both outcomes rewritten from the implementation candidate. Native acceptance and human taste remain unclaimed."
+  }
+}

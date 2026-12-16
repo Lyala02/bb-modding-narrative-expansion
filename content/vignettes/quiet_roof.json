@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_quiet_roof",
+  "title": "Under the Bedroom",
+  "image": "gfx/ui/events/ne_0115_quiet_roof.png",
+  "rarity": "common",
+  "family": "civil_boundary",
+  "tags": [
+    "settlement",
+    "civil_boundary"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 5,
+    "minimum_roster": 3,
+    "terrain": "any",
+    "time": "any",
+    "location": "settlement"
+  },
+  "participants": [
+    {
+      "id": "performer",
+      "query": "any"
+    },
+    {
+      "id": "witness",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "quiet_roof_opening",
+    "quiet_roof_decision"
+  ],
+  "choices": [
+    {
+      "id": "yard",
+      "label": "Take your performance into the yard.",
+      "text": "{performer} carries the pan outside with the spoon held still inside it. {witness} follows, pulling the yard door to behind him. The next announcement comes faintly through the wood. The innkeeper points you towards the room where the baggage belongs.",
+      "effects": []
+    },
+    {
+      "id": "away",
+      "label": "Put it away. We have baggage to move.",
+      "text": "{performer} sets down the pan and returns the spoon to the table. He takes one end of a bundle while {witness} lifts the other. As they carry it past the innkeeper, {witness} quietly asks whether the royal supper included onions. The spoon stays where it is.",
+      "effects": []
+    }
+  ],
+  "template": "quiet_roof",
+  "tone": "warm",
+  "length": "short",
+  "review": {
+    "brief": "Under the Bedroom",
+    "status": "sampled",
+    "reviewer": "Frozen R6 author and independent editorial review",
+    "notes": "Exact retained R6 text; independent editorial retention. Human taste and final native art/pacing review remain pending."
+  }
+}

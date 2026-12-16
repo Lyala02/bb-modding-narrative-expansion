@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_story_dry_blanket",
+  "state_prefix": "NE.Stories.DryBlanket",
+  "title": "The Dry Blanket",
+  "image": "gfx/ui/events/ne_dry_blanket.png",
+  "weight": 5,
+  "reaction": {
+    "actor": "brother",
+    "kind": "veteran"
+  },
+  "text": "A veteran has taken the driest blanket without consulting anyone. A newcomer, still learning which boots belong to which men, asks what entitled him to it. 'You could count the battles,' the veteran says. The newcomer turns the wet edge of his own blanket towards the fire. 'Will that dry this one?'",
+  "conditions": [
+    {
+      "type": "Once"
+    },
+    {
+      "type": "Unpaused"
+    },
+    {
+      "type": "Travelling"
+    },
+    {
+      "type": "CompanyPresent"
+    },
+    {
+      "type": "DeedReaction",
+      "actor": "brother",
+      "kind": "veteran"
+    },
+    {
+      "type": "HasActor",
+      "actor": "newcomer"
+    }
+  ],
+  "actors": [
+    {
+      "id": "brother",
+      "select": {
+        "type": "DeedBrother",
+        "kind": "veteran"
+      }
+    },
+    {
+      "id": "newcomer",
+      "select": {
+        "type": "ReactionNewcomer",
+        "primary": "brother"
+      }
+    }
+  ],
+  "choices": [
+    {
+      "id": "Seniority",
+      "outcome": "blanket_seniority",
+      "label": "He has earned first choice. That does not make your blanket any drier.",
+      "text": "The veteran folds the dry blanket over his knees. The newcomer finds another place by the fire, where he can hold his wet one without hearing more arithmetic. Your old hand thanks you. The other man does not ask what you think he will have earned tomorrow.",
+      "close": "Find room by the fire.",
+      "requires": [],
+      "effects": [
+        {
+          "type": "MoodChange",
+          "actor": "brother",
+          "amount": 0.15,
+          "reason": "The captain upheld his veteran seniority",
+          "optional": false
+        },
+        {
+          "type": "MoodChange",
+          "actor": "newcomer",
+          "amount": -0.15,
+          "reason": "Was denied dry bedding because he was new to the company",
+          "optional": false
+        }
+      ],
+      "memory": "The captain backed his claim to the dry blanket by veteran seniority when a newcomer challenged it."
+    },
+    {
+      "id": "Fairness",
+      "outcome": "blanket_shared",
+      "label": "Share the dry bedding. You both need to sleep.",
+      "text": "You spread both blankets beside the fire and make the men divide the dry bedding. The veteran says the next recruit will be asking for his boots. The newcomer says he would prefer boots without another man's feet in them. Neither receives all he wanted.",
+      "close": "Enough from both of you.",
+      "requires": [],
+      "effects": [
+        {
+          "type": "MoodChange",
+          "actor": "brother",
+          "amount": -0.15,
+          "reason": "Was required to share dry bedding despite his veteran service",
+          "optional": false
+        },
+        {
+          "type": "MoodChange",
+          "actor": "newcomer",
+          "amount": 0.2,
+          "reason": "The captain gave him an equal share of dry bedding",
+          "optional": false
+        }
+      ],
+      "memory": "The captain made him share the dry bedding with the newcomer rather than treating veteran service as ownership."
+    },
+    {
+      "id": "Replace",
+      "outcome": "blanket_replaced",
+      "label": "Twenty-five crowns. Buy another blanket before you start a war.",
+      "text": "You pay for another blanket and hand it to the newcomer. The veteran keeps his own. Both men inspect the new cloth for damp as though it were enemy steel. It passes. The company has survived another expensive peace.",
+      "close": "Try sleeping under them.",
+      "requires": [
+        {
+          "type": "Crowns",
+          "amount": 25
+        }
+      ],
+      "effects": [
+        {
+          "type": "SpendCrowns",
+          "amount": 25
+        },
+        {
+          "type": "MoodChange",
+          "actor": "brother",
+          "amount": 0.1,
+          "reason": "Kept his bedding after the captain settled a dispute",
+          "optional": false
+        },
+        {
+          "type": "MoodChange",
+          "actor": "newcomer",
+          "amount": 0.25,
+          "reason": "Received dry replacement bedding from the captain",
+          "optional": false
+        }
+      ],
+      "memory": "The captain bought replacement bedding when he and a newcomer disputed the dry blanket."
+    }
+  ],
+  "pack": "Stories"
+}

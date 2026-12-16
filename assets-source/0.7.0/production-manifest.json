@@ -1,0 +1,89 @@
+{
+  "approval": "pending",
+  "method": "Deterministic RGBA resampling and grip-anchored mirrored armament; unchanged generated originals; own sprite atlas.",
+  "armament": {
+    "sprite_size": [
+      96,
+      110
+    ],
+    "virtual_size": [
+      130,
+      142
+    ],
+    "bounds": [
+      -64,
+      32,
+      -61,
+      49
+    ],
+    "offset_y": 35,
+    "master_tip": [
+      1265,
+      37
+    ],
+    "master_grip": [
+      275,
+      982
+    ],
+    "sprite_tip": [
+      2,
+      2
+    ],
+    "sprite_grip": [
+      78,
+      92
+    ]
+  },
+  "masters": [
+    {
+      "file": "assets-source/0.7.0/ashen-oath-master.png",
+      "sha256": "2e2777ff6d71b306231f68122b8608af91a5d94d730520cb77b8cdb774b8727d"
+    },
+    {
+      "file": "assets-source/0.7.0/remembered-cut-master.png",
+      "sha256": "28a7b12d99e671ab171c3cd98611ff0f0473dadc809a84157f2544f916fac88e"
+    }
+  ],
+  "exports": [
+    {
+      "file": "mod/gfx/ui/items/weapons/melee/ne_ashen_oath.png",
+      "sha256": "2acb513b91459f76084f3717d8d4548a977198a896895384e221c00899c68062",
+      "size": [
+        70,
+        140
+      ]
+    },
+    {
+      "file": "mod/gfx/ui/items/weapons/melee/ne_ashen_oath_70x70.png",
+      "sha256": "bb2a2e834510eca03b0a1d2bda12eeab18b29e88e617629792badab2934dd693",
+      "size": [
+        70,
+        70
+      ]
+    },
+    {
+      "file": "mod/gfx/ui/skills/ne_remembered_cut.png",
+      "sha256": "edd7e0ab7b3ab18b46a174be0ae46506731f40aac9022a1e1e437f6dd792dbb4",
+      "size": [
+        56,
+        56
+      ]
+    },
+    {
+      "file": "mod/gfx/ui/skills/ne_echo_hex.png",
+      "sha256": "809b9bc890c528ff85b093ffdf0abd30546f57da3ba0dce2aed840e8abc6a012",
+      "size": [
+        32,
+        32
+      ]
+    },
+    {
+      "file": "mod/brushes/ne_070.brush",
+      "sha256": "8430dfdc9dafc102d698ab36c08dd73b133307ec6945ea5965490961faed4957"
+    },
+    {
+      "file": "mod/gfx/ne_070.png",
+      "sha256": "88c9657917c9eb01588115f1679a73f30e9a50bc5cc05379a11324dd4a0ecb0b"
+    }
+  ]
+}

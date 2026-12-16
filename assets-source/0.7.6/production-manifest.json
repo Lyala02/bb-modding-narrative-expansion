@@ -1,0 +1,493 @@
+{
+  "version": "0.7.6",
+  "kind": "pending-review",
+  "tool": "built-in image_gen",
+  "prompts_sha256": "f9726c2703fe10d9f19eef2565073930faa2b673199914adf2e480f2cef80186",
+  "assets": [
+    {
+      "master": "assets-source/0.7.6/masters/ne_road_swim.png",
+      "master_sha256": "0ae25aeb955c35196c3842d0ab1fb8ed36d8878e90145b3ed8af2003f7825446",
+      "file": "mod/gfx/ui/events/ne_road_swim.png",
+      "sha256": "b1f5e1fcbe5f7842d83272538fd1b6a05837f624cc33d49c7d2b2421d7490c89",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_road_red_book.png",
+      "master_sha256": "6c414bf78dad737ff6953811f9ec5b98fd4700cd5951e12b2c5972c36118c59b",
+      "file": "mod/gfx/ui/events/ne_road_red_book.png",
+      "sha256": "2c63db31f0f0c25023dccd17d2512819fc00e657a8c6c7271f293ed356c8bf88",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_red_anatomy.png",
+      "master_sha256": "824b17f1e28f5420ff88cb8bdc1f4974b94b40a4ee5857c50a15d8903251279c",
+      "file": "mod/gfx/ui/perks/ne_red_anatomy.png",
+      "sha256": "ec9783b16fe9a556b2fd8ad2685f655bff9f3cd8bc02aa25c1e4944942d8a415",
+      "size": [
+        56,
+        56
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_red_anatomy.png",
+      "master_sha256": "824b17f1e28f5420ff88cb8bdc1f4974b94b40a4ee5857c50a15d8903251279c",
+      "file": "mod/gfx/ui/perks/ne_red_anatomy_disabled.png",
+      "sha256": "0d6b887b025e160498708c1fb76d8beeda6f852934521eaeb909f80dd70fb8e9",
+      "size": [
+        56,
+        56
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_road_brawl.png",
+      "master_sha256": "9fe9ff16079b0fda3f456108a2a35197e4eede20541062339ee56365465853af",
+      "file": "mod/gfx/ui/events/ne_road_brawl.png",
+      "sha256": "6863ece2e0bb8a13df6cf2e0b8a5c11caed573e6bced08ff186884d2c1bc5b44",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_road_stone.png",
+      "master_sha256": "2839c593857b9c78a5de1fbedca7d780d42d83afae4c5810825827cf8ca20443",
+      "file": "mod/gfx/ui/events/ne_road_stone.png",
+      "sha256": "2b21176ec6148f0d31e5837dc6a038ee4632eda8f3109cfbeeb1c0b9a373e919",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_road_onion.png",
+      "master_sha256": "93088e58cf528eb9d9bd3b390428957915b9d7d6551d411fdb7feef115c3976f",
+      "file": "mod/gfx/ui/events/ne_road_onion.png",
+      "sha256": "1a01b77dcca7315a6c0ff667125003014df7e400fa5130f9d9d79cdeef045c18",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_road_copper.png",
+      "master_sha256": "ed85690758e79270d53efafb4bf810f1be2d28a8524fd410b8abff5817fca7b1",
+      "file": "mod/gfx/ui/events/ne_road_copper.png",
+      "sha256": "f69c6e7008e5a5731d4bfe10ac67ba3393da09a36deb2cc579b604e1f79d910a",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_road_verse.png",
+      "master_sha256": "c544a044a0909d0553b7952dfb00809ebcb8b4cbe37c6100824f75d38af674f0",
+      "file": "mod/gfx/ui/events/ne_road_verse.png",
+      "sha256": "9bf2d59424c893f0667ae2dfb78b6b9c8434975f15554042534d06af071791ec",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_road_letter.png",
+      "master_sha256": "fb9c71b5e010104250d55b8ebdb62acf86d0d8f529989c533a34ba363442a774",
+      "file": "mod/gfx/ui/events/ne_road_letter.png",
+      "sha256": "59657c0201bc76263b462d0c129021e1c817850a3a5f27109b2979ca33763c57",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_road_dice.png",
+      "master_sha256": "1f2a2eac46a34a79a36d0a12c9d2d8967b409902bc0163d838a672c36fa95ebc",
+      "file": "mod/gfx/ui/events/ne_road_dice.png",
+      "sha256": "568e585dfe1dd2b653a66037730b1fda9699df4ca0c2726c6a5478e683a720a0",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_road_mire.png",
+      "master_sha256": "6a21549c8071154edbcce6f35fb6ba9dce6c06bdb3e5b210068a4ad32c6e0158",
+      "file": "mod/gfx/ui/events/ne_road_mire.png",
+      "sha256": "2b546e0d95ff765f595c437ce3cc0395e00458138282607a3e2b2de6374dd5d5",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_road_password.png",
+      "master_sha256": "8f5eeb0b5e148b1fe53b9c4eced0e3fa0e8da112543a0f26ceac55d8f56b4246",
+      "file": "mod/gfx/ui/events/ne_road_password.png",
+      "sha256": "a4328e101c794ce68a5671e67ed905d853418eca1cada1dcabe18b838094c7d6",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_road_fencing.png",
+      "master_sha256": "a286999d373dd2346bffbfc3e73331073fc614a8d7ae970dda95f7afc50ad363",
+      "file": "mod/gfx/ui/events/ne_road_fencing.png",
+      "sha256": "54270be240c68ab5a8b3626300303a0e05a1ddb19a4cd8637efed3f243e1feda",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_road_bell.png",
+      "master_sha256": "ba5e39e708ae9f522c2fa49a7f2b2fc6e3b070d51d1239bc11984d0a84fd9bc5",
+      "file": "mod/gfx/ui/events/ne_road_bell.png",
+      "sha256": "9c093f005ea00913e93ffcb2ebd1b48196ba8843dd50a7ba437e1d1cc4417269",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_road_watchman_freed.png",
+      "master_sha256": "36d1f1e755ce5802a48492ddb27f9c7ef4ccbd21c5bcddf67ec67454d84bc5cc",
+      "file": "mod/gfx/ui/events/ne_road_watchman_freed.png",
+      "sha256": "d6de3e8f6b446a34ee486dedd5a724a0863b8716d3019cb864d60187f525bead",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_road_grave_sword.png",
+      "master_sha256": "80fd5aaa03d435adce29e2cb059919ec5c936b67ac4ab907317fb9e11b1441da",
+      "file": "mod/gfx/ui/events/ne_road_grave_sword.png",
+      "sha256": "d3c4b0ff0f6a825232fac0863d7ae320a487162f6c3b1a4a31622f5d5232993b",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_road_tollhouse.png",
+      "master_sha256": "875ef5d080b3cbe05eed8b4390c56af9f6ccd94ea8f18db4a8a37a99c33dd570",
+      "file": "mod/gfx/ui/events/ne_road_tollhouse.png",
+      "sha256": "e18105dad0d934bb6ffe31b4b315da546d5a7061d915d8973859cd6c9841a618",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_road_sins.png",
+      "master_sha256": "a9578d6ad1171579a9444510e64e0415f366ec91f210a974e1fdac23282c1b5d",
+      "file": "mod/gfx/ui/events/ne_road_sins.png",
+      "sha256": "87d830c55529cb31ea469d8427960456a81d08bd500b8c4df4b9ee58d084514f",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_road_watchman.png",
+      "master_sha256": "67da8ff2c9652e8219f3d0bf5885e857023930c874dd3ae47ec2025ff24bea8a",
+      "file": "mod/gfx/ui/events/ne_road_watchman.png",
+      "sha256": "655800e6ef8681ae46f27c49967ac55a152ccae52d6b885f796210f2c84785d8",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_road_dead_pay.png",
+      "master_sha256": "e747ff529fba420cf2d8b9bf56ac551b7dfd9ce8c3b4dd6e90c2205695194d7e",
+      "file": "mod/gfx/ui/events/ne_road_dead_pay.png",
+      "sha256": "a23985b3dc12d6a9df0a6f1a4fdbf48b5749ec8ba352dd857afa7d67f248964c",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_road_kiln.png",
+      "master_sha256": "fa6585c79a54cce670af93c7412cf3e1cbdc7863192b9ce9068c35fa1d509caa",
+      "file": "mod/gfx/ui/events/ne_road_kiln.png",
+      "sha256": "4ad9ddae40203ea3292720cb9bad011b3fb840cf37454ca259f8acad118df848",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_road_lost_road.png",
+      "master_sha256": "6eb4c7878a9155c2e6307a54be3938b7b2b683708c2fd870a9a5b601acc6ebc4",
+      "file": "mod/gfx/ui/events/ne_road_lost_road.png",
+      "sha256": "ddca1404bbdbe52937bde3bc68df8c85d23fbbbfff67236ea4a3f57896131e3e",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_road_brawl_after.png",
+      "master_sha256": "12ba557df28f76b0a11604198e5c76ed85fe6d72a5a0f66705a517a1d6da1ceb",
+      "file": "mod/gfx/ui/events/ne_road_brawl_after.png",
+      "sha256": "6e0e611ee35e752e3908eba852db95a8f4e457fd1ee41ec84c84e2815e523a70",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_close_measure.png",
+      "master_sha256": "608e36d40d266a58567ba1a97a8839fdd51859f4929ce028b8f9adfbfb17a1b1",
+      "file": "mod/gfx/ui/perks/ne_close_measure.png",
+      "sha256": "3d3792231d0c0cc1855344fd36fb4ab78cd67c129df4c8c3f8dd91f34b128f9f",
+      "size": [
+        56,
+        56
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_close_measure.png",
+      "master_sha256": "608e36d40d266a58567ba1a97a8839fdd51859f4929ce028b8f9adfbfb17a1b1",
+      "file": "mod/gfx/ui/perks/ne_close_measure_disabled.png",
+      "sha256": "a1550aa694127b6e3737d0d69440e980a4a2d65d228e179a6a2ef5d65e885ed8",
+      "size": [
+        56,
+        56
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_last_lantern.png",
+      "master_sha256": "bf2fd73e06f1151cd8e0b2c7e64e3cd0a615fef02d7fcbf91acfaeb24f08ff19",
+      "file": "mod/gfx/ui/perks/ne_last_lantern.png",
+      "sha256": "9458c85bc0044b2abc1c639045f96c36df439599f1ede1997e850fd34335c7d9",
+      "size": [
+        56,
+        56
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_last_lantern.png",
+      "master_sha256": "bf2fd73e06f1151cd8e0b2c7e64e3cd0a615fef02d7fcbf91acfaeb24f08ff19",
+      "file": "mod/gfx/ui/perks/ne_last_lantern_disabled.png",
+      "sha256": "52c7a11ffceb0f880d897a1da35ff2548d0658e6fcb368527850f391ae33227d",
+      "size": [
+        56,
+        56
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_banked_breath.png",
+      "master_sha256": "0f7cea494442a1baa890b9483777770d3269473919ae0a806ac2935a23fe6245",
+      "file": "mod/gfx/ui/perks/ne_banked_breath.png",
+      "sha256": "64d34cbcb02981de9542e8344de6c1509e0628dbccebaf4367e19d04756d172b",
+      "size": [
+        56,
+        56
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_banked_breath.png",
+      "master_sha256": "0f7cea494442a1baa890b9483777770d3269473919ae0a806ac2935a23fe6245",
+      "file": "mod/gfx/ui/perks/ne_banked_breath_disabled.png",
+      "sha256": "f9bb605d51243ce8d817a180f2029ff1be8556fa5ef98078348764ee2e1d9f33",
+      "size": [
+        56,
+        56
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_red_reader.png",
+      "master_sha256": "21d91a231d72ae13e4096324deda76856ccebc359aef271419dd05cfa5bbae91",
+      "file": "mod/gfx/ui/skills/ne_red_reader.png",
+      "sha256": "bb267481ddae10c677b586628f25e9137eb47bf851508bd4ad7d6c58023d7fb8",
+      "size": [
+        56,
+        56
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_measured.png",
+      "master_sha256": "73f2e83cfca66ffee2d69a2664259ddf15a7ad41f2259208ebe82ef7b4c99644",
+      "file": "mod/gfx/ui/skills/ne_measured.png",
+      "sha256": "71a641b83bc6ee1e1ef005bd52cc8d8d72895bdd4b68a35cfe3341a64128a729",
+      "size": [
+        56,
+        56
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_bellkeeper.png",
+      "master_sha256": "cbd115594f73762caff5442c78f4b0975b8ef6d7a2a5d8a0bdc00377e1ab2c6b",
+      "file": "mod/gfx/ui/skills/ne_bellkeeper.png",
+      "sha256": "b1199f3b5c36494d10adff5fc454a71bc906bde3f6a08c5ec8afda760abb85e4",
+      "size": [
+        56,
+        56
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_smoke_breather.png",
+      "master_sha256": "9cb33f200c5970ddcc5899508cd789c852db806c3b3d0b6189632f3ea9c59b0a",
+      "file": "mod/gfx/ui/skills/ne_smoke_breather.png",
+      "sha256": "60c79178f5fce0849a378b56308652cbd0e087ea0536b35ce559abfc1b80483b",
+      "size": [
+        56,
+        56
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_grave_quiet.png",
+      "master_sha256": "86934a0a024fd8e0c4a56e712d44895ab772b8b5a30bfd9cce228d42ed089d2e",
+      "file": "mod/gfx/ui/traits/ne_grave_quiet.png",
+      "sha256": "490ddb02c892eb53869bd65528d784ee6b14978c2f4880c8040980d1c3eebfb9",
+      "size": [
+        56,
+        56
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_unburdened.png",
+      "master_sha256": "bbd67371d3cde66844095b071abc898f7278aa89cabac33c9bc9cd1911fb4ca0",
+      "file": "mod/gfx/ui/traits/ne_unburdened.png",
+      "sha256": "5ddca3b6dd31e2ef106ccfca9df0c1756295cddd0f80b3987089eb8002ea1356",
+      "size": [
+        56,
+        56
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_last_watchman.png",
+      "master_sha256": "1efa5e0430161da31fd8627dcae859f2e2e9d4a74b31718a6ea025ee34bb4cc5",
+      "file": "mod/gfx/ui/backgrounds/ne_last_watchman.png",
+      "sha256": "ab2ab3e3ee5cf9af17d4418b47ce557f96deee2deeeafac6c6a57f8fe65390db",
+      "size": [
+        56,
+        56
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_road_warden_sword.png",
+      "master_sha256": "872dc12860f2842b56f4d55245de6d608dbaa21118e587cc1160b83cd0db6496",
+      "file": "mod/gfx/ui/items/weapons/melee/ne_road_warden_sword.png",
+      "sha256": "b9660c64f3ca062232afdb4fe5bf5f68d476383b8a787c4c0085aadb1ea900ce",
+      "size": [
+        70,
+        140
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_road_warden_sword.png",
+      "master_sha256": "872dc12860f2842b56f4d55245de6d608dbaa21118e587cc1160b83cd0db6496",
+      "file": "mod/gfx/ui/items/weapons/melee/ne_road_warden_sword_70x70.png",
+      "sha256": "33b9a84fa1e3ffd7c717b00ab8383b768a241b94ee50a2667c529e6e91ea022a",
+      "size": [
+        70,
+        70
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_road_warden_sword.png",
+      "master_sha256": "872dc12860f2842b56f4d55245de6d608dbaa21118e587cc1160b83cd0db6496",
+      "file": "assets-source/0.7.6/sprites/ne_road_warden_armament.png",
+      "sha256": "d075c0c3e4e1bf75d970d610a78182f82471a8115b8f8a974d384ccb85db14a2",
+      "size": [
+        46,
+        68
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_tollkeeper_inventory.png",
+      "master_sha256": "08269aa6b1b4b79475f64dc14b2a0957dbdfda072b1011728ce4fd1c7a678f87",
+      "file": "mod/gfx/ui/items/armor/ne_tollkeeper_coat.png",
+      "sha256": "382da484a8dda789514e8bea0da808262cba17a4863f141051584f8dfb4e085d",
+      "size": [
+        70,
+        140
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_tollkeeper_inventory.png",
+      "master_sha256": "08269aa6b1b4b79475f64dc14b2a0957dbdfda072b1011728ce4fd1c7a678f87",
+      "file": "mod/gfx/ui/items/armor/ne_tollkeeper_coat_70x70.png",
+      "sha256": "c4e7bbf7a65b46b93cc8f82bbeb4fa3dd9d10bc62cd6b6b5bd4f37941af38e3f",
+      "size": [
+        70,
+        70
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_tollkeeper_body.png",
+      "master_sha256": "5d2cd8218c95b02b02b871b0ec110e653c0fa6e14121fa211b1221eeb80e30ae",
+      "file": "assets-source/0.7.6/sprites/ne_tollkeeper_body.png",
+      "sha256": "b206bb5ebda58ebe5ef4efbed20b8267cd478fb8d0bddad0f01d13ac8e0360af",
+      "size": [
+        90,
+        62
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_tollkeeper_dead.png",
+      "master_sha256": "5a7ac0f73b40c2ab62de59855a84180edca63036ea29cbccbf4a610791ff3777",
+      "file": "assets-source/0.7.6/sprites/ne_tollkeeper_body_dead.png",
+      "sha256": "0a1a18401d9ecc790999eef75b961dbee9f59d5414d4b974f34da3dd61c74edd",
+      "size": [
+        114,
+        125
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_tollkeeper_damaged.png",
+      "master_sha256": "f0a3fa29cc25b507dbb92eb166702b3eccbdb7be8cb4930ee7f1954eac627a28",
+      "file": "assets-source/0.7.6/sprites/ne_tollkeeper_body_damaged.png",
+      "sha256": "b00c1d887b1e86ee149e61e23cae0601833f1558c1ff93361da33ad63ad0b114",
+      "size": [
+        90,
+        62
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_tollkeeper_arrows.png",
+      "master_sha256": "a5fa5bfccbf0788a797ae90b9294a7775d5fd437f875d18bebd25d390bff0fc6",
+      "file": "assets-source/0.7.6/sprites/ne_tollkeeper_body_dead_arrows.png",
+      "sha256": "29dc592fb27ee66e5f9a073f177c8abb870a5bb9b2859c00fef644a4d89425e2",
+      "size": [
+        26,
+        46
+      ]
+    },
+    {
+      "master": "assets-source/0.7.6/masters/ne_tollkeeper_javelin.png",
+      "master_sha256": "66a39525aeda664c5e4d3f0eed04dd990a219b895c48f8899bd8adf01645ad58",
+      "file": "assets-source/0.7.6/sprites/ne_tollkeeper_body_dead_javelin.png",
+      "sha256": "c6c76f601c82812eab16daaef8579c43119bb4eee42b0b4a2055703c361b4257",
+      "size": [
+        38,
+        94
+      ]
+    }
+  ],
+  "packed": {
+    "sources": {
+      "assets-source/0.7.6/sprites/metadata.xml": "193955dad2dbe62fc589b10ef063ee7b43936c3a71c977c4c16f22157181d779",
+      "assets-source/0.7.6/sprites/ne_road_warden_armament.png": "d075c0c3e4e1bf75d970d610a78182f82471a8115b8f8a974d384ccb85db14a2",
+      "assets-source/0.7.6/sprites/ne_tollkeeper_body.png": "b206bb5ebda58ebe5ef4efbed20b8267cd478fb8d0bddad0f01d13ac8e0360af",
+      "assets-source/0.7.6/sprites/ne_tollkeeper_body_damaged.png": "b00c1d887b1e86ee149e61e23cae0601833f1558c1ff93361da33ad63ad0b114",
+      "assets-source/0.7.6/sprites/ne_tollkeeper_body_dead.png": "0a1a18401d9ecc790999eef75b961dbee9f59d5414d4b974f34da3dd61c74edd",
+      "assets-source/0.7.6/sprites/ne_tollkeeper_body_dead_arrows.png": "29dc592fb27ee66e5f9a073f177c8abb870a5bb9b2859c00fef644a4d89425e2",
+      "assets-source/0.7.6/sprites/ne_tollkeeper_body_dead_javelin.png": "c6c76f601c82812eab16daaef8579c43119bb4eee42b0b4a2055703c361b4257"
+    },
+    "outputs": {
+      "mod/brushes/ne_076.brush": "27d63939d30ad934b5f4d00c7bd17b1d0a5d9ef5f7e81d5337595e1561baac8d",
+      "mod/gfx/ne_076.png": "95350ded9737ffa0806672dbf178d2a8e95ea0e9f9c496fbeffe57dd381371ec"
+    }
+  }
+}

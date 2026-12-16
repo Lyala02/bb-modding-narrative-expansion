@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_ten_breaths_before_shot",
+  "state_prefix": "NE.060.ten_breaths_before_shot",
+  "title": "Ten Breaths Before the Shot",
+  "image": "gfx/ui/events/ne_ten_breaths_before_shot.png",
+  "weight": 6,
+  "pack": "Techniques",
+  "text": "%teacher% watches %learner% loose a practice arrow, then asks him to draw again. Before the second shot the learner has tightened every muscle he owns. 'The target only needs one of those.'\n\nThe veteran lowers the bow with two fingers and moves the learner's elbow. There is a routine for drawing, breathing and settling the grip, he says, if the company can stop long enough to learn it. One hundred and fifty crowns will pay for his time and the arrows spent finding the difference.",
+  "conditions": [
+    {
+      "type": "Once"
+    },
+    {
+      "type": "Unpaused"
+    },
+    {
+      "type": "Travelling"
+    },
+    {
+      "type": "CompanyPresent"
+    },
+    {
+      "type": "HasActor",
+      "actor": "teacher"
+    },
+    {
+      "type": "HasActor",
+      "actor": "learner"
+    },
+    {
+      "type": "TrainingEligible",
+      "technique": "bow_routine"
+    }
+  ],
+  "actors": [
+    {
+      "id": "teacher",
+      "select": {
+        "type": "TechniqueTeacher",
+        "technique": "bow_routine"
+      }
+    },
+    {
+      "id": "learner",
+      "select": {
+        "type": "TechniqueLearner",
+        "technique": "bow_routine",
+        "primary": "teacher"
+      }
+    }
+  ],
+  "choices": [
+    {
+      "id": "Learn",
+      "outcome": "technique_learned",
+      "label": "Pay 150 crowns. Let him finish the lesson.",
+      "text": "%teacher% makes %learner% repeat the draw until the corrections stop coming. When the last arrow has been recovered, the instructor has him go through the movements once more with an empty hand. He remembers them. Bow Routine is learned: Aimed Shot costs two less Fatigue before ordinary cost multipliers.",
+      "close": "Back to the road.",
+      "requires": [
+        {
+          "type": "Crowns",
+          "amount": 150
+        }
+      ],
+      "effects": [
+        {
+          "type": "SpendCrowns",
+          "amount": 150
+        },
+        {
+          "type": "LearnTechnique",
+          "technique": "bow_routine"
+        }
+      ]
+    },
+    {
+      "id": "Decline",
+      "outcome": "instruction_declined",
+      "label": "End the lesson. We have miles to make.",
+      "text": "%learner% retrieves the practice arrow while %teacher% covers the bowstring against the weather. There will be no full lesson today. The instructor makes him lower his shoulder once before letting him return to the column.",
+      "close": "Back to the road.",
+      "requires": [],
+      "effects": []
+    }
+  ],
+  "training": "bow_routine"
+}

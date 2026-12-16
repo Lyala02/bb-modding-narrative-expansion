@@ -1,0 +1,27 @@
+{
+  "method": "built-in image_gen",
+  "created": "2026-10-09",
+  "immutable_sources": [
+    {
+      "file": "generated-originals/ne_broken_ferry.png",
+      "sha256": "326a7f9add5d952645f97144c98d6e16356159c5a5d9afa46e368c3882faa55d"
+    },
+    {
+      "file": "generated-originals/ne_shield_and_door.png",
+      "sha256": "31efede080dfcb49da4013f2ded5dbf8ba85466755ca258e1bfd42026778dd1a"
+    },
+    {
+      "file": "generated-originals/ne_ten_breaths_before_shot.png",
+      "sha256": "9744d196e24d115350659169c530b5afb7766c080ec0a4c7d836dfab3028e0b1"
+    },
+    {
+      "file": "generated-originals/ne_tools_for_the_dead.png",
+      "sha256": "b1c97fac0346516ec52715a9353ee2f7a6999bb576e8656e77234922d77be1fd"
+    },
+    {
+      "file": "generated-originals/ne_wrong_colours.png",
+      "sha256": "f9c88148df82b8fd06dc082717ef76d53d9425553ead9024e00b85d4cc493a37"
+    }
+  ],
+  "derivatives": "Masters and native runtime images are mechanical whole-canvas downscales; transparency was padded without trimming or painting. Artwork requires human review."
+}

@@ -1,0 +1,305 @@
+{
+  "schema_version": 2,
+  "id": "event.ne_road_swim",
+  "state_prefix": "NE076.swim",
+  "title": "Shirts on the Far Bank",
+  "image": "gfx/ui/events/ne_road_swim.png",
+  "weight": 5,
+  "text": "Someone has thrown a shirt across the water. Its owner insists this constitutes a challenge. By the time you arrive, three men are arguing over which tree marks the finish, while a fourth is trying to enter wearing his helmet. He says it is lucky. You suggest that the river is unlikely to appreciate the distinction.\n\n%first% stretches his shoulders. %second% walks along the bank inspecting the current, and %third% has already begun explaining how he once swam a flooded millrace with a sheep under each arm. Nobody asks what became of the sheep. The water is reasonably quiet here, the bank sound enough to haul a fool out of it. For a little while the men are looking at something other than the next hill and the soles of the boots ahead.\n\nThey look to you for a ruling. You can afford a short halt. Whether you can afford their pride is another question.",
+  "schedule": {
+    "key": "swim",
+    "competition": true
+  },
+  "setting": {
+    "terrain": "water",
+    "time": "day"
+  },
+  "actors": [
+    {
+      "id": "first",
+      "profile": "healthy",
+      "stat": "Stamina"
+    },
+    {
+      "id": "second",
+      "profile": "healthy",
+      "stat": "Stamina"
+    },
+    {
+      "id": "third",
+      "profile": "healthy",
+      "stat": "Stamina"
+    }
+  ],
+  "choices": [
+    {
+      "id": "Race",
+      "label": "Thirty crowns for a proper race. Put a rope downstream.",
+      "text": "Two men take a rope downstream while the swimmers agree on the finish tree. The helmet is ruled out, to its owner's disappointment. You have promised thirty crowns to the winner; now they want to know whose chances you favour. Endurance and strength will help, but a mouthful of water can cost either man the race.",
+      "next": true,
+      "requires": {
+        "crowns": 30
+      }
+    },
+    {
+      "id": "Small",
+      "label": "Ten crowns for a race. I will judge from dry land.",
+      "text": "The purse is small enough to keep the arguments friendly. The three strike out amid much splashing and remarkably little forward progress. %winner% reaches the finish first and stands shivering on the bank while the others explain the unfairness of water.\n\nYou pay the ten crowns. Soon the men are drying their shirts by a little fire. A man who has spent the morning laughing at his friends can sometimes bear another day's march.",
+      "requires": {
+        "crowns": 10
+      },
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "crowns",
+          "amount": -10
+        },
+        {
+          "type": "Mood",
+          "actor": "winner",
+          "amount": 0.4,
+          "reason": "Won the company's swimming race"
+        },
+        {
+          "type": "Mood",
+          "actor": "first",
+          "amount": 0.1,
+          "reason": "Enjoyed a halt beside the water"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "winner",
+          "key": "first_win",
+          "memory": "Won a swimming race against his companions during a halt beside the water."
+        }
+      ]
+    },
+    {
+      "id": "March",
+      "label": "Dress yourselves. We have miles to make.",
+      "text": "The shirt's owner is allowed to retrieve it, which takes longer than the proposed race would have done. The others put their boots on with theatrical care. You hear something about a captain who fears getting his purse wet, but the remark comes from too far behind to identify its author.",
+      "effects": [
+        {
+          "type": "Mood",
+          "actor": "first",
+          "amount": -0.1,
+          "reason": "The captain ended the proposed swimming race"
+        }
+      ]
+    },
+    {
+      "id": "Back_first",
+      "label": "My money is on %first%.",
+      "text": "The swimmers take their places.",
+      "from": "Race",
+      "requires": {
+        "crowns": 30
+      },
+      "check": {
+        "actor": "first",
+        "contest": true
+      },
+      "success": {
+        "text": "You call %first%'s name, and the answer comes as an indignant spray of river water. The race is close until the final stretch. Then your chosen man finds a little more breath and slaps the far bank ahead of the others.\n\n%winner% accepts the purse with a dignity rather spoiled by his chattering teeth. The losers dispute the starting signal, the finish tree, and the moral character of the current. By the time they are dressed, they have settled on disputing the winner's account of it instead.",
+        "effects": [
+          {
+            "type": "Resource",
+            "resource": "crowns",
+            "amount": -30
+          },
+          {
+            "type": "Mood",
+            "actor": "first",
+            "amount": 0.5,
+            "reason": "Won the swimming race with the captain's backing"
+          }
+        ],
+        "dcd": [
+          {
+            "actor": "winner",
+            "key": "first_win",
+            "memory": "Won a swimming race against his companions, with the captain backing him."
+          }
+        ]
+      },
+      "failure": {
+        "text": "Your chosen swimmer starts well, then takes a mouthful of river while answering an insult. He reaches the bank coughing. %winner% is there before him, accepting congratulations as though he has conquered a province.\n\nYou pay the promised purse. The loser insists he stopped to inspect a fish. The company agrees that it must have been an exceptionally interesting fish. His pride is bruised; the rope and the men on the bank have kept the rest of him safe.",
+        "effects": [
+          {
+            "type": "Resource",
+            "resource": "crowns",
+            "amount": -30
+          },
+          {
+            "type": "Mood",
+            "actor": "winner",
+            "amount": 0.4,
+            "reason": "Won the company's swimming race"
+          },
+          {
+            "type": "Mood",
+            "actor": "first",
+            "amount": -0.1,
+            "reason": "Lost the race after the captain backed him"
+          }
+        ],
+        "dcd": [
+          {
+            "actor": "winner",
+            "key": "first_win",
+            "memory": "Won a swimming race against his companions during a halt beside the water."
+          }
+        ]
+      }
+    },
+    {
+      "id": "Back_second",
+      "label": "My money is on %second%.",
+      "text": "The swimmers take their places.",
+      "from": "Race",
+      "requires": {
+        "crowns": 30
+      },
+      "check": {
+        "actor": "second",
+        "contest": true
+      },
+      "success": {
+        "text": "You call %second%'s name, and the answer comes as an indignant spray of river water. The race is close until the final stretch. Then your chosen man finds a little more breath and slaps the far bank ahead of the others.\n\n%winner% accepts the purse with a dignity rather spoiled by his chattering teeth. The losers dispute the starting signal, the finish tree, and the moral character of the current. By the time they are dressed, they have settled on disputing the winner's account of it instead.",
+        "effects": [
+          {
+            "type": "Resource",
+            "resource": "crowns",
+            "amount": -30
+          },
+          {
+            "type": "Mood",
+            "actor": "second",
+            "amount": 0.5,
+            "reason": "Won the swimming race with the captain's backing"
+          }
+        ],
+        "dcd": [
+          {
+            "actor": "winner",
+            "key": "first_win",
+            "memory": "Won a swimming race against his companions, with the captain backing him."
+          }
+        ]
+      },
+      "failure": {
+        "text": "Your chosen swimmer starts well, then takes a mouthful of river while answering an insult. He reaches the bank coughing. %winner% is there before him, accepting congratulations as though he has conquered a province.\n\nYou pay the promised purse. The loser insists he stopped to inspect a fish. The company agrees that it must have been an exceptionally interesting fish. His pride is bruised; the rope and the men on the bank have kept the rest of him safe.",
+        "effects": [
+          {
+            "type": "Resource",
+            "resource": "crowns",
+            "amount": -30
+          },
+          {
+            "type": "Mood",
+            "actor": "winner",
+            "amount": 0.4,
+            "reason": "Won the company's swimming race"
+          },
+          {
+            "type": "Mood",
+            "actor": "second",
+            "amount": -0.1,
+            "reason": "Lost the race after the captain backed him"
+          }
+        ],
+        "dcd": [
+          {
+            "actor": "winner",
+            "key": "first_win",
+            "memory": "Won a swimming race against his companions during a halt beside the water."
+          }
+        ]
+      }
+    },
+    {
+      "id": "Back_third",
+      "label": "My money is on %third%.",
+      "text": "The swimmers take their places.",
+      "from": "Race",
+      "requires": {
+        "crowns": 30
+      },
+      "check": {
+        "actor": "third",
+        "contest": true
+      },
+      "success": {
+        "text": "You call %third%'s name, and the answer comes as an indignant spray of river water. The race is close until the final stretch. Then your chosen man finds a little more breath and slaps the far bank ahead of the others.\n\n%winner% accepts the purse with a dignity rather spoiled by his chattering teeth. The losers dispute the starting signal, the finish tree, and the moral character of the current. By the time they are dressed, they have settled on disputing the winner's account of it instead.",
+        "effects": [
+          {
+            "type": "Resource",
+            "resource": "crowns",
+            "amount": -30
+          },
+          {
+            "type": "Mood",
+            "actor": "third",
+            "amount": 0.5,
+            "reason": "Won the swimming race with the captain's backing"
+          }
+        ],
+        "dcd": [
+          {
+            "actor": "winner",
+            "key": "first_win",
+            "memory": "Won a swimming race against his companions, with the captain backing him."
+          }
+        ]
+      },
+      "failure": {
+        "text": "Your chosen swimmer starts well, then takes a mouthful of river while answering an insult. He reaches the bank coughing. %winner% is there before him, accepting congratulations as though he has conquered a province.\n\nYou pay the promised purse. The loser insists he stopped to inspect a fish. The company agrees that it must have been an exceptionally interesting fish. His pride is bruised; the rope and the men on the bank have kept the rest of him safe.",
+        "effects": [
+          {
+            "type": "Resource",
+            "resource": "crowns",
+            "amount": -30
+          },
+          {
+            "type": "Mood",
+            "actor": "winner",
+            "amount": 0.4,
+            "reason": "Won the company's swimming race"
+          },
+          {
+            "type": "Mood",
+            "actor": "third",
+            "amount": -0.1,
+            "reason": "Lost the race after the captain backed him"
+          }
+        ],
+        "dcd": [
+          {
+            "actor": "winner",
+            "key": "first_win",
+            "memory": "Won a swimming race against his companions during a halt beside the water."
+          }
+        ]
+      }
+    },
+    {
+      "id": "NoPurse",
+      "label": "I favour keeping my purse. End the contest.",
+      "text": "You call an end before anyone enters the water. There are complaints, but no man has yet earned a prize and no money changes hands. The lucky helmet returns to its usual employment.",
+      "from": "Race"
+    }
+  ],
+  "contest": {
+    "actors": [
+      "first",
+      "second",
+      "third"
+    ],
+    "weights": {
+      "Stamina": 65,
+      "Hitpoints": 35
+    }
+  },
+  "template": "road_company"
+}

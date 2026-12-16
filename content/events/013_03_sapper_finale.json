@@ -1,0 +1,94 @@
+{
+  "schema_version": 2,
+  "template": "road_company",
+  "id": "event.ne_013_sapper_finale",
+  "state_prefix": "NE013.Personal.sapper_finale",
+  "title": "The Last Wedge",
+  "image": "gfx/ui/events/ne_013_sapper.png",
+  "weight": 2,
+  "text": "A shelter roof has bowed low enough to rest on a loaded handcart. Its owner is trying to unload through the spokes. Every bundle he pulls free lets the cart rise against the timbers.\n\n%subject% catches the axle and tells him to stop.\n\n\"I need the cart,\" the man says.\n\n\"Then keep something over it until we can take the roof off it.\"\n\nThey rig a lever and pull the cart clear. The owner immediately asks whether the roof can go back where it was. Your brother points out the brace that let it leave.\n\n%personal_approach%\n\nThe shelter serves travellers who cannot afford the inn. There are blanket rolls in its driest corner and a little tally of nights scratched beside the door. The owner has timber enough to attempt a repair, but not enough sound fittings or money to finish it properly.\n\nSix tools and 100 crowns would pay for a careful brace and the hands to set it. Two tools would buy tonight: a temporary prop, with the weak corner kept empty. The owner studies that corner. He has already begun counting how many beds might fit around it.\n\n\"A prop,\" %subject% tells him. \"Not a season's work. Ask me again if I start calling it one.\"",
+  "schedule": {
+    "key": "ne013_sapper_finale",
+    "family": "company",
+    "minimum_day": 15,
+    "cooldown_days": 30,
+    "maximum_occurrences": 1
+  },
+  "setting": {
+    "terrain": "road",
+    "time": "day",
+    "minimum_roster": 1
+  },
+  "actors": [
+    {
+      "id": "subject",
+      "profile": "brother",
+      "background": "siege_sapper",
+      "filter": "PersonalSubject",
+      "minimum_service": 30
+    }
+  ],
+  "choices": [
+    {
+      "id": "Brace",
+      "label": "Repair (100 crowns, 6 tools).",
+      "text": "You spend six tools and 100 crowns. %subject% raises the load a little at a time while the owner stands well clear, offering increasingly specific advice about his cart.\n\nOne fastening comes out to be set again. The owner asks why; it looked sound to him. Your brother hands it over and makes him feel the movement himself.\n\nThey lower the roof slowly. The brace takes the weight. %subject% walks beneath it, stops at the last wedge and gives it another careful look.\n\n\"Finished?\" the owner asks.\n\n\"This work is.\"\n\nHe sends the man under to look before allowing him to put a single blanket back.",
+      "requires": {
+        "tools": 6,
+        "crowns": 100
+      },
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "tools",
+          "amount": -6
+        },
+        {
+          "type": "Resource",
+          "resource": "crowns",
+          "amount": -100
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "subject",
+          "key": "braced",
+          "memory": "Fitted proper braces to a damaged wayside shelter, checked the load and explained the repair to its owner."
+        }
+      ]
+    },
+    {
+      "id": "Prop",
+      "label": "Prop it: 2 tools.",
+      "text": "Two tools buy a sound foot for the prop. %subject% takes longer finding firm ground than setting the timber on it. The owner grows impatient until your brother lifts one boot and lets him see what the soil is doing beneath it.\n\nWhen the load is down, they mark the corner to keep empty.\n\n\"Fetch the braces tomorrow. Do not take this out first.\"\n\nThe owner asks whether it might last the season. %subject% makes him repeat the instruction instead. He leaves the man with a roof for tonight and a tiresome answer to anyone who asks for the marked bed.",
+      "requires": {
+        "tools": 2
+      },
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "tools",
+          "amount": -2
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "subject",
+          "key": "propped",
+          "memory": "Set a temporary prop beneath a damaged shelter and explicitly warned its owner that proper bracing was still required."
+        }
+      ]
+    },
+    {
+      "id": "Leave",
+      "label": "Leave the repair.",
+      "text": "%subject% chalks the loose brace and makes the owner move the blankets. The man complains that an empty shelter earns very little.\n\n\"A full one falling down earns less,\" your brother says.\n\nHe returns the borrowed lever and shoulders his own kit. Before the next bend he looks back. The cart is still outside, and the owner is carrying the last blanket towards the inn."
+    }
+  ],
+  "when": "PersonalWhen",
+  "on_enter": "PersonalPrepare",
+  "on_preflight": "PersonalPreflight",
+  "on_prompt": "PersonalPrompt",
+  "on_choice": "PersonalChoice",
+  "on_result": "PersonalResult"
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_quiet_work",
+  "title": "A Little Maintenance",
+  "image": "gfx/ui/events/ne_count_the_packs.png",
+  "rarity": "common",
+  "family": "quiet_work",
+  "tags": [
+    "camp",
+    "quiet_work"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 20,
+  "requirements": {
+    "minimum_day": 5,
+    "minimum_roster": 1,
+    "terrain": "any",
+    "time": "any"
+  },
+  "participants": [
+    {
+      "id": "brother",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "equipment_opening",
+    "equipment_reply"
+  ],
+  "choices": [
+    {
+      "id": "continue",
+      "label": "Leave him to it.",
+      "text": "The last awkward spot yields. {brother} tests the finished work twice, then makes a show of packing it without a third inspection. At the first bend he checks it again. When he catches your eye he says that was for the road.",
+      "effects": [
+        {
+          "id": "mood_small_up",
+          "actor": "brother"
+        }
+      ]
+    },
+    {
+      "id": "rest",
+      "label": "Let him take a quiet rest.",
+      "text": "He finishes before the halt ends. You leave him the remaining time to sit. With the work packed, he has nothing to do with his hands. After a while he folds them and looks almost suspicious of the arrangement. Nobody lends him another job.",
+      "when": {
+        "actor": "brother",
+        "skill": "trait.dexterous"
+      },
+      "effects": [
+        {
+          "id": "rested_one_day",
+          "actor": "brother"
+        }
+      ]
+    }
+  ],
+  "template": "quiet_work",
+  "tone": "mundane",
+  "length": "short",
+  "review": {
+    "brief": "A captured brother completes ordinary buckle or blade work; modest mood relief and the existing dexterous rest branch retained.",
+    "status": "sampled",
+    "reviewer": "Codex editorial rewrite, 2 November 2026",
+    "notes": "Revised from the 2 November full-library assessment. Source and rendered checks are recorded in the new delivery receipt; historical R6 reviews do not certify these words. Human taste remains separate."
+  }
+}

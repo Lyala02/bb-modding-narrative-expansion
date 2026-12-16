@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_stall_ambition",
+  "title": "An Empty Stall",
+  "image": "gfx/ui/events/ne_0115_market_corner.png",
+  "rarity": "uncommon",
+  "family": "company_outlook",
+  "tags": [
+    "settlement",
+    "company_outlook"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 5,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "day",
+    "location": "settlement"
+  },
+  "participants": [
+    {
+      "id": "brother",
+      "query": "any",
+      "minimum_service": 14
+    }
+  ],
+  "text": [
+    "stall_ambition_opening",
+    "stall_ambition_decision"
+  ],
+  "choices": [
+    {
+      "id": "sell",
+      "label": "What would you sell?",
+      "text": "“Hot pea soup. Look how many of them have stopped to eat standing up.” {brother} points across the lane, then looks down at the bare floor. “Need somewhere for the pot, though. A hearth. Can't put it on the bench with the bowls.” He lowers the shutter and catches the corner before it jams.",
+      "effects": []
+    },
+    {
+      "id": "fix",
+      "label": "Show me what needs fixing first.",
+      "text": "{brother} lifts the shutter again and shows you the rubbed edge. He measures the space for a bench with his hands, then notices it would leave no room to get behind it. He moves his imaginary bench back a little. The shutter comes down crooked once more.",
+      "effects": []
+    }
+  ],
+  "template": "stall_ambition",
+  "tone": "reflective",
+  "length": "short",
+  "review": {
+    "brief": "An Empty Stall",
+    "status": "sampled",
+    "reviewer": "Frozen R6 author and independent editorial review",
+    "notes": "Exact retained R6 text; independent editorial retention. Human taste and final native art/pacing review remain pending."
+  }
+}

@@ -1,0 +1,6 @@
+<brush name="gfx/ne_080.png" version="17">
+  <sprite id="ne_third_witness_world" ic="FFFFFFFF" width="112" height="90" img="ne_third_witness_world.png" />
+  <sprite id="ne_third_face" offsetY="35" ic="FFFFFFFF" width="104" height="142" img="ne_third_face.png" left="-28" right="32" top="-29" bottom="51" />
+  <sprite id="ne_third_face_damaged" offsetY="35" ic="FFFFFFFF" width="104" height="142" img="ne_third_face_damaged.png" left="-28" right="32" top="-29" bottom="51" />
+  <sprite id="ne_third_face_dead" offsetX="6" offsetY="10" ic="FFFFFFFF" width="131" height="125" img="ne_third_face_dead.png" left="-51" right="19" top="-63" bottom="3" />
+</brush>

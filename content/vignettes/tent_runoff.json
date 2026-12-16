@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_tent_runoff",
+  "title": "The Low Side of the Tent",
+  "image": "gfx/ui/events/ne_dry_blanket.png",
+  "rarity": "common",
+  "family": "camp_shelter",
+  "tags": [
+    "camp",
+    "weather",
+    "maintenance"
+  ],
+  "cooldown_days": 75,
+  "maximum_occurrences": 3,
+  "requirements": {
+    "minimum_day": 5,
+    "minimum_roster": 1,
+    "terrain": "any",
+    "time": "any"
+  },
+  "participants": [
+    {
+      "id": "keeper",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "tent_runoff_opening",
+    "tent_runoff_decision"
+  ],
+  "choices": [
+    {
+      "id": "drain",
+      "label": "Cut a channel behind the tent.",
+      "text": "The peg opens a narrow cut. You hold the canvas while he widens it with his heel. The first trickle turns. He watches it like a suspicious debtor until the next one follows, then hangs the damp blanket to air exactly where you were standing.",
+      "effects": []
+    },
+    {
+      "id": "move",
+      "label": "Move the rolls onto the higher ground.",
+      "text": "Bedding goes uphill. You turn the buckles away from the sleepers. {keeper} lies down to test the space and finds a strap against his nose. He tucks it beneath the load. Someone asks whether this end of the tent is dry. He tells the man to bring his own roof and find out.",
+      "effects": []
+    }
+  ],
+  "template": "tent_runoff",
+  "tone": "mundane",
+  "length": "short",
+  "review": {
+    "brief": "Rain runs beneath a tent; choose a small drainage cut or move the bedding uphill.",
+    "status": "sampled",
+    "reviewer": "Codex editorial rewrite, 2 November 2026",
+    "notes": "Revised from the 2 November full-library assessment. Source and rendered checks are recorded in the new delivery receipt; historical R6 reviews do not certify these words. Human taste remains separate."
+  }
+}

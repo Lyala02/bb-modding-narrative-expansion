@@ -1,0 +1,59 @@
+{
+  "schema_version": 2,
+  "template": "road_company",
+  "id": "event.ne_081_extra_spoon",
+  "state_prefix": "NE081.Scene.extra_spoon",
+  "title": "One Too Many at Supper",
+  "image": "gfx/ui/events/ne_081_extra_spoon.png",
+  "weight": 2,
+  "text": "%subject% counts the company before supper. He gets the number right. Several men have taken to listening when he does this, although none admits to waiting for a mistake.\n\nTonight he puts down one more spoon than the count requires. %newcomer% points it out. The Uncounted looks at the spoon, then at the empty place beside it, and says the food should not be allowed to cool. He does not correct the count.\n\n%newcomer% eats with his eyes returning to the empty place. It remains empty. That ought to settle the matter, but does not quite manage it.",
+  "schedule": {
+    "key": "extra_spoon",
+    "minimum_day": 20,
+    "maximum_occurrences": 1,
+    "cooldown_days": 40
+  },
+  "setting": {
+    "terrain": "any",
+    "time": "night",
+    "minimum_roster": 2
+  },
+  "actors": [
+    {
+      "id": "subject",
+      "profile": "brother",
+      "background": "uncounted",
+      "minimum_service": 20
+    },
+    {
+      "id": "newcomer",
+      "profile": "newest"
+    }
+  ],
+  "choices": [
+    {
+      "id": "Supper",
+      "label": "Let them finish their supper.",
+      "text": "The spoon is collected with the others. It has not been used. %subject% helps wash the bowls and says nothing more about the number of men at the fire. %newcomer% takes a place a little farther from him the following evening.",
+      "effects": [
+        {
+          "type": "Mood",
+          "actor": "newcomer",
+          "amount": -0.1,
+          "reason": "Was unsettled by the Uncounted's extra supper place"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "subject",
+          "key": "remembered",
+          "memory": "Counted the company correctly, then set an unexplained extra spoon beside an empty place."
+        }
+      ]
+    }
+  ],
+  "when": "CompanyWhen",
+  "on_enter": "CompanyPrepare",
+  "on_choice": "CompanyChoice",
+  "on_preflight": "CompanyPreflight"
+}

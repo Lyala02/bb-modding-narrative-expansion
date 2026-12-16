@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "template": "persistent_story",
+  "id": "event.ne_account_company",
+  "state_prefix": "NE0116.Account.company",
+  "title": "The Posted Account",
+  "image": "gfx/ui/events/ne_road_letter.png",
+  "weight": 15,
+  "text": "The clerk's reply is wrapped round the independent weigher's certificate. The scale pan caught its frame under the loads placed at one end. With the pan freed, both disputed sacks came up to their proper weight.\n\nThe miller has withdrawn the shortage. He wants to post a new notice saying the company's name was attached to an unfounded complaint. He would prefer the fault in his scale left out.\n\n\"He has lent his weights to the smaller mills,\" the clerk has written. \"If they have been setting them against this scale, the error may have travelled.\"\n\n%witness% holds the certificate beside the proposed notice. The messenger waits for whichever document you mean to send. A correction naming the scale will be awkward for the miller; a quiet withdrawal will clear your company without warning his other customers.",
+  "chain": {
+    "id": "posted_account",
+    "stage": "post_company",
+    "delay_days": 1
+  },
+  "conditions": [
+    {
+      "type": "Unpaused"
+    },
+    {
+      "type": "Travelling"
+    },
+    {
+      "type": "CompanyPresent"
+    },
+    {
+      "type": "MinimumDay",
+      "day": 12
+    },
+    {
+      "type": "HasActor",
+      "actor": "witness"
+    }
+  ],
+  "actors": [
+    {
+      "id": "witness",
+      "select": {
+        "type": "FirstWithoutTrait",
+        "trait": "ruthless",
+        "fallback": true
+      }
+    }
+  ],
+  "choices": [
+    {
+      "id": "NameTheMen",
+      "outcome": "NE0116.Account.NamesDenial",
+      "label": "Post the weighing certificate with the correction.",
+      "text": "You sign a reply asking for the test and its result to be posted together. %witness% gives the messenger a second copy in case the first becomes inconveniently lost.\n\nThe messenger reads the instruction twice. \"He will say you have spoiled his trade.\"\n\n\"Tell him to free the pan,\" %witness% says, rolling the certificate into its cover.",
+      "close": "Onward.",
+      "requires": [],
+      "effects": [],
+      "transition": {
+        "stage": "post_company",
+        "status": "success",
+        "postpone": false
+      }
+    },
+    {
+      "id": "LeaveBoard",
+      "outcome": "NE0116.Account.CompanyOnly",
+      "label": "Accept the withdrawal. Tell him to warn the other mills privately.",
+      "text": "You accept the short public correction and write separately that everyone borrowing the weights should be told about the faulty scale. %witness% lists the names the clerk supplied, leaving space for the miller to add others.\n\nThe messenger folds the private list inside the public notice. He says he will deliver them together, even if the miller would rather receive only one.",
+      "close": "Onward.",
+      "requires": [],
+      "effects": [],
+      "transition": {
+        "stage": "post_company",
+        "status": "success",
+        "postpone": false
+      }
+    },
+    {
+      "id": "PullBoard",
+      "outcome": "NE0116.Account.PullBoard",
+      "label": "Send us the papers. We want no part in his new notice.",
+      "text": "You keep the test certificate and decline to put the company's name to the miller's preferred correction. The messenger takes back a request to withdraw the original complaint without speaking for you again.\n\n%witness% stores the certificate where it can be found if another carrier arrives with a badly drawn banner.",
+      "close": "Onward.",
+      "requires": [],
+      "effects": [],
+      "transition": {
+        "stage": "post_company",
+        "status": "abandoned",
+        "postpone": false
+      }
+    }
+  ]
+}

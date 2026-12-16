@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_shared_battle_map",
+  "title": "Turn the Page",
+  "image": "gfx/ui/events/ne_road_letter.png",
+  "rarity": "uncommon",
+  "family": "battle_recollection",
+  "tags": [
+    "camp",
+    "history",
+    "shared_battle"
+  ],
+  "cooldown_days": 120,
+  "maximum_occurrences": 2,
+  "requirements": {
+    "minimum_day": 10,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "any"
+  },
+  "participants": [
+    {
+      "id": "first",
+      "query": "any"
+    },
+    {
+      "id": "second",
+      "query": "any",
+      "shared_battle_with": {
+        "actor": "first",
+        "within_days": 7
+      }
+    }
+  ],
+  "text": [
+    "shared_battle_map_opening",
+    "shared_battle_map_decision"
+  ],
+  "choices": [
+    {
+      "id": "start",
+      "label": "Choose one end of the page. Mark the direction with an arrow.",
+      "text": "You put an arrow and a stone on the page. They move the marks. A position that seemed far apart is suddenly beside another. {first} asks whether that was where the shouting came from. {second} answers less confidently than he has drawn. They leave both marks where they are.",
+      "effects": []
+    },
+    {
+      "id": "separate",
+      "label": "Make two sketches. Start each from where you stood.",
+      "text": "Each gets half the sheet. {first} draws what was in front of him; {second} draws what the first man could not see. When they compare, the gap between them is larger than either expected. They spend some time arguing over it without turning the paper.",
+      "effects": []
+    }
+  ],
+  "template": "shared_battle_map",
+  "tone": "reflective",
+  "length": "short",
+  "review": {
+    "brief": "Two recorded participants in a recent shared battle keep turning a shared sketch to face their own way.",
+    "status": "sampled",
+    "reviewer": "Codex targeted follow-up, 3 November 2026",
+    "notes": "Targeted response to docs/PROSE_REVIEW_0_15_6.md. Complete branches and conditional compositions checked; only prose and this editorial metadata are revised. Existing selectors, freshness, tokens and effects are preserved. Source/rendered qualification is recorded in the 0.15.7 receipt; human prose acceptance remains open."
+  },
+  "freshness": {
+    "actor": "second",
+    "shared_battle_with": "first",
+    "within_days": 7
+  }
+}

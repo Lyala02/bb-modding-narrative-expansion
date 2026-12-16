@@ -1,0 +1,99 @@
+{
+  "schema_version": 2,
+  "template": "road_company",
+  "id": "event.ne_081_crown_chorus",
+  "state_prefix": "NE081.Scene.crown_chorus",
+  "title": "A Crown in Every Chorus",
+  "image": "gfx/ui/events/ne_081_crown_chorus.png",
+  "weight": 2,
+  "text": "%cantor% is singing about a coat so fine it pays another coat to keep it warm. %wealthy% laughs until %subject% holds up his own needle.\n\n\"Ask the fine coat to mend this, then.\"\n\nThe two men have much the same experience and very different purses. The singer has found enough rhymes for the difference to last until bedtime. His next line puts %subject% outside a tailor's window, wearing the same patch in three successive winters.\n\n\"Only a song,\" %wealthy% says.\n\n\"Then lend me the coat in it.\"\n\nThe needle waits above the cloth. %cantor% could give both men room to answer, stop the counting, or make another verse of the patched man's expense. He has reached the pause in the tune where the company expects you to say which.",
+  "schedule": {
+    "key": "crown_chorus",
+    "minimum_day": 20,
+    "maximum_occurrences": 1,
+    "cooldown_days": 40
+  },
+  "setting": {
+    "terrain": "any",
+    "time": "night",
+    "minimum_roster": 3
+  },
+  "actors": [
+    {
+      "id": "subject",
+      "profile": "brother",
+      "filter": "PoorSubject"
+    },
+    {
+      "id": "wealthy",
+      "profile": "brother",
+      "filter": "RichSubject"
+    },
+    {
+      "id": "cantor",
+      "profile": "brother",
+      "background": "company_cantor"
+    }
+  ],
+  "choices": [
+    {
+      "id": "End",
+      "label": "Enough counting other men's coins.",
+      "text": "You end the verse. %cantor% changes the tune while %wealthy% finds something else to laugh at.\n\n%subject% returns to the patch. He pulls the first stitch hard enough to gather the cloth, swears and has to loosen it. The singer makes no attempt to fit that into the new song.",
+      "effects": [
+        {
+          "type": "Mood",
+          "actor": "subject",
+          "amount": 0.1,
+          "reason": "The captain stopped a song about his low wages"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "subject",
+          "key": "remembered",
+          "memory": "The captain ended the cantor's joke about the difference between his pay and a same-level companion's."
+        }
+      ]
+    },
+    {
+      "id": "Exchange",
+      "label": "Let them trade verses. Fairly.",
+      "text": "You give each man a turn. %wealthy% begins with a rhyme about the needle. %subject% asks the cantor how many beats he is allowed to spend on the purse.\n\nThe singer tests the tune more slowly. A listener offers to judge. Both men tell him they have heard what his judgement costs. For a moment they are looking at the same fellow instead of each other."
+    },
+    {
+      "id": "Mock",
+      "label": "The patched coat deserves another verse.",
+      "text": "You ask for another verse about the patch. The cantor finds it readily; the company learns the refrain before he is done.\n\n%subject% lays his needle across the unfinished seam. He watches %wealthy% laugh at the first line, then watches you through the second. By the third he is gathering the coat. The thread trails behind him as he leaves.",
+      "effects": [
+        {
+          "type": "MoodAll",
+          "amount": 0.1,
+          "reason": "Laughed at a song about unequal purses"
+        },
+        {
+          "type": "Mood",
+          "actor": "subject",
+          "amount": -0.35,
+          "reason": "Was mocked for being paid less than his peers"
+        },
+        {
+          "type": "SongResolve",
+          "actor": "subject",
+          "amount": -1
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "subject",
+          "key": "remembered",
+          "memory": "The captain made him the punchline of a song about his lower pay beside an equally experienced companion."
+        }
+      ]
+    }
+  ],
+  "when": "CompanyWhen",
+  "on_enter": "CompanyPrepare",
+  "on_choice": "CompanyChoice",
+  "on_preflight": "CompanyPreflight"
+}

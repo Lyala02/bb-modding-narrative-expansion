@@ -1,0 +1,107 @@
+{
+  "schema_version": 2,
+  "id": "event.ne_road_dice",
+  "state_prefix": "NE076.dice",
+  "title": "Bones in a Helmet",
+  "image": "gfx/ui/events/ne_road_dice.png",
+  "weight": 5,
+  "text": "The dice are being thrown in a helmet because someone has already lost the bowl. %first% assures you that this arrangement makes cheating impossible. %second% asks why the helmet keeps winning.\n\nA small crowd has gathered, including men who insist they are merely watching and would like their money back. The stakes are modest; the interest in them is not. You notice that one die has a corner polished smoother than the others. This may be craftsmanship, dishonesty, or the result of spending too long in somebody's teeth.\n\nThere is room beside the fire if you want it. There is also time to settle the rules before somebody attempts to settle them with the helmet.",
+  "schedule": {
+    "key": "dice"
+  },
+  "setting": {
+    "time": "night",
+    "minimum_roster": 5
+  },
+  "actors": [
+    {
+      "id": "first",
+      "profile": "brother"
+    },
+    {
+      "id": "second",
+      "profile": "brother"
+    }
+  ],
+  "choices": [
+    {
+      "id": "Play",
+      "label": "Thirty crowns on %first%. Pass him the helmet.",
+      "text": "You put thirty crowns into the pot and tell %first% to throw for you. He accepts with the confidence of a man whose own money is not at risk. %second% watches the smooth corner.\n\nThe throw will settle the pot. Your man studies the other players, rattles the dice and asks them to stop offering advice. They offer more.",
+      "requires": {
+        "crowns": 30
+      },
+      "check": {
+        "actor": "first",
+        "weights": {
+          "Bravery": 60,
+          "Initiative": 40
+        },
+        "difficulty": 45
+      },
+      "success": {
+        "text": "%first% calls his throw and tips the dice into the helmet. This time the others count them without finding an objection. You collect thirty crowns in winnings while your man explains that he knew exactly when the luck would turn.\n\nYou allow the game to continue with a fresh set of dice. He tries to interest you in another stake. You tell him to demonstrate the next turn of luck with his own purse.",
+        "effects": [
+          {
+            "type": "Resource",
+            "resource": "crowns",
+            "amount": 30
+          },
+          {
+            "type": "Mood",
+            "actor": "first",
+            "amount": 0.2,
+            "reason": "Shared a winning game with the captain"
+          }
+        ]
+      },
+      "failure": {
+        "text": "%first% rattles the dice twice for luck. Neither attempt improves what lands in the helmet. Thirty of your crowns join the other players' purses. He begins explaining the throw, then looks at your face and stops.\n\nYou ask for a different die and leave the men to their game. The laughter starts before you reach your tent. At least nobody has to guess whose money bought it.",
+        "effects": [
+          {
+            "type": "Resource",
+            "resource": "crowns",
+            "amount": -30
+          },
+          {
+            "type": "MoodAll",
+            "amount": 0.1,
+            "reason": "The captain took a gambling loss without making an enemy of it"
+          }
+        ]
+      }
+    },
+    {
+      "id": "Honest",
+      "label": "New dice. Small stakes. %second% keeps the pot.",
+      "text": "The smooth-cornered die is retired after considerable discussion of its innocent character. %second% takes charge of the game. For the next hour the luck is suspiciously more evenly distributed.\n\nThe men grumble about their losses, then forget them in the argument over whose turn it is. You return to your work without taking anyone's purse for evidence.",
+      "effects": [
+        {
+          "type": "MoodAll",
+          "amount": 0.15,
+          "reason": "Enjoyed an honestly supervised game at the fire"
+        }
+      ]
+    },
+    {
+      "id": "Return",
+      "label": "Return the stakes and put the dice away.",
+      "text": "You make the players return the last round's stakes and scatter them to their duties. %second% thanks you quietly. %first% says the game had only just become interesting.\n\nThe helmet is returned to its owner. He shakes it beside his ear for some time before putting it on.",
+      "effects": [
+        {
+          "type": "Mood",
+          "actor": "second",
+          "amount": 0.2,
+          "reason": "Had his gambling stake returned"
+        },
+        {
+          "type": "Mood",
+          "actor": "first",
+          "amount": -0.15,
+          "reason": "The captain ended the dice game"
+        }
+      ]
+    }
+  ],
+  "template": "road_company"
+}

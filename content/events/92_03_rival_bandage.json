@@ -1,0 +1,45 @@
+{
+  "schema_version": 2,
+  "template": "road_company",
+  "id": "event.ne_rival_bandage",
+  "state_prefix": "NE0115.Rival.rival_bandage",
+  "title": "One Clean Bandage",
+  "image": "gfx/ui/events/ne_081_kept_bandage.png",
+  "weight": 2,
+  "text": "Two men from %living_company% are beside the fire. One has a small cut on his arm. He is trying to hold a rag in place and tie its ends with the same hand.\n\nHis companion catches the end before he can pull it loose again, then looks towards you.\n\n“Could you spare one clean bandage? He keeps pulling that rag loose.”\n\n“I can tie a knot,” the seated man says. His companion holds the rag still. “Then let me see the arm.” %witness% waits beside your baggage.",
+  "schedule": {
+    "key": "rival_bandage",
+    "family": "company",
+    "minimum_day": 5,
+    "cooldown_days": 30,
+    "maximum_occurrences": 1
+  },
+  "setting": {
+    "terrain": "road",
+    "time": "night",
+    "minimum_roster": 2
+  },
+  "actors": [
+    {
+      "id": "witness",
+      "profile": "brother"
+    }
+  ],
+  "choices": [
+    {
+      "id": "Give",
+      "label": "Give one ordinary bandage. [1 bandage]",
+      "text": "You hand over the clean dressing. The companion unrolls it and lays it over the cut. The seated man reaches to help, then withdraws his hand when the cloth slips.\n\n“Hold still.”\n\n“I am holding still.”\n\nHis companion finishes the knot before answering. “You are now.”"
+    },
+    {
+      "id": "Keep",
+      "label": "Keep it.",
+      "text": "“We are keeping ours,” you say. The man gives a short nod and turns back to his companion.\n\n“Here. Put your arm across my knee.” He draws the old rag flat before taking hold of its ends. The seated man starts to reach for the knot again, then leaves his hand at his side."
+    }
+  ],
+  "when": "RivalWhen",
+  "on_enter": "RivalPrepare",
+  "on_preflight": "RivalPreflight",
+  "on_choice": "RivalChoice",
+  "on_result": "RivalResult"
+}

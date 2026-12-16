@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_hook_line",
+  "title": "The Knot Beneath the Load",
+  "image": "gfx/ui/events/ne_count_the_packs.png",
+  "rarity": "common",
+  "family": "camp_stores",
+  "tags": [
+    "camp",
+    "baggage",
+    "background_work"
+  ],
+  "cooldown_days": 110,
+  "maximum_occurrences": 3,
+  "requirements": {
+    "minimum_day": 5,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "any"
+  },
+  "participants": [
+    {
+      "id": "fisher",
+      "query": "any",
+      "backgrounds": [
+        "background.fisherman"
+      ]
+    },
+    {
+      "id": "loader",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "hook_line_opening",
+    "hook_line_decision"
+  ],
+  "choices": [
+    {
+      "id": "retie",
+      "label": "Lift the packs. Retie it with the knot on top.",
+      "text": "{loader} lifts the upper packs while the knot is freed. They tie it again in sight. {fisher} extracts the bundle and has {loader} put it back, then fetch it himself. This demonstration is judged unnecessary by exactly one of the men involved.",
+      "effects": []
+    },
+    {
+      "id": "loop",
+      "label": "Work in the loop. Leave a clear end to pull.",
+      "text": "{fisher} works a loop through the fastening while {loader} takes the weight. The bundle comes out. The loader tests the new pull, replaces it and tests it again. His companion asks whether he means to let anyone use the improvement. He hands it over reluctantly.",
+      "effects": []
+    }
+  ],
+  "template": "hook_line",
+  "tone": "wry",
+  "length": "short",
+  "review": {
+    "brief": "A fisherman finds a baggage knot hidden beneath its own load; retie it on top or add a visible pull loop.",
+    "status": "sampled",
+    "reviewer": "Codex editorial rewrite, 2 November 2026",
+    "notes": "Revised from the 2 November full-library assessment. Source and rendered checks are recorded in the new delivery receipt; historical R6 reviews do not certify these words. Human taste remains separate."
+  }
+}

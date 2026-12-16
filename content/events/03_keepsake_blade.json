@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_stage2a_keepsake_blade",
+  "state_prefix": "NEStage2A.KeepsakeBlade",
+  "test_only": true,
+  "title": "A Blade to Remember",
+  "image": "gfx/ui/events/event_16.png",
+  "weight": 10,
+  "text": "You find an ordinary shortsword. The men suggest calling it Roadkeeper.",
+  "conditions": [
+    {
+      "type": "Once"
+    },
+    {
+      "type": "MinimumDay",
+      "day": 2
+    },
+    {
+      "type": "Unpaused"
+    },
+    {
+      "type": "Travelling"
+    },
+    {
+      "type": "CompanyPresent"
+    }
+  ],
+  "actors": [],
+  "on_choice": "MarkKeepsake",
+  "choices": [
+    {
+      "id": "Keep",
+      "outcome": "kept",
+      "label": "Keep it. Add Roadkeeper to the stash.",
+      "text": "The shortsword goes into your stash as Roadkeeper. Its name and story marker should survive saving, loading, and equipping it.",
+      "close": "A useful keepsake.",
+      "requires": [
+        {
+          "type": "StashRoom"
+        }
+      ],
+      "effects": [
+        {
+          "type": "AddItem",
+          "actor": "blade",
+          "item": "shortsword"
+        },
+        {
+          "type": "RenameItem",
+          "actor": "blade",
+          "name": "Roadkeeper"
+        }
+      ]
+    },
+    {
+      "id": "Leave",
+      "outcome": "left",
+      "label": "Leave the sword.",
+      "text": "You leave the blade where it lies.",
+      "close": "Onward.",
+      "requires": [],
+      "effects": []
+    }
+  ],
+  "pack": "Stories"
+}

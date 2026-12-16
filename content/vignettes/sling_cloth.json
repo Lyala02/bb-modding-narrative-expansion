@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_sling_cloth",
+  "title": "Under the Strap",
+  "image": "gfx/ui/events/ne_wrong_colours.png",
+  "rarity": "uncommon",
+  "family": "camp_care",
+  "tags": [
+    "camp",
+    "care",
+    "kit"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 9,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "day"
+  },
+  "participants": [
+    {
+      "id": "tailor",
+      "query": "any",
+      "backgrounds": [
+        "background.tailor"
+      ]
+    },
+    {
+      "id": "hurt",
+      "query": "injured"
+    }
+  ],
+  "text": [
+    "sling_cloth_opening",
+    "sling_cloth_decision"
+  ],
+  "choices": [
+    {
+      "id": "cut",
+      "label": "Use the long blue cloth as a pad.",
+      "text": "The blue cloth is folded under the strap. {hurt} puts the pack on and walks a few paces before the tailor can ask him to reconsider. The man with the needle retrieves the red scrap. He holds it against the place he meant to patch, then pockets it with a disappointed sniff.",
+      "effects": []
+    },
+    {
+      "id": "belt",
+      "label": "Stitch the red around the strap. Save the blue.",
+      "text": "{hurt} holds the strap while the red cloth is stitched around it. The narrower pad stays put. He asks the tailor to test it once more. This time the man stops protecting the blue scrap long enough to take some weight off the pack. The recovering brother lets him hold it a moment.",
+      "effects": []
+    }
+  ],
+  "template": "sling_cloth",
+  "tone": "bleak",
+  "length": "short",
+  "review": {
+    "brief": "A recovering brother asks for pack-strap padding, avoiding an unsupported active arm injury. Both cloths have clear practical advantages; the existing fabric-and-helmet painting fits the actual action.",
+    "status": "sampled",
+    "reviewer": "Codex editorial rewrite, 2 November 2026",
+    "notes": "Revised from the 2 November full-library assessment. Source and rendered checks are recorded in the new delivery receipt; historical R6 reviews do not certify these words. Human taste remains separate."
+  }
+}

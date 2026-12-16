@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_dry_claim",
+  "title": "The Dry Blanket",
+  "image": "gfx/ui/events/ne_dry_blanket.png",
+  "rarity": "uncommon",
+  "family": "camp_stores",
+  "tags": [
+    "camp",
+    "kit",
+    "service"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 7,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "day"
+  },
+  "participants": [
+    {
+      "id": "newer",
+      "query": "any",
+      "maximum_service": 12
+    },
+    {
+      "id": "longer",
+      "query": "any",
+      "minimum_service": 40
+    }
+  ],
+  "text": [
+    "dry_claim_opening",
+    "dry_claim_decision"
+  ],
+  "choices": [
+    {
+      "id": "longer",
+      "label": "Return it to the man who packed it dry.",
+      "text": "{newer} lets go. You point him toward the wet blanket and a clear stretch of rope. He shakes it out with enough force to splash {longer}'s boots.\n\n{longer} tucks his dry blanket under his coat before taking another end of the load.",
+      "effects": []
+    },
+    {
+      "id": "newer",
+      "label": "Shared baggage, shared blankets. Let the newer man keep it.",
+      "text": "{longer} releases his end and takes down the wet blanket. He hangs it where the wind can reach both sides, then goes back for his cloak.\n\n\"Shared rain next time,\" he says to you. {newer} is careful not to smile until he has turned away.",
+      "effects": []
+    }
+  ],
+  "template": "dry_claim",
+  "tone": "wry",
+  "length": "short",
+  "review": {
+    "brief": "A blanket saved by one brother is claimed by another under the rules of shared baggage.",
+    "status": "sampled",
+    "reviewer": "Codex independent editorial review and rewrite after Grok implementation",
+    "notes": "Complete prompt and both outcomes rewritten after independent audit. Existing exact selectors retained or corrected as recorded in JSON; no age or invented tracked achievement inferred. Reused owned artwork reviewed at native size; human taste and new native acceptance remain pending."
+  }
+}

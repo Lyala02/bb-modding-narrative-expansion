@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_witnessed_days",
+  "title": "Days He Saw",
+  "image": "gfx/ui/events/ne_081_hundred_days.png",
+  "rarity": "rare",
+  "family": "company_accounts",
+  "tags": [
+    "camp",
+    "records",
+    "service"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 20,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "day"
+  },
+  "participants": [
+    {
+      "id": "veteran",
+      "query": "any",
+      "minimum_service": 21,
+      "recent_fact": {
+        "id": "veteran",
+        "within_days": 90
+      }
+    },
+    {
+      "id": "recruit",
+      "query": "any",
+      "maximum_service": 20
+    }
+  ],
+  "text": [
+    "witnessed_days_opening",
+    "witnessed_days_decision"
+  ],
+  "choices": [
+    {
+      "id": "speak",
+      "label": "Have him witness this company's service only.",
+      "text": "{veteran} checks the joining day. The clerk rules the earlier service off and puts the witnessed days below. {recruit} asks whether every reader will need it explained. The veteran tells him to find one who reads before complaining about the second. He stays until the correct date is sealed.",
+      "effects": []
+    },
+    {
+      "id": "silent",
+      "label": "Let the company roll speak for itself. He need not witness it.",
+      "text": "{veteran} steps aside. The clerk attributes the dates to your roll and leaves the older captain under the recruit's own account. {recruit} has it read back. At the disputed line he stops the clerk and supplies the name himself. The veteran waits without correcting anything he cannot know.",
+      "effects": []
+    }
+  ],
+  "template": "witnessed_days",
+  "tone": "reflective",
+  "length": "short",
+  "review": {
+    "brief": "A service letter mixes a brother's earlier employment claim with days a longer-serving companion can actually witness.",
+    "status": "sampled",
+    "reviewer": "Codex editorial rewrite, 2 November 2026",
+    "notes": "Revised from the 2 November full-library assessment. Source and rendered checks are recorded in the new delivery receipt; historical R6 reviews do not certify these words. Human taste remains separate."
+  }
+}

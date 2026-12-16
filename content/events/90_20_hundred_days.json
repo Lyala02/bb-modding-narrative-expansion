@@ -1,0 +1,45 @@
+{
+  "schema_version": 2,
+  "template": "road_company",
+  "id": "event.ne_081_hundred_days",
+  "state_prefix": "NE081.Scene.hundred_days",
+  "title": "A Hundred Days Is a Long Promise",
+  "image": "gfx/ui/events/ne_081_hundred_days.png",
+  "weight": 2,
+  "text": "A purse is set beside your accounts. It is empty. The man who brought it remembers the company bonus well enough to name the day, although he is generous enough not to suggest that you promised another. Several companions from that payment have come with him.\n\nAt least a hundred days have passed since the last payment. Their coats have worn and their weapons have needed work. The men remember that the company once found money beyond its ordinary rate. This request concerns the present paid roster, including any man whose higher wage began the old dispute.\n\nFive days of their present wages would cost %bonus_cost% crowns. You can buy another season of peace, offer a permanent smaller settlement, or bring the bonus arrangement to an end.",
+  "schedule": {
+    "key": "hundred_days",
+    "minimum_day": 140,
+    "maximum_occurrences": 2147483647,
+    "cooldown_days": 100
+  },
+  "setting": {
+    "terrain": "any",
+    "time": "night",
+    "minimum_roster": 3
+  },
+  "actors": [],
+  "choices": [
+    {
+      "id": "Bonus",
+      "label": "Another five days of wages.",
+      "text": "The purse is no longer empty when it returns to the fire. Men who had been practicing their arguments discover that they would rather count. Your daily bill stays as it was. The spokesman checks his share once more, ties the purse and finally lets you have your writing space back.",
+      "when": "CanBonus"
+    },
+    {
+      "id": "Permanent",
+      "label": "Ten percent permanently. Then the bonuses end.",
+      "text": "You offer a smaller increase that will be paid every day instead of another single purse. The men consider it in the practical silence of people who have learned to value a thing that keeps arriving. When they agree, you repeat that the bonus arrangement ends here."
+    },
+    {
+      "id": "Refuse",
+      "label": "Put the purse away. We are done with bonuses.",
+      "text": "The spokesman leaves the purse where it is until you hand it back. Nobody can pretend to have misunderstood. The men will not bring this request again, but the answer has made the evening longer than it needed to be."
+    }
+  ],
+  "when": "PayWhen",
+  "on_enter": "PayPrepare",
+  "on_choice": "PayChoice",
+  "on_preflight": "CompanyPreflight",
+  "on_prompt": "PayPrompt"
+}

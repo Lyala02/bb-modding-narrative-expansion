@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_half_speed",
+  "title": "Half Speed",
+  "image": "gfx/ui/events/ne_road_fencing.png",
+  "rarity": "uncommon",
+  "family": "practice_order",
+  "tags": [
+    "practice",
+    "drill"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 15,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "day"
+  },
+  "participants": [
+    {
+      "id": "teacher",
+      "query": "any",
+      "backgrounds": [
+        "background.retired_soldier"
+      ],
+      "equipment": "melee"
+    },
+    {
+      "id": "pupil",
+      "query": "any",
+      "maximum_service": 12
+    }
+  ],
+  "text": [
+    "half_speed_opening",
+    "half_speed_decision"
+  ],
+  "choices": [
+    {
+      "id": "stop",
+      "label": "Put the blades away for today.",
+      "text": "{teacher} opens his mouth, then closes it and lowers his blade. {pupil} lays his beside it.\n\n\"Tomorrow, before the march,\" {teacher} says.\n\n{pupil} sits on a pack and nods. When {teacher} bends to gather the blades, he makes room on the pack for him too. The retired soldier remains standing.",
+      "effects": []
+    },
+    {
+      "id": "slow",
+      "label": "One slow pass. Then stop.",
+      "text": "You count while {teacher} leads the movement. {pupil} follows without trying to beat him. His point stays up, although his arm shakes at the end.\n\n{teacher} takes both blades before either man can begin again. {pupil} makes sure you have seen him do it, then goes to find water.",
+      "effects": []
+    }
+  ],
+  "template": "half_speed",
+  "tone": "mundane",
+  "length": "short",
+  "review": {
+    "brief": "A newly hired brother needs a boundary on an exhausting drill. The retired soldier's occupation supports instruction, but neither actor's age or battle record is invented.",
+    "status": "sampled",
+    "reviewer": "Codex editorial revision; independent root review pending",
+    "notes": "Complete prompt and both outcomes rewritten from the implementation candidate. Native acceptance and human taste remain unclaimed."
+  }
+}

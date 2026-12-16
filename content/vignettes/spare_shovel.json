@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_spare_shovel",
+  "title": "The Spare Shovel",
+  "image": "gfx/ui/events/ne_tools_for_the_dead.png",
+  "rarity": "rare",
+  "family": "camp_stores",
+  "tags": [
+    "camp",
+    "kit",
+    "dead"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 18,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "day",
+    "location": "wilderness"
+  },
+  "participants": [
+    {
+      "id": "robber",
+      "query": "any"
+    },
+    {
+      "id": "digger",
+      "query": "any",
+      "backgrounds": [
+        "background.gravedigger"
+      ]
+    }
+  ],
+  "text": [
+    "spare_shovel_opening",
+    "spare_shovel_decision"
+  ],
+  "choices": [
+    {
+      "id": "back",
+      "label": "Lend it. Let the farmer mend his road.",
+      "text": "The farmer cuts a runnel from the rut while {robber} holds his cart steady. Muddy water runs off the track.\n\n{digger} checks the socket when the shovel comes back. The farmer waits for him to finish, then offers him the old round blade as well.",
+      "effects": []
+    },
+    {
+      "id": "forbid",
+      "label": "Then clear it yourself. Keep hold of the shovel.",
+      "text": "{digger} digs the runnel while the farmer holds the cart. {robber} stands on the far side making helpful suggestions about where water runs.\n\nWhen the track is passable, {digger} ties the shovel back beside the shroud. He has kept his tool and acquired a thoroughly muddy pair of boots.",
+      "effects": []
+    }
+  ],
+  "template": "spare_shovel",
+  "tone": "tense",
+  "length": "short",
+  "review": {
+    "brief": "A farmer asks to borrow a company shovel; a protective digger would rather do the work himself.",
+    "status": "sampled",
+    "reviewer": "Codex independent editorial review and rewrite after Grok implementation",
+    "notes": "Complete prompt and both outcomes rewritten after independent audit. Existing exact selectors retained or corrected as recorded in JSON; no age or invented tracked achievement inferred. Reused owned artwork reviewed at native size; human taste and new native acceptance remain pending."
+  }
+}

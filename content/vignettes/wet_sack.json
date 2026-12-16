@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_wet_sack",
+  "title": "The Wet Sack",
+  "image": "gfx/ui/events/ne_0115_market_corner.png",
+  "rarity": "common",
+  "family": "small_trade",
+  "tags": [
+    "settlement",
+    "market",
+    "background_work"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 7,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "day",
+    "location": "settlement"
+  },
+  "participants": [
+    {
+      "id": "seller",
+      "query": "any",
+      "backgrounds": [
+        "background.peddler"
+      ]
+    },
+    {
+      "id": "witness",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "wet_sack_opening",
+    "wet_sack_decision"
+  ],
+  "choices": [
+    {
+      "id": "open",
+      "label": "Open it here.",
+      "text": "{seller} cuts the stitching. The loose grain at the top is dry; underneath, it sticks together in sour clumps.\n\nThe woman tips the clumps into a bucket and weighs out fresh grain to replace them. {seller} holds the sack while she fills it. He checks the bottom again before tying the neck.\n\n{witness} asks her for a dry place to set it. She points to the street.",
+      "effects": []
+    },
+    {
+      "id": "leave",
+      "label": "Take his money back and try another stall.",
+      "text": "The woman snatches the sack under her counter and counts the purchase money back into {seller}'s hand.\n\nHe counts it again. She taps her scale. The customer waiting behind you picks up his unopened sack and asks for a refund too.\n\nYou leave {seller} bargaining at the next stall, keeping his purchase well clear of the gutter.",
+      "effects": []
+    }
+  ],
+  "template": "wet_sack",
+  "tone": "wry",
+  "length": "short",
+  "review": {
+    "brief": "A brother disputes spoiled grain bought from his own purse. Both outcomes explicitly settle that local purchase; the company wallet is unaffected.",
+    "status": "sampled",
+    "reviewer": "Codex editorial revision; independent root review pending",
+    "notes": "Complete prompt and both outcomes rewritten from the implementation candidate. Native acceptance and human taste remain unclaimed."
+  }
+}

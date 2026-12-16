@@ -1,0 +1,1291 @@
+{
+  "schema_version": 1,
+  "components": {
+    "equipment_opening": [
+      {
+        "id": "buckle",
+        "text": "{brother} has spent the halt persuading a buckle pin through its hole. It works whenever he means only to demonstrate the fault. The moment he tries to fasten it, the pin catches. He glances up to see whether you witnessed its last betrayal."
+      },
+      {
+        "id": "edge",
+        "text": "{brother} holds a chipped blade to the light, finds the rough notch and works at it again. He has tested the edge with the same thumbnail so often that the nail now resembles the problem. He hides it when he sees you looking.",
+        "provides_tokens": [
+          "blade_work"
+        ]
+      }
+    ],
+    "equipment_reply": [
+      {
+        "id": "quiet",
+        "text": "He tries once more, slower. Someone calls for the baggage. He answers that he heard, although nobody asked whether he had."
+      },
+      {
+        "id": "joke",
+        "text": "A man asks whether the piece owes him money. \"More reliable than you,\" {brother} says without looking up. The other man finds work farther along the baggage.",
+        "requires_tokens": [
+          "blade_work"
+        ]
+      }
+    ],
+    "veteran_opening": [
+      {
+        "id": "boots",
+        "text": "{recruit} asks {elder} how to recognize a field that is about to go badly. The long-serving hand points at the mud on their boots."
+      },
+      {
+        "id": "quiet",
+        "text": "{recruit} asks for a battle story. {elder} takes a long time choosing one that is worth telling."
+      }
+    ],
+    "veteran_detail": [
+      {
+        "id": "mundane",
+        "text": "The account is mostly about wet bowstrings, a missed breakfast and the trouble of finding a dropped glove.",
+        "provides_tokens": [
+          "mundane_account"
+        ]
+      },
+      {
+        "id": "hundred",
+        "text": "With a hundred battles behind him, {elder} still remembers the weight of wet socks better than the speeches.",
+        "when": {
+          "actor": "elder",
+          "counter": "battles",
+          "minimum": 100
+        },
+        "provides_tokens": [
+          "long_service"
+        ]
+      }
+    ],
+    "veteran_ending": [
+      {
+        "id": "lesson",
+        "text": "When {recruit} asks how much of the day was spent fighting, {elder} tells him how long it took to feel his feet again."
+      },
+      {
+        "id": "glove",
+        "text": "{recruit} pats his belt to check that both gloves are tucked into it. {elder} asks whether he has finished listening or would like to hear how the glove was found.",
+        "requires_tokens": [
+          "mundane_account"
+        ]
+      }
+    ],
+    "weather_opening": [
+      {
+        "id": "dust",
+        "text": "Dust has joined the company without asking a wage. At the halt a man shakes enough from his cloak to make the fellow beside him move. That man shakes his own cloak back. For a while the quarrel has an unusually visible frontier."
+      },
+      {
+        "id": "stones",
+        "text": "A flat stone skips from beneath a boot and strikes the man behind. He flicks it back. By the halt several men are watching the little object with the solemn interest usually reserved for purses changing hands."
+      }
+    ],
+    "weather_ending": [
+      {
+        "id": "quiet",
+        "text": "An order to make ready interrupts the entertainment. Men pretend they were examining their boots throughout. The baggage keeper asks whether the ground is fit to march on now that it has been so thoroughly discussed."
+      },
+      {
+        "id": "song",
+        "text": "Someone begins a marching tune to cover the argument. Three incompatible second lines come back at him. He chooses the loudest and continues, leaving the others to complain that the company is ruining a perfectly good song."
+      }
+    ],
+    "whetstone_opening": [
+      {
+        "id": "offer",
+        "text": "{buyer} has brought a small whetstone from the last supply stop. {witness} tries its grit, finds no crack and announces that the company could use it. \"You mean you could,\" the owner says. The other man has already turned his belt knife towards the light."
+      },
+      {
+        "id": "cloth",
+        "text": "A whetstone lies on {buyer}'s cloth. {witness} asks what he paid, receives no answer and begins explaining how to inspect a stone. Its owner tells him he may demonstrate the difficult part with twenty crowns."
+      }
+    ],
+    "whetstone_ending": [
+      {
+        "id": "price",
+        "text": "Twenty crowns would put it in company stores. {buyer} keeps a thumb on the cloth. {witness} says it is a small price. \"Good. You should find it easily,\" the owner replies."
+      },
+      {
+        "id": "haggle",
+        "text": "The bargaining begins at twenty crowns and returns there by way of insults to two perfectly serviceable knives. {buyer} folds one corner of the cloth. {witness} finally remembers that the company has a purse."
+      }
+    ],
+    "tent_runoff_opening": [
+      {
+        "id": "base",
+        "text": "{keeper} lifts a blanket just as a trickle finds its lower edge. He follows the water back to a groove beneath the canvas.\n\n\"We've pitched on the stream.\"\n\nThere was no stream when the tent went up. He points to the light, steady rain as if expecting it to acknowledge this. The dry ground uphill is already occupied by baggage. You move a boot and let the water past."
+      }
+    ],
+    "tent_runoff_decision": [
+      {
+        "id": "base",
+        "text": "He can cut a little drain round the tent or move the bedding against the packs. He asks which man should be told his pillow is now a buckle."
+      },
+      {
+        "id": "peg_marks",
+        "text": "With a peg he marks a route for the water and a route for the bedding. \"One of us goes round.\" He has already removed his blanket from the discussion."
+      }
+    ],
+    "letter_margin_opening": [
+      {
+        "id": "base",
+        "text": "{writer} has covered the sheet with a letter. {reader}, once a messenger, protects the address corner with his thumb.\n\n\"Here you eat well. Here the food is bad.\"\n\n\"Both.\"\n\n\"Your family will think we serve the pot on alternate days.\"\n\nThere is a greeting still to fit. The writer has already sent his affection three different ways and considers each essential."
+      }
+    ],
+    "letter_margin_decision": [
+      {
+        "id": "base",
+        "text": "He could shorten the greetings or use the narrow margin. {reader} says he can carry a letter round the country but cannot make a sheet longer."
+      },
+      {
+        "id": "last_greeting",
+        "text": "One last greeting remains. {reader} offers to remove two earlier greetings and give the family a chance to believe this one. The writer looks towards the tiny margin instead."
+      }
+    ],
+    "bowl_measure_opening": [
+      {
+        "id": "base",
+        "text": "{complainer} sets his deep bowl beside {server}'s shallow one. The stew stands at the same height.\n\n\"You think I can't see?\"\n\n{server} offers to exchange them. {complainer} says that would merely put the stolen supper in a different hand. A third man leans over the bowls to judge and is told by both to keep his beard out."
+      }
+    ],
+    "bowl_measure_decision": [
+      {
+        "id": "base",
+        "text": "The pot is still waiting. {server} holds the ladle and asks you to settle the argument before the next bowl is used as evidence."
+      }
+    ],
+    "pack_places_opening": [
+      {
+        "id": "base",
+        "text": "{newcomer} searches the wrong bundle, finds two socks and asks where the bowls live. {keeper} lifts a flap on the other side.\n\n\"That was there?\"\n\n\"Before you joined. Kept the company fed for years.\"\n\nThe recruit puts a sock beside the kettle. Its owner takes it back with more feeling than the discovery warrants. The load makes perfect sense to the men who packed it."
+      }
+    ],
+    "pack_places_decision": [
+      {
+        "id": "base",
+        "text": "The new man can keep a small bundle of his own or use a charcoal mark on the shared flap. {keeper} would like a decision before the next sock is brought into the provisions."
+      }
+    ],
+    "wagon_patch_opening": [
+      {
+        "id": "base",
+        "text": "The cover's loose corner slaps the wagon. {holder} ties it tighter. On the next gust the cord pulls another hole through.\n\n{tailor} turns the edge over. \"Once more and you can tie the whole blanket round the wagon.\"\n\nThe holder says it was already torn. The tailor takes his needle out and says he has noticed a flourishing trade in things that were already torn."
+      }
+    ],
+    "wagon_patch_decision": [
+      {
+        "id": "base",
+        "text": "A backing patch will take sewing with the canvas held steady. Folding the damaged edge under and binding the sound part is quicker, but makes that end of the baggage harder to open."
+      },
+      {
+        "id": "needle_ready",
+        "text": "The needle is threaded. {tailor} needs {holder} to hold the work instead of tightening it. He can also fold the damaged corner under and bind the edge if easy access to the baggage is less valuable than another quick knot."
+      }
+    ],
+    "first_supper_opening": [
+      {
+        "id": "base",
+        "text": "{newcomer} has a spoon but no supper. Every time {server} points to the empty place, he steps out of another man's way.\n\n\"That place,\" the server says.\n\n\"Whose?\"\n\n\"Yours, if you get there before I eat it.\"\n\nHe looks from the empty place to the occupied benches, waiting for somebody to object."
+      }
+    ],
+    "first_supper_decision": [
+      {
+        "id": "base",
+        "text": "{server} offers him the seat again, then holds out two bowls to deliver if standing is more to his taste. The spoon remains in the newcomer's hand, thoroughly prepared for either job."
+      }
+    ],
+    "watch_word_opening": [
+      {
+        "id": "base",
+        "text": "{sentry} begins the challenge confidently, then forgets the reply. It had something about a red gate. {relief} remembers a white one and begins offering the rest.\n\n\"Don't tell me.\"\n\nThe new man closes his eyes to think. His relief looks at you. The password acquired three extra words over supper, each recommended by a man now asleep. None is here to admire the difficulty."
+      }
+    ],
+    "watch_word_decision": [
+      {
+        "id": "base",
+        "text": "You can shorten the exchange or rehearse the whole thing. {sentry} would prefer to recover the answer he already knows, before the other man makes his forgetting official."
+      }
+    ],
+    "dawn_relief_opening": [
+      {
+        "id": "base",
+        "text": "Daylight has reached the tents. {outgoing} sits with the watch lantern between his boots while {incoming} stands beside him holding a spear.\n\n\"Relieved me,\" the seated man says. \"Ask him.\"\n\n\"Then hand it over.\"\n\n\"If I touch it, you'll say the watch is mine again.\"\n\nThe wick needs trimming. The man who wants to sleep has invented an excellent reason to stay where he is."
+      }
+    ],
+    "dawn_relief_decision": [
+      {
+        "id": "base",
+        "text": "You can make {outgoing} hand the lantern across, or hold it yourself while they exchange places. {incoming} asks whether he may put the spear down before this becomes a third man's watch."
+      }
+    ],
+    "helmet_hair_opening": [
+      {
+        "id": "base",
+        "text": "{customer} shows {cutter} where his hair catches beneath the helmet. The shears approach; his head follows them away.\n\n\"Just enough to stop the pulling.\"\n\n\"Hold still and I'll discover how much that is.\"\n\nThe spare helmet reflects the customer in a pan of water. He keeps trying to inspect it, dragging the cloth off one shoulder. {cutter} has begun to eye the entire head as a solvable problem."
+      }
+    ],
+    "helmet_hair_decision": [
+      {
+        "id": "base",
+        "text": "A careful trim would clear the rim. A strip torn from the wrapping cloth could tie the hair away instead. {customer} asks whether the strip would be seen. The shears open again."
+      }
+    ],
+    "uphill_stone_opening": [
+      {
+        "id": "base",
+        "text": "{hauler} has both hands under a stone that will not quite move. He tries once more when he sees you, a mistake which makes retreating from the task much harder.\n\n{spotter} has found a hollow beside it. One good roll would clear the narrow track. There is also space to lead the men round with their larger bundles passed across.\n\n\"Nearly had it,\" the hauler says.\n\nThe spotter agrees far too readily."
+      }
+    ],
+    "uphill_stone_decision": [
+      {
+        "id": "base",
+        "text": "You can brace the hollow and shift the stone, with everyone clear of the fall line. Or take the bundles round and leave the boulder its victory."
+      }
+    ],
+    "mire_axle_opening": [
+      {
+        "id": "base",
+        "text": "At each rut {hauler} has to put his shoulder against the cart. {driver} finally stops on firm ground and points at the heavy bundle tied high above an empty basket.\n\n\"There.\"\n\n\"I know where it is. I've been holding it up.\"\n\nThe driver says it was packed by weight. The hauler suggests turning the cart over, since that appears to be the arrangement it prefers."
+      }
+    ],
+    "mire_axle_decision": [
+      {
+        "id": "base",
+        "text": "They can repack with the weight below, or carry the bundle between two men until the ground improves. {hauler} says he is already carrying it, only less comfortably."
+      }
+    ],
+    "washing_line_opening": [
+      {
+        "id": "base",
+        "text": "{holder} guards the last dry shirt while its owner washes in the stream. {washer} has persuaded several other men that they ought to follow. Boots, belts and wet cloth now occupy most of the bank.\n\nThe man in the water calls that his shirt must stay dry.\n\n\"Then come and hold it,\" its guardian says.\n\nHe receives a cheerful invitation to join the washing instead. He lowers the shirt towards the water. The invitation is withdrawn."
+      }
+    ],
+    "washing_line_decision": [
+      {
+        "id": "base",
+        "text": "A low branch would take a line. Otherwise the men can wash in turns and keep their own clothes within reach. {holder} asks whether commanding a company includes appointing a shirt's relief."
+      }
+    ],
+    "clean_basin_opening": [
+      {
+        "id": "base",
+        "text": "{worker} dips a dirty cloth in the basin beside the bread. {butcher} catches his wrist before the second dip.\n\n\"Hands. That is for hands.\"\n\n{worker} shows him the hand holding the cloth. The butcher turns the bowl so you can see the grit settling. He says he can distinguish the two without help from a philosopher."
+      }
+    ],
+    "clean_basin_decision": [
+      {
+        "id": "base",
+        "text": "There is a bucket for dirty cloths. {worker} would rather finish what he started, then scour and refill this basin. {butcher} would have him move to the bucket before anyone else reaches for bread."
+      }
+    ],
+    "bow_wait_opening": [
+      {
+        "id": "base",
+        "text": "{archer} takes aim, lowers his weapon and adjusts his feet. {waiting} asks whether he is trying to frighten the straw into moving closer.\n\n\"A clean shot.\"\n\n\"You've cleaned three and fired none.\"\n\nThe lane is clear. The waiting man has begun imitating each adjustment behind his back. {archer} notices you watching and turns just too late to catch him."
+      }
+    ],
+    "bow_wait_decision": [
+      {
+        "id": "base",
+        "text": "{waiting} wants his turn before supper. {archer} wants to release when he is ready. They ask for a rule, each plainly expecting you to discover that the other man is the problem."
+      },
+      {
+        "id": "impatient_waiter",
+        "text": "{waiting} taps his boot against the line. \"Shall I fetch a chair?\" {archer} offers him a place on the target if standing is so troublesome. You need a rule before either invitation improves.",
+        "when": {
+          "actor": "waiting",
+          "skill": "trait.impatient"
+        }
+      }
+    ],
+    "shield_at_door_opening": [
+      {
+        "id": "base",
+        "text": "{carrier} has wedged a shield across the store doorway. {helper} holds the far end of a bundle, which prevents either man turning.\n\n\"Back,\" the helper says.\n\n\"Your back or mine?\"\n\nA waiting man attempts to go through sideways and makes the door scrape the shield rim. The carrier tells him to find another entrance. There is only one."
+      }
+    ],
+    "shield_at_door_decision": [
+      {
+        "id": "base",
+        "text": "Put the shield through first and pass the loads after it, or sort the bundles in the yard. The men behind you have begun offering architectural advice."
+      }
+    ],
+    "flour_sieve_opening": [
+      {
+        "id": "base",
+        "text": "{miller} spits a hard grain into his palm and takes the flour away from {cook}. The pot already smells of onion.\n\n\"That goes in and I'll be chewing the mill.\"\n\nThe cook points to the flour still on his lip and asks whether the inspection has improved it. The former miller wipes his mouth. He is prepared to continue the argument with cleaner evidence."
+      }
+    ],
+    "flour_sieve_decision": [
+      {
+        "id": "base",
+        "text": "The small portion can be sifted through a clean cloth. The bread set aside for thickening would also do, but needs more stirring. {cook} holds out the spoon to anyone recommending that course."
+      }
+    ],
+    "kindling_stack_opening": [
+      {
+        "id": "base",
+        "text": "{woodman} lifts the bottom of the woodpile and finds wet twigs beneath a log. {stacker} says he put the heavy pieces on top to keep it upright.\n\n\"It stands beautifully,\" the former lumberjack says. \"Shall we warm ourselves by admiring it?\"\n\nThe fire is lit, but the next watch will need dry wood. The stacker has begun defending his architecture to men arriving with cold hands."
+      }
+    ],
+    "kindling_stack_decision": [
+      {
+        "id": "base",
+        "text": "The small wood can be pulled out and sheltered, or the thick pieces split for their dry middles. {stacker} offers to split. Rebuilding would require admitting there was something wrong with the pile."
+      }
+    ],
+    "kiln_draft_opening": [
+      {
+        "id": "base",
+        "text": "{scout} has found a dry kiln arch. {miner} crouches at its mouth with a blade of grass. It bends inward. Above them daylight shows through fallen masonry.\n\n\"The packs aren't afraid of the dark,\" the scout says.\n\n\"Will they dig themselves out?\"\n\nThe former miner points to the sound lip and the broken space behind it. He would prefer the outside wall as a windbreak. The scout points out that they have finally found a roof and immediately employed a man to dislike it."
+      }
+    ],
+    "kiln_draft_decision": [
+      {
+        "id": "base",
+        "text": "Only the entrance is sound enough to use. You can crowd the packs beneath that lip or cover them beside the outer wall. Neither choice includes sleeping under the damaged arch."
+      }
+    ],
+    "tally_copy_opening": [
+      {
+        "id": "base",
+        "text": "{scribe}'s clean supply list has twice as many straps as {keeper}'s dirty one. The former historian explains that a pair contains two pieces.\n\n\"I packed it as one bundle.\"\n\n\"There are still two straps.\"\n\nThe keeper fetches the bundle and drops it on the clean page. \"Count that while I put the other one back.\""
+      }
+    ],
+    "tally_copy_decision": [
+      {
+        "id": "base",
+        "text": "They can label the unit beside each number or draw the bundles as they are packed. {scribe} promises a clear drawing. {keeper} asks whether it will need a second list explaining it."
+      },
+      {
+        "id": "one_of_what",
+        "text": "\"One of what?\" {keeper} asks again. Names for the units or pictures of the bundles might settle it. The historian moves the ink clear of the straps before offering either."
+      }
+    ],
+    "bandage_water_opening": [
+      {
+        "id": "base",
+        "text": "{patient} catches {helper} reaching for his outer wrap.\n\n\"Pull it that way and I'll dress you next.\"\n\nThe road has worked dirt into the cover. There is a clean strip in the medicine roll and a used piece that can be washed. {helper} holds both up. The patient distrusts the used one; his companion asks whether he expects every rag in the company to retire after one engagement."
+      }
+    ],
+    "bandage_water_decision": [
+      {
+        "id": "base",
+        "text": "The dressing underneath is to stay where it is. {patient} says this a second time while {helper} waits to learn whether he is using the fresh strip or washing and drying the spare."
+      }
+    ],
+    "shared_battle_map_opening": [
+      {
+        "id": "base",
+        "text": "{first} turns the battle sketch towards you. {second} turns it back.\n\n\"He came from there.\"\n\n\"That was behind me.\"\n\nDrawing from opposite ends of the table has put each man's beginning through the other's name. One has marked a position twice to prove it existed. The other has crossed both out."
+      }
+    ],
+    "shared_battle_map_decision": [
+      {
+        "id": "base",
+        "text": "You can fix one direction for the shared sketch, or give each man half the sheet. {second} says he knows what he saw. {first} says that is exactly why he ought to stop drawing through it."
+      }
+    ],
+    "first_kill_supper_opening": [
+      {
+        "id": "base",
+        "text": "{brother}'s supper has stopped steaming. He is sitting at the edge of the fire and turning his spoon over.\n\nAsked whether the food is wrong, he says he had wondered what he would say after his first kill. \"Not hungry\" is all he has managed. A nearby man opens his mouth to request the story. Your brother asks for the bread instead."
+      }
+    ],
+    "first_kill_supper_decision": [
+      {
+        "id": "base",
+        "text": "There is a place on the bench and another by the baggage. {brother} says he is hungry, which might be an answer to either the cook or the man waiting to hear about the fight."
+      }
+    ],
+    "handover_marks_opening": [
+      {
+        "id": "base",
+        "text": "{newcomer} has fetched three buckets for a job already finished. {keeper} points at the marks on the duty board.\n\n\"Done. Three cuts means done.\"\n\n\"Then why leave it there?\"\n\nThe keeper says this is how they have always done it. The recruit looks at the buckets blocking his feet and says he is beginning to understand how long that might take."
+      }
+    ],
+    "handover_marks_decision": [
+      {
+        "id": "base",
+        "text": "{keeper} offers to put names beside the tasks. The finished lines could also be rubbed out. He wants the board settled before someone else arrives with three more buckets."
+      }
+    ],
+    "hook_line_opening": [
+      {
+        "id": "base",
+        "text": "{fisher} needs the bundle at the bottom. {loader} has tied the knot beneath it, where the whole load keeps it admirably tight.\n\n\"Safe there,\" the loader says.\n\n\"From me?\"\n\nThe former fisherman feels for an end. He can retie the stack with the fastening in sight, or work a loop through it. {loader} objects to dismantling a piece of work which has kept everything aboard."
+      }
+    ],
+    "hook_line_decision": [
+      {
+        "id": "base",
+        "text": "The cart is waiting. {fisher} asks whether its owner intends to deliver the bundle to somebody who can reach through wood."
+      }
+    ],
+    "borrowed_cup_opening": [
+      {
+        "id": "original",
+        "text": "{owner} holds out a hand for the cup he lent {borrower}. Its current occupant takes a minute sip.\n\n\"Still hot.\"\n\n\"I can see the steam. I asked for the cup.\"\n\n{borrower} says hurrying would scald him. {owner} recommends starting the cooling process outside his property. Your empty bowl is between them. Neither man has remembered to ask whose it is."
+      }
+    ],
+    "borrowed_cup_decision": [
+      {
+        "id": "original",
+        "text": "{borrower} tries another sip and burns his lip. {owner} has the jug ready. You can offer the bowl or make the lender wait."
+      }
+    ],
+    "shoe_nails_opening": [
+      {
+        "id": "original",
+        "text": "{brother} holds his loose sole down on the cobbler's bench. When he lifts his thumb, it opens like a mouth.\n\nThe cobbler finds short nails. Your man points to a box of longer ones and asks whether those would hold better.\n\n\"Certainly. What do you mean to fasten the foot to?\"\n\nThe brother studies his shoe. Outside, a companion asks whether they are waiting for him to grow another."
+      }
+    ],
+    "shoe_nails_decision": [
+      {
+        "id": "original",
+        "text": "Twenty crowns will fasten the sole properly. {brother} asks how far he can walk as it is. The cobbler lifts his thumb off the leather again instead of answering."
+      }
+    ],
+    "parcel_seal_opening": [
+      {
+        "id": "original",
+        "text": "The carrier's parcel is tied, but the wax has split at a bend in the cord. He has fresh wax and no wish to arrive looking like a man who has secretly used it.\n\n\"Put a mark beside the new seal. Show you saw me do it.\"\n\n{brother} asks what is inside. The carrier says he was paid not to find out. He holds the parcel towards you. You can see the broken wax. He is asking to borrow a captain's name for the bit after that."
+      }
+    ],
+    "parcel_seal_decision": [
+      {
+        "id": "original",
+        "text": "You can witness the resealing you actually see, or send him back to the sender for a fresh seal and an explanation. He says the sender will charge him with wasting a day. He has thought about the other end of the journey as well."
+      }
+    ],
+    "market_witness_opening": [
+      {
+        "id": "original",
+        "text": "A buyer has paid for a sack at a market stall and is refusing to lift it. The seller stands with one hand on its tied neck.\n\n“You said that price to my door,” the buyer says.\n\n“I said that price here.”\n\nA woman at the next stall looks up. “I heard you talking. You'll have the whole lane listening soon.” {witness} stops to let a basket pass; the buyer turns to you."
+      }
+    ],
+    "market_witness_decision": [
+      {
+        "id": "original",
+        "text": "“You can tell him what's fair.” {companion} glances from the sack to the neighbour who heard the bargain."
+      }
+    ],
+    "quiet_roof_opening": [
+      {
+        "id": "original",
+        "text": "{performer} taps a spoon against an empty pan and calls out the inn's supper as though announcing a royal visit. {witness} laughs so hard he misses the next item.\n\nThe innkeeper comes across the room. “My child's trying to sleep above you. Take that out from under the bedroom.”"
+      }
+    ],
+    "quiet_roof_decision": [
+      {
+        "id": "original",
+        "text": "The yard door stands open. Your baggage is still piled beside the table."
+      }
+    ],
+    "oven_door_opening": [
+      {
+        "id": "original",
+        "text": "The bakehouse has bought an iron oven door and forgotten the cost of moving it. A woman shows you the collection cord tied to its handle.\n\n\"Every house gave.\"\n\nThe porter names twenty crowns and pats his handcart. He says he gave as well, which is why he would like to earn something before being asked again. {helper} and {witness} test the door's weight. The porter advises them not to drop the part everyone paid for."
+      }
+    ],
+    "oven_door_decision": [
+      {
+        "id": "original",
+        "text": "Pay the porter twenty crowns or have the two men carry it to the bakehouse. The woman is already measuring the narrowest turn with her eyes."
+      }
+    ],
+    "practice_audience_opening": [
+      {
+        "id": "original",
+        "text": "Two children begin copying {practiser}'s footwork. A third squeezes between them and almost receives an elbow. {witness} calls for room.\n\nThe children retreat, then creep forward with the next step. The brother stops. They stop too. He folds his arms. Three small pairs of arms fold back at him.\n\n\"They'll tire of it,\" {witness} says.\n\nYour man's expression suggests he may lose the contest."
+      }
+    ],
+    "practice_audience_decision": [
+      {
+        "id": "original",
+        "text": "He could finish behind a clear line or stop and pack his gear. The smallest child is watching his feet, apparently determined to learn whatever retreat looks like."
+      }
+    ],
+    "board_piece_opening": [
+      {
+        "id": "original",
+        "text": "After supper, a sleeve catches the small board between {player} and {opponent}. One of its stone pieces drops from the table and cannot be found.\n\n“It finished here,” {player} says, pointing to a space. {opponent} points to another. They both remember where the stone began its last move; each remembers a different place for its end."
+      }
+    ],
+    "board_piece_decision": [
+      {
+        "id": "original",
+        "text": "{player} finds a flat pebble and rubs a mark onto it. “We can use this. We still have to put it somewhere.”"
+      }
+    ],
+    "stall_ambition_opening": [
+      {
+        "id": "original",
+        "text": "An empty stall stands between two busy ones. {brother} tries its shutter. It comes down crooked and stops against a swollen corner.\n\n“Give that a bench and you could do something with it,” he says. He holds the shutter up while you look inside. There is bare earth where a counter might stand."
+      }
+    ],
+    "stall_ambition_decision": [
+      {
+        "id": "original",
+        "text": "He leaves his hand on the shutter, looking first at the gap, then at the people passing with their purchases."
+      }
+    ],
+    "withdrawal_orders_opening": [
+      {
+        "id": "original",
+        "text": "At the halt {speaker} asks which word he should hear when you call the company back.\n\n\"You've brought us out before. I can hear plenty of men shouting. Which bit belongs to you?\"\n\n{listener} asks what the far end of the file should do. The speaker turns away to show how little a voice carries through a pack pressed against an ear. He would rather practise the order here, though he is making a poor joke of asking."
+      }
+    ],
+    "withdrawal_orders_decision": [
+      {
+        "id": "original",
+        "text": "A short common call could bring everyone towards you. Or each man could pass a fixed order along the file. {listener} repeats the question about the far end, more quietly this time."
+      }
+    ],
+    "saved_fat_opening": [
+      {
+        "id": "original",
+        "text": "The landlady sets a pan between {payer} and {mate}. A strip of bacon floats in the fat. Beside it stands the jug {mate} knocked against the table when he reached for his supper.\n\n\"That was clean fat for the morning bread. Now it tastes of your bacon. And this\"—she turns the jug until the crack shows—\"was sound when I served you. Twenty crowns for both. Otherwise you can finish outside.\"\n\n{payer} lifts his bacon out of the pan. \"Could have told us before we cooked in it.\"\n\n\"Could have asked before you did.\""
+      }
+    ],
+    "saved_fat_decision": [
+      {
+        "id": "original",
+        "text": "She holds out a cloth for the broken jug. The men at the next table have stopped eating to watch."
+      }
+    ],
+    "boundary_stone_opening": [
+      {
+        "id": "original",
+        "text": "A local shepherd plants his staff beside the boulder blocking the wagon. {hauler} has already worked a lever under its downhill edge.\n\n\"Move that and you move the grazing boundary,\" the shepherd says.\n\n{herder} crouches beside him. The former shepherd brushes grit from three old cuts in the rock. \"Those are boundary marks. He is not making that up.\"\n\n\"The wheel needs a hand's breadth,\" {hauler} says. \"I can roll it back after.\"\n\nThe local points to a pale strip of lichen. Someone has moved it before. He wants the wagon led around the bend instead."
+      }
+    ],
+    "boundary_stone_decision": [
+      {
+        "id": "original",
+        "text": "{herder} finds a line through the loose ground above the bend. It will mean taking the heaviest bundles off the wagon. The lever remains under the stone."
+      }
+    ],
+    "copper_disk_opening": [
+      {
+        "id": "original",
+        "text": "A farmer is trying to pull a copper disk off the fence post {archer} chose for a target. The nail will not come free.\n\n\"Shoot the post if you must,\" he says. \"Not that. It marks the gate from the far field.\"\n\n{archer} lowers his weapon. {witness} offers a knife for the nail, but the farmer keeps tugging.\n\n\"Twenty crowns and you can shoot it where it hangs. Then I can afford another. Pay before the shot, mind. I have seen men argue over a hole they put there themselves.\""
+      }
+    ],
+    "copper_disk_decision": [
+      {
+        "id": "original",
+        "text": "The disk is no wider than a palm. {witness} puts the knife on top of the post and waits for the farmer to step clear."
+      }
+    ],
+    "wet_sack_opening": [
+      {
+        "id": "original",
+        "text": "{seller} turns a sack on the grain stall. Its underside is wet. The woman behind the scale catches it before he can put it on the boards.\n\n\"You carried it through the gutter,\" she says.\n\n\"I carried it three paces.\"\n\n{witness} presses a finger against the stain and smells it. The woman tells him to keep his hands out of merchandise he has not bought.\n\n{seller} opens his empty purse. \"I bought it. With my money. Either open it here or give the money back.\""
+      }
+    ],
+    "wet_sack_decision": [
+      {
+        "id": "original",
+        "text": "A customer behind you puts down his own sack. The stallkeeper sees him looking at the damp boards beneath her stack."
+      }
+    ],
+    "clasp_weight_opening": [
+      {
+        "id": "original",
+        "text": "The broker has spread {owner}'s spare coat across his counter. He supports it with one hand and lets an attached clasp rest in his little scale.\n\n\"Twenty crowns for all three clasps. Keep the coat.\"\n\n{witness} rubs a greasy weight between finger and thumb. \"Twenty with this weight or a clean one?\"\n\n\"Twenty either way. I am buying the work, not the grease.\"\n\n{owner} tries the coat against his chest. Its cloth is patched, but the clasps are finely worked. He offers them for the company purse if you want the money."
+      }
+    ],
+    "clasp_weight_decision": [
+      {
+        "id": "original",
+        "text": "The broker lays his snips beside the scale. {owner} has a length of thong that could lace the coat shut instead."
+      }
+    ],
+    "odd_boot_opening": [
+      {
+        "id": "original",
+        "text": "{clerk} counts the boots drying beside the fire. He pairs the last right boot with an empty patch of cloth and looks at {owner}.\n\n\"Yours?\"\n\n{owner} turns it over. \"Looks like it.\"\n\nThe former servant picks up his tally stick. \"Then you are a boot short. I can mark it, or we can empty every blanket here until somebody finds the other one.\"\n\n{owner} shakes his own blanket. A spoon drops out. He holds it up as if it might help."
+      }
+    ],
+    "odd_boot_decision": [
+      {
+        "id": "original",
+        "text": "The boots belong to several men. {clerk} has kept each pair together, except for the one at his feet."
+      }
+    ],
+    "river_shirt_opening": [
+      {
+        "id": "original",
+        "text": "{swimmer} is waist-deep in a marsh channel, probing the bottom with a stick. The animals have churned the crossing into mud. He thinks there is firmer ground a little farther along.\n\nHis shirt and boots lie on the bank beside {watcher}. A farm boy is coming down the slope, looking at the boots.\n\n\"Watch those,\" {swimmer} calls. \"I can feel solid ground here.\"\n\n{watcher} looks from the boy to the wet man. \"We can call him out and move on. Or I can spend the halt guarding his laundry.\""
+      }
+    ],
+    "river_shirt_decision": [
+      {
+        "id": "original",
+        "text": "The boy sits down above the bank. He has not touched anything. {swimmer} takes another careful step and tests the bottom with his stick."
+      }
+    ],
+    "short_rope_opening": [
+      {
+        "id": "original",
+        "text": "The wagon wheel has sunk in black mud. {hauler} crouches beside the rope looped around it and pulls a frayed strand away from the iron rim.\n\n\"One good pull left in that, if we are lucky.\"\n\n{driver} has the animals ready. A dry tent line lies coiled on the load. {hauler} could cut away the damaged rope and splice that in, but one tent would have to go up lower tonight.\n\n{driver} tightens the reins. \"Or we get it moving before it breaks. There is firm ground right there.\""
+      }
+    ],
+    "short_rope_decision": [
+      {
+        "id": "original",
+        "text": "The wheel turns slightly under the strain, then settles back. {hauler} holds out the frayed section so you can see how little is left."
+      }
+    ],
+    "cistern_short_opening": [
+      {
+        "id": "original",
+        "text": "{holder} lifts the lantern over the cistern lip. The bucket rope has caught on a broken ledge below. {climber} gives it a pull and gets a grinding noise from the dark.\n\n\"If we wrench it, we lose the bucket. Tie the spare rope around me and I can get onto that ledge.\"\n\n{holder} lowers the lantern. There is room for a man's foot, but no stair left above it. The skins still hold water. {holder} would rather mark the place and find a sound well than lower {climber} into it."
+      }
+    ],
+    "cistern_short_decision": [
+      {
+        "id": "original",
+        "text": "{climber} tests the spare rope against the stone. Below him, the caught bucket knocks once against the wall."
+      }
+    ],
+    "foreign_pot_opening": [
+      {
+        "id": "original",
+        "text": "At a mountain kiln, a potter is trying to pull a cracked cooking pot from {helper}'s hands. It belongs to her, and the company borrowed it to heat a meal.\n\n\"It was whole when I lent it.\"\n\n{mason} turns the pot before either of them can drop it. Soot has worked into the crack. The former mason shows her the black line.\n\n\"It has been opening for a while.\"\n\n\"Then he ought to have seen it before he put it on the fire.\"\n\nShe wants the pieces left with her and help carrying clay from the bank. {helper} wants to put the pot down and go."
+      }
+    ],
+    "foreign_pot_decision": [
+      {
+        "id": "original",
+        "text": "The potter sets out two empty baskets. {mason} still has one hand under the cracked base."
+      }
+    ],
+    "half_speed_opening": [
+      {
+        "id": "original",
+        "text": "{teacher} holds up a blunted practice blade. {pupil} has put his own point down and is rubbing his wrist.\n\n\"One more. Slowly,\" says {teacher}. \"You dropped the point on the last pass. Finish it properly.\"\n\n\"I dropped it because I am tired.\"\n\nThe retired soldier offers to count the movements. {pupil} looks at the blade, then at you. He has only been with the company a short while; refusing a drill is not something he has worked out how to do yet."
+      }
+    ],
+    "half_speed_decision": [
+      {
+        "id": "original",
+        "text": "{teacher} starts to demonstrate the first movement, stops himself and waits. {pupil} keeps rubbing the wrist."
+      }
+    ],
+    "salt_helmet_opening": [
+      {
+        "id": "original",
+        "text": "The dice are in a helmet. So are two little piles of salt.\n\n\"He offered it,\" {gambler} says.\n\n{owner} has a hand over the rim. \"I offered it before I tasted the stew. I want it back.\"\n\nThe gambler shakes the helmet gently, keeping the salt away from the dice. He says a wager cannot be unmade just because supper has arrived. {owner} says there has not been a throw yet."
+      }
+    ],
+    "salt_helmet_decision": [
+      {
+        "id": "original",
+        "text": "{owner}'s spoon stands upright in his bowl. He looks at it, then presses his hand more firmly over the helmet."
+      }
+    ],
+    "sentries_first_opening": [
+      {
+        "id": "original",
+        "text": "{cook} is serving the pot when {hungry} points to the empty rise behind the camp.\n\n\"Who is watching up there?\"\n\nThe cook looks up without lowering the ladle. The two men told to take the rise are still beside the baggage with their bowls.\n\n\"Serve them, they go,\" {cook} says.\n\n{hungry} puts his own bowl down. \"And we all sit with our backs to it until they do?\"\n\nOne of the waiting sentries asks whether he may at least take his bread."
+      }
+    ],
+    "sentries_first_decision": [
+      {
+        "id": "original",
+        "text": "There is enough stew to keep two portions back. It will be harder to scrape from the bottom if the men wait much longer."
+      }
+    ],
+    "written_rate_opening": [
+      {
+        "id": "original",
+        "text": "{recruit} lays a crumpled hiring notice beside the pay book. Someone has written \"twenty crowns on joining\" beneath the usual terms.\n\n\"The contractor said you would pay it,\" he tells you. \"I asked him twice.\"\n\n{elder} turns the notice over. There is no name under the added line.\n\n\"He could have paid you himself,\" he says.\n\n\"He could have. He said the captain would.\"\n\nThe recruit keeps one finger on the words while the older hand asks whether you made any such arrangement."
+      }
+    ],
+    "written_rate_decision": [
+      {
+        "id": "original",
+        "text": "The regular wages in the book are not in dispute. It is the extra twenty crowns the contractor promised that neither man can account for."
+      }
+    ],
+    "yard_manure_opening": [
+      {
+        "id": "original",
+        "text": "A reeve meets {speaker} outside a harness stall with a shovel in his hand.\n\n\"Your company fouled the yard when you were here on hire. Clean it before you ask my brother for another strap.\"\n\n{witness} asks when. The reeve says it was while the old bay horse was still alive. That does not narrow it down much.\n\nThe man inside the stall is watching through the shutter. The reeve points to a yard behind him. There is certainly manure in it; nothing shows who left it."
+      }
+    ],
+    "yard_manure_decision": [
+      {
+        "id": "original",
+        "text": "The reeve brings no date or tally connecting your company with this yard. The harness seller waits for his brother to finish."
+      }
+    ],
+    "shroud_shovel_opening": [
+      {
+        "id": "original",
+        "text": "{digger} has laid a spare shroud across the tailboard. He wants to bury it beside the road for the company dead who will never come home this way.\n\n\"An empty grave?\" {witness} asks.\n\n\"Something to stop at. A stone, at least.\"\n\n{witness} picks up a corner of the cloth. \"We may need this for the next man. Put up your stone. Keep the shroud.\"\n\nThe company has names missing from its roll. Neither man is asking you to move a body or settle where the dead ought to have been buried."
+      }
+    ],
+    "shroud_shovel_decision": [
+      {
+        "id": "original",
+        "text": "{digger} has chosen a flat place clear of the wheel ruts. He rests the shovel there while you look at the folded cloth."
+      }
+    ],
+    "one_at_a_time_opening": [
+      {
+        "id": "original",
+        "text": "{crosser} has stopped where the bridge bows. The next man puts a boot on the first board and {guide} waves him back.\n\n\"One.\"\n\n\"He's barely moving.\"\n\n\"Then you have time to count.\"\n\nThe former caravan hand grips the rope. The bridge takes a man, but a close-packed file and its baggage are another matter. {crosser} reaches the far bank and turns with the expression of someone who has just earned the right to offer advice."
+      }
+    ],
+    "one_at_a_time_decision": [
+      {
+        "id": "original",
+        "text": "You can pass the bundles over on a spare line, then cross unloaded. Or each man can keep his own pack and leave enough space. The first man across would like to see somebody else try it his way."
+      }
+    ],
+    "morning_word_opening": [
+      {
+        "id": "original",
+        "text": "{sentry} has a spear across the path. {older} stands on the other side, whispering a password the sentry refuses to accept.\n\n\"That was changed at supper,\" {older} tells you.\n\n\"I was asleep at supper,\" {sentry} says. \"I was told to use the old one until someone relieved me. Nobody relieved me.\"\n\n{older} looks at the spear. The new man has followed his order precisely, which has not made getting into camp any easier."
+      }
+    ],
+    "morning_word_decision": [
+      {
+        "id": "original",
+        "text": "The rest of the watch must be told whichever word you choose. {older} is ready to make the round; {sentry} keeps his spear level until you speak."
+      }
+    ],
+    "two_cloths_opening": [
+      {
+        "id": "original",
+        "text": "{picker} wants blue round the lookout's helmet. {mate} says red will show beneath the trees. The man who must wear it stands waiting with both colours hanging from his hand.\n\n\"Blue in the grass,\" the picker insists.\n\n\"He isn't standing in the grass all night.\"\n\nThe lookout asks whether they mean to choose him a ribbon or a place. Neither is ready to surrender the more important part of the argument."
+      }
+    ],
+    "two_cloths_decision": [
+      {
+        "id": "original",
+        "text": "The rise has yellow grass below and dark trunks above. He will move between them. Choose a colour; his watch is passing while he decorates your path."
+      }
+    ],
+    "drinking_basin_opening": [
+      {
+        "id": "original",
+        "text": "{hurt} reaches towards the drinking basin with his grubby outer wrap. {keeper} catches both handles.\n\n\"Wash that in there and you drink the lot.\"\n\n\"Pour a little into your cup, then.\"\n\n{keeper} looks at his cup as though discovering why men steal them. A clean rag lies on the table. The recovering brother insists he only wants the cover cleaned; nobody is to start pulling his dressing apart."
+      }
+    ],
+    "drinking_basin_decision": [
+      {
+        "id": "original",
+        "text": "{keeper} can spare a little cupful for rinsing away from the table, or wet the clean rag and let {hurt} lift the dirt with that. He moves the basin farther from both men while waiting."
+      }
+    ],
+    "old_name_song_opening": [
+      {
+        "id": "original",
+        "text": "{singer} has put {sellsword} into a new chorus. The line calls him \"Pot-Licker\" and the men nearest the fire find that easy to remember.\n\n{sellsword} does not.\n\n\"Use my name.\"\n\n\"Your name will not fit the beat.\"\n\n\"Then change the beat.\"\n\nThe minstrel tries the line once more, softly. {sellsword} puts his cup down before the nickname arrives. He says he does not want the first thing strangers hear about him to be a joke the company has taught them."
+      }
+    ],
+    "old_name_song_decision": [
+      {
+        "id": "original",
+        "text": "{singer} rests his fingers on the strings. The chorus has not reached the far side of the fire yet."
+      }
+    ],
+    "unfinished_line_opening": [
+      {
+        "id": "original",
+        "text": "{singer} reaches the line about the saint falling into a pigsty and stops. Across the fire, {monk} has put his bowl down.\n\nTwo men have been watching the monk rather than the singer. One is already preparing to imitate the saint's prayer.\n\n\"Finish the song if you must,\" the monk says. \"Do not make me perform it for them.\"\n\nThe minstrel looks around the fire. \"It was the pigsty they laughed at.\"\n\n\"Then keep their eyes on the pigsty.\""
+      }
+    ],
+    "unfinished_line_decision": [
+      {
+        "id": "original",
+        "text": "The next line is still waiting. {singer} could carry the joke himself, or change to a tune nobody has made personal."
+      }
+    ],
+    "dawn_cup_opening": [
+      {
+        "id": "original",
+        "text": "{ringer} strikes a cup against the wagon rim. {sleeper} pulls his blanket over his ear.\n\nThe animals are being hitched. Everyone was told to be ready when the team was ready, and {sleeper}'s boots are still beneath the blanket.\n\n\"He can walk with us,\" {ringer} says, raising the cup again. \"Or he can get out from under the load when we move it.\"\n\nFrom beneath the blanket comes a request for one more moment. Then another, quieter request that somebody stop hitting the cup."
+      }
+    ],
+    "dawn_cup_decision": [
+      {
+        "id": "original",
+        "text": "There is room for a man on the tailboard. {ringer} looks at it and then at you."
+      }
+    ],
+    "snare_cord_opening": [
+      {
+        "id": "original",
+        "text": "{hunter} lifts a pack and discovers that its extra binding is {poacher}'s snare cord. The owner catches the knot before he can cut it.\n\n\"I was keeping it from tangling.\"\n\n\"You tied it to a pack I need to move.\"\n\nThe former hunter points to the line waiting behind the cart. {poacher} can work the knot loose, but the loop has drawn tight under the pack. Cutting it would free the load at once and spoil a good snare."
+      }
+    ],
+    "snare_cord_decision": [
+      {
+        "id": "original",
+        "text": "{hunter} lowers the pack to take the strain off the knot. {poacher} tries to get a fingernail underneath it."
+      }
+    ],
+    "green_plank_opening": [
+      {
+        "id": "original",
+        "text": "{carter} has one nail started in the replacement board on the cart bed. {cutter} takes hold of the other end before he can drive it.\n\n\"Green wood. It will twist as it dries.\"\n\n\"There is a hole in the cart now.\"\n\nThe former lumberjack runs his thumb over the damp cut. He would rather rope the sacks across the sound boards until they can find seasoned timber. {carter} points to the gap, which is large enough to lose a small bundle through."
+      }
+    ],
+    "green_plank_decision": [
+      {
+        "id": "original",
+        "text": "The plank fits today. {cutter} says that is not the same as fitting after a dry week."
+      }
+    ],
+    "song_or_ward_opening": [
+      {
+        "id": "original",
+        "text": "The tune has ended when {cultist} asks for the fire ash to be left alone until morning.\n\n\"The last verse keeps bad dreams off,\" he says. \"You leave the ash where it fell.\"\n\n{monk} has two blackened pots and a handful of grass for scouring them. \"I need that ash now. Sing another verse when I am finished.\"\n\nThe cultist shakes his head. The ash must remain through the night, he says. Someone behind you asks what happens if the fire needs another log. He tells them a log is different."
+      }
+    ],
+    "song_or_ward_decision": [
+      {
+        "id": "original",
+        "text": "{monk} holds a pot beside the fire. The cultist has not moved to stop him, but he is watching his hand."
+      }
+    ],
+    "knife_at_fire_opening": [
+      {
+        "id": "original",
+        "text": "{brawler} has {deserter} pinned against a rolled blanket. He is holding his own eating knife well out of reach.\n\n\"Found him walking off with it.\"\n\n{deserter} shows his empty hands. \"To wash the fat off. Ask him what he was cutting with it.\"\n\nThe brawler says he can wash his own knife. The other man says that would be a welcome change. {brawler} tightens his grip on the coat."
+      }
+    ],
+    "knife_at_fire_decision": [
+      {
+        "id": "original",
+        "text": "You tell him to let go. He does, slowly. The knife stays in his raised hand while both men wait to see who you send away."
+      }
+    ],
+    "reed_track_opening": [
+      {
+        "id": "original",
+        "text": "{slayer} kneels beside a line of flattened reeds near the wagon track. He lays his hand across a deep mark in the mud.\n\n\"Too broad for a wheel. Something dragged through here.\"\n\n{poacher} points to the broken stem caught in it. \"Or someone dragged a basket. There is cut willow all along this bank.\"\n\nThe beast slayer wants to follow the line as far as the next pool. {poacher} would rather keep everyone beside the wagon than send men blundering into the reeds."
+      }
+    ],
+    "reed_track_decision": [
+      {
+        "id": "original",
+        "text": "Beyond the first patch of mud, the trail bends out of sight. You can keep the wagon here while both men look, or call them back now."
+      }
+    ],
+    "well_crack_opening": [
+      {
+        "id": "original",
+        "text": "{nomad} points to a cross cut into the well rim. \"Leave it. Someone marked it out of use.\"\n\n{mason} runs a nail along one arm of the cross. \"That part is a crack. Could be all it is.\"\n\nThere is no bucket on the rope and no water visible below. The nomad wants to stay with the wagon. The other man would clear the loose chips from the rim to see whether anyone deliberately cut the second line."
+      }
+    ],
+    "well_crack_decision": [
+      {
+        "id": "original",
+        "text": "The broken edge is within reach from the ground. You can inspect it without putting anyone down the well."
+      }
+    ],
+    "salt_tomorrow_opening": [
+      {
+        "id": "original",
+        "text": "{raider} has unwrapped the salt meat beside the pot. {butcher} raises a hand before he can pick up the knife.\n\n\"That is for the morning.\"\n\n\"Then we will have eaten it by morning.\"\n\nThe cook points to the bowls already going around. There is food enough for tonight, but not much flavor in it. Cut the meat into this pot and tomorrow's meal will have to do without. {raider} says tomorrow's complaints can wait until tomorrow."
+      }
+    ],
+    "salt_tomorrow_decision": [
+      {
+        "id": "original",
+        "text": "{butcher} lowers his hand and asks you which meal he is preparing."
+      }
+    ],
+    "crossing_order_opening": [
+      {
+        "id": "original",
+        "text": "A drover is halfway onto the bridge with his goats when {knight} tells him to stand aside.\n\nThe man looks at the water, the goats and the narrow boards. \"Where?\"\n\n{militia} catches the nearest animal before it backs into the next. \"Let him finish. We cannot march through them.\"\n\n\"He can turn them back,\" {knight} says.\n\nThe drover has heard enough to stop trying to move. A goat begins chewing the loose end of his rope."
+      }
+    ],
+    "crossing_order_decision": [
+      {
+        "id": "original",
+        "text": "There is room on the far bank to gather the animals. Here, the company and the goats are blocking each other."
+      }
+    ],
+    "short_flour_opening": [
+      {
+        "id": "original",
+        "text": "A baker holds up a new board for his stall: \"The Captain's Loaf.\" Beneath the words, he has painted a sword and an enormous piece of bread.\n\n{miller} reads it twice. \"Which captain?\"\n\n\"Whichever one buys it. Yours, if he likes. Try a piece.\"\n\n{peddler} takes the offered crust. The baker wants you to taste it in front of the waiting customers while he hangs the board. {miller} says a man's trade ought to sell his bread without borrowing your sword."
+      }
+    ],
+    "short_flour_decision": [
+      {
+        "id": "original",
+        "text": "The loaf smells good. The baker has cut enough samples to keep a small crowd waiting for your answer."
+      }
+    ],
+    "sling_cloth_opening": [
+      {
+        "id": "original",
+        "text": "{hurt} puts his pack down for the third time. {tailor} asks whether he means to leave it there or have something done about the strap.\n\nThe recovering man wants padding. The long blue scrap is quick to fold; the small red one needs stitching. The tailor has been saving the blue for a patch and handles it with irritating tenderness.\n\n\"It's cloth,\" {hurt} says.\n\n\"So's your coat. Shall I take the sleeve?\""
+      }
+    ],
+    "sling_cloth_decision": [
+      {
+        "id": "original",
+        "text": "Either scrap would help. {hurt} wants the broader blue pad. {tailor} has the needle ready for the smaller red one, which would leave his precious patch intact."
+      }
+    ],
+    "leftover_letter_opening": [
+      {
+        "id": "original",
+        "text": "{messenger} has kept a sealed letter from his old work. Rain has blurred the outside address until only the recipient's name and half a town can be read.\n\n\"I know the man was called Brenner,\" he says. \"I was paid to carry it shut. I ought to finish carrying it.\"\n\n{servant} holds the letter near the light. The name of the town might be on the folded sheet inside. The messenger would rather wait until they find another carrier who recognizes the route than break the seal himself."
+      }
+    ],
+    "leftover_letter_decision": [
+      {
+        "id": "original",
+        "text": "The wax is still whole. {messenger} turns the letter so you can see the smear running down the outside fold."
+      }
+    ],
+    "muster_count_opening": [
+      {
+        "id": "original",
+        "text": "{knight} wants the roll finished from the wagon. {counter} has three names left and no answer from behind the tents.\n\n\"They're standing here,\" the knight says.\n\n\"Then name the missing one.\"\n\nThe knight looks along the column. A cough comes from the hidden side of a tent. The counter waits. The knight says a man can cough while walking."
+      }
+    ],
+    "muster_count_decision": [
+      {
+        "id": "original",
+        "text": "The road is open. You can finish the roll here, or take the counter aboard and make the last men answer as the carts start. {counter} holds the book shut on one finger so the knight cannot mistake it for a completed task."
+      }
+    ],
+    "grip_lesson_opening": [
+      {
+        "id": "original",
+        "text": "{master} asks {sellsword} to hold a practice blade still. He moves the other man's thumb a little along the grip.\n\n\"There. You can turn out of the bind without fighting your own wrist.\"\n\n{sellsword} moves the thumb back. \"I have held it this way a long time.\"\n\n\"Then try mine once.\"\n\nThey catch you watching. {sellsword} offers a test: one pass with his usual grip. If the swordmaster can turn it aside as easily as he says, he will listen afterward."
+      }
+    ],
+    "grip_lesson_decision": [
+      {
+        "id": "original",
+        "text": "{master} steps back to give him room. {sellsword} has stopped smiling and is waiting for your answer."
+      }
+    ],
+    "kiln_lee_opening": [
+      {
+        "id": "original",
+        "text": "{miner} is unrolling his blanket against the sheltered side of a kiln. The mountain wind has found every gap in his coat.\n\n{mason} puts a palm near the brickwork. \"Wait. That is still hot.\"\n\nThe miner moves the blanket back a little. \"Warm wall. Windbreak. Better than the path.\"\n\n\"Feel the ground under it.\"\n\n{miner} does, and pulls his fingers away. The kiln is cooling, but the stones beneath the wall are holding their heat."
+      }
+    ],
+    "kiln_lee_decision": [
+      {
+        "id": "original",
+        "text": "There is a cold patch beyond the reach of the wall. The sheltered patch will be usable after it has cooled a little more."
+      }
+    ],
+    "cup_sale_opening": [
+      {
+        "id": "original",
+        "text": "A stallholder has offered twenty crowns for {vagabond}'s tin cup. {peddler} has been helping with the bargain, and appears more pleased with the price than the owner does.\n\n\"Look at the work on the handle,\" the stallholder says. \"My customers like that sort of thing.\"\n\n{vagabond} turns it over. It has a dent in the bottom that stops it standing level.\n\n\"Sell it for the chest, if you want,\" he tells you. \"I can get another. But I have drunk out of that one a long time.\""
+      }
+    ],
+    "cup_sale_decision": [
+      {
+        "id": "original",
+        "text": "{peddler} finds a plain wooden cup on the next shelf. {vagabond} tries its weight and puts it back."
+      }
+    ],
+    "defeat_verse_opening": [
+      {
+        "id": "original",
+        "text": "{singer} has made a verse about one of the company's defeats. He is trying it aloud when {militia} catches his sleeve.\n\n\"Leave out cowardice.\"\n\n\"It fits the line.\"\n\n\"So does foolishness. Is that how you want the captain to hear it?\"\n\nThe minstrel looks at you. He admits he has filled gaps in the account to make it sing. {militia} wants the whole thing stopped. The singer says he can cut the insult and make plain that it is a song, not a witness speaking."
+      }
+    ],
+    "defeat_verse_decision": [
+      {
+        "id": "original",
+        "text": "The men near enough to hear the argument are waiting. {singer} rests a hand across the strings."
+      }
+    ],
+    "lantern_post_opening": [
+      {
+        "id": "original",
+        "text": "{relief} has covered the lantern at the entrance to camp. {seated} lifts the cover again.\n\n\"Those two are still out gathering wood. They need to see where to come in.\"\n\n\"So does anything else on the slope,\" {relief} says.\n\nThe last light is going behind the trees. You can hear an axe now and then, farther away than {relief} would like. He wants the lantern screened toward the camp and someone sent to fetch the men. {seated} would leave it showing until they return."
+      }
+    ],
+    "lantern_post_decision": [
+      {
+        "id": "original",
+        "text": "A shout comes from the dark slope. It is answered by another, but you cannot make out the words."
+      }
+    ],
+    "spare_shovel_opening": [
+      {
+        "id": "original",
+        "text": "A stopped farm cart has churned a rut across the track. Its owner offers to clear it if someone will lend him a proper shovel.\n\n{robber} already has the spare off your baggage. {digger} catches the handle.\n\n\"He has a shovel.\"\n\nThe farmer holds up a blade worn almost round. {robber} says the shape explains the road. {digger} says the last borrowed tool came back with a loose socket and a story about how it was loose already.\n\nThe farmer would like one of them to finish before the next cart reaches the rut."
+      }
+    ],
+    "spare_shovel_decision": [
+      {
+        "id": "original",
+        "text": "{digger} offers to clear it himself if that is what it takes to keep the tool in company hands."
+      }
+    ],
+    "wheel_hand_opening": [
+      {
+        "id": "original",
+        "text": "{carter} braces on a dry hump with a rope round the loaded cart. {wild} has both hands beneath the sunken wheel.\n\n\"Pull.\"\n\n\"Lift.\"\n\nThey try together. The load rocks sideways. Each declares this proof that the other is doing it wrong. You stop them while the fingers beneath the rim still belong to their owner."
+      }
+    ],
+    "wheel_hand_decision": [
+      {
+        "id": "original",
+        "text": "Straighten the rope and coordinate the lift, or put both men on a steady pull. {wild} says his hands are fine. The carter tells him to move them if he intends to keep demonstrating it."
+      }
+    ],
+    "river_hitch_opening": [
+      {
+        "id": "original",
+        "text": "{fisher} holds a wet shirt above a wide marsh channel. Its owner is still waist-deep among the reeds.\n\n\"I lent you that to wear,\" {fisher} says.\n\n{swimmer} spreads his hands. \"It would have held them if you had kept your end down.\"\n\nThey have apparently tried to catch small fish in it. The shirt is now clean enough to show exactly where its seam has given way. Above the bank the last packs are being tied on.\n\n{fisher} says he has no intention of carrying his own wet shirt because someone else mistook it for a net."
+      }
+    ],
+    "river_hitch_decision": [
+      {
+        "id": "original",
+        "text": "{swimmer} asks whether borrowing a shirt includes having to wear it home."
+      }
+    ],
+    "point_stays_opening": [
+      {
+        "id": "original",
+        "text": "{knight} has stopped a practice thrust just short of {squire}'s chest.\n\n\"Tell me where your shield ought to be.\"\n\n{squire} looks down at the point. \"Bring that away and I will show you.\"\n\n\"Look at your shield. You have let it follow your sword hand again.\"\n\nThe squire glances at you, then back at the blade. His shield has indeed drifted out to the side. The knight keeps the point still while the squire tries to decide whether to answer him or move it."
+      }
+    ],
+    "point_stays_decision": [
+      {
+        "id": "original",
+        "text": "The lesson is clear enough. They disagree about how long it needs to be demonstrated."
+      }
+    ],
+    "own_name_opening": [
+      {
+        "id": "original",
+        "text": "At muster, {noble} starts to repeat a clerk's claim from the last town: {bastard} is the unacknowledged son of a northern count. {bastard} steps out of the line before he can finish.\n\n\"The name on your roll is the one I gave. Call that.\"\n\n{noble} looks from him to the waiting men. \"He said it in a crowded square. Half of these men heard him.\"\n\n\"Then half of them can forget it.\"\n\nThe next man in the file shifts his feet, careful to look straight ahead."
+      }
+    ],
+    "own_name_decision": [
+      {
+        "id": "original",
+        "text": "{noble} turns to you with the roll still open."
+      }
+    ],
+    "open_purse_opening": [
+      {
+        "id": "original",
+        "text": "{thief} is trying to count his own purse while a song gathers round the fire. {noble} keeps a finger on the edge of the crate whenever the coins begin to roll.\n\n\"If you count it in front of everyone,\" {noble} says, \"you will spend the next hour refusing loans.\"\n\n\"I was short a coin when I counted it alone.\"\n\n\"Then ask one man to witness it. Not a man with a lute.\"\n\nThe singer has noticed the small pile and is looking for a rhyme."
+      }
+    ],
+    "open_purse_decision": [
+      {
+        "id": "original",
+        "text": "{thief} puts a hand over the coins and asks whether he can finish before the chorus."
+      }
+    ],
+    "witnessed_days_opening": [
+      {
+        "id": "original",
+        "text": "The clerk wants one witness line for {recruit}'s service letter. {veteran} will attest to the days under your banner. He will not vouch for a former captain he never met.\n\n\"That came from me,\" the recruit says. \"I didn't ask him to swear it.\"\n\nThe clerk says separate claims make the letter awkward. The veteran offers to make it very short indeed. {recruit} catches the sheet before the clerk can accept."
+      }
+    ],
+    "witnessed_days_decision": [
+      {
+        "id": "original",
+        "text": "Your roll supplies the current days. The veteran can witness those beneath a separate earlier claim, or step out and let the clerk attribute the dates to your book. The recruit would like the seal without another man's reputation attached to everything above it."
+      }
+    ],
+    "smoke_road_opening": [
+      {
+        "id": "original",
+        "text": "With greenskin raiders abroad, {militia} has begun studying every ridge. At a fork he points beyond the road toward a distant keep.\n\n\"Smoke there yesterday. A long column of it.\"\n\n{carter} looks at the slope. \"There are charcoal burners up there. That may be all it was.\"\n\nHe points to the rougher track across the fields. It avoids the ridge, but its wheel ruts are broken by old watercourses. {militia} would rather deal with a stuck cart than something watching from above."
+      }
+    ],
+    "smoke_road_decision": [
+      {
+        "id": "original",
+        "text": "The ridge is clear now. Neither man can show you what made yesterday's smoke."
+      }
+    ],
+    "pot_seat_opening": [
+      {
+        "id": "original",
+        "text": "{cook} has filled a bowl and set it aside for himself, but every time he reaches for it another man comes up to the pot. {fighter} has noticed.\n\n\"Sit down. I have stood in worse queues than this one. I can wait while you eat.\"\n\n{cook} fills the next bowl. \"They are standing here already.\"\n\n\"They can see the queue.\"\n\nAt that, the last man in it sits on a log. The man in front of him looks as if this might be contagious."
+      }
+    ],
+    "pot_seat_decision": [
+      {
+        "id": "original",
+        "text": "{cook} keeps the ladle moving, with his own supper cooling beside his elbow."
+      }
+    ],
+    "shared_verse_opening": [
+      {
+        "id": "original",
+        "text": "{first} has suggested a verse about the fight he and {second} shared recently. The lute player is willing, but {second} has put his cup down.\n\n\"Find another subject.\"\n\n\"I was only going to say we were there,\" {first} says.\n\n\"You start there. Then someone asks who hit whom, and by the end I have to argue with the tune.\"\n\nThe player picks a few notes and waits. {first} asks whether merely naming the two of them is too much now."
+      }
+    ],
+    "shared_verse_decision": [
+      {
+        "id": "original",
+        "text": "{second} rubs a finger around the cup rim instead of answering."
+      }
+    ],
+    "loaf_count_opening": [
+      {
+        "id": "original",
+        "text": "{miller} counts the small sacks on the baker's cart. One is missing. Behind him two workmen are carrying an oven door through a street suddenly too narrow for everyone's employment.\n\n\"Get the sack,\" he tells the baker.\n\n\"Which sack?\" someone calls from inside.\n\nThe miller looks at the baker. She looks at the blocked street. {hand} takes hold of the cart and suggests they finish the argument somewhere they are not being struck by an oven."
+      }
+    ],
+    "loaf_count_decision": [
+      {
+        "id": "original",
+        "text": "You can stay until the missing sack is fetched, or move the cart clear while {miller} remains to collect it. The door carriers have begun counting their own remaining patience aloud."
+      }
+    ],
+    "chore_stake_opening": [
+      {
+        "id": "original",
+        "text": "{gambler} has proposed a new stake for the board: the loser takes the winner's dawn watch. {monk} has stopped with a piece in his hand.\n\n\"He thinks I will refuse,\" {monk} says. \"I will play. But he takes my turn fetching the wash water if he loses as well.\"\n\n{gambler} says two duties for one is robbery.\n\n\"Then choose a stake you both have,\" {monk} tells him. \"We both need our bowls washed.\"\n\nThe men on the next watch have begun offering advice, none of it impartial."
+      }
+    ],
+    "chore_stake_decision": [
+      {
+        "id": "original",
+        "text": "{gambler} asks you to settle the stake before {monk} thinks of anything else."
+      }
+    ],
+    "candle_up_opening": [
+      {
+        "id": "original",
+        "text": "{seated} has nearly finished a letter when {mate} reaches for the candle.\n\n\"I dropped a button. It went under the bench.\"\n\nThe historian puts a hand around the candlestick. \"One line.\"\n\n\"You said one line before I dropped it.\"\n\n{mate} feels beneath the bench, catches his sleeve on a splinter and sits back. {seated} tries to write around the shadow his hand is making. They both look at you when the nib stops moving."
+      }
+    ],
+    "candle_up_decision": [
+      {
+        "id": "original",
+        "text": "There is enough candle left for both jobs. The argument is over which man gets to finish first."
+      }
+    ],
+    "next_gate_opening": [
+      {
+        "id": "original",
+        "text": "A stallholder asks whether his younger brother can walk behind your baggage as far as the gate. The fellow has his belongings in a sack and an anxious eye on the men outside the alehouse.\n\n\"They call it a debt,\" the stallholder says. \"He calls it dice that were loaded. I call it a reason for him to visit our aunt.\"\n\n{peddler} thinks letting him walk with the carts will end the matter. {knight} thinks the men by the alehouse will take it as an invitation to bring the matter to you.\n\nThe young man says he will keep well back."
+      }
+    ],
+    "next_gate_decision": [
+      {
+        "id": "original",
+        "text": "He can make his own way from the gate if you can get him that far."
+      }
+    ],
+    "scrap_number_opening": [
+      {
+        "id": "original",
+        "text": "{historian} is copying a route when {messenger} puts a finger beside the distance.\n\n\"Two miles too many.\"\n\n\"For a man with no cart. This goes through the toll gate.\"\n\nThe former messenger knows the footpath behind the lime pits. The historian points at the baggage. Neither has accused the other of being unable to count, but they have arranged the conversation to make room for it."
+      }
+    ],
+    "scrap_number_decision": [
+      {
+        "id": "original",
+        "text": "The scrap barely holds the cart route. They can put the footpath on its back, or keep both routes in the company book with their uses clearly marked."
+      }
+    ],
+    "pack_fire_opening": [
+      {
+        "id": "original",
+        "text": "{carter} has laid the wet packs beside the fire. {thief} has pulled his back out of the line and is testing a hot patch of leather with his thumb.\n\n\"You will dry the hide hard enough to split it.\"\n\n\"Leave them wet and the seams will rot,\" {carter} answers. \"We have no sun to do this politely.\"\n\nThe nearest cord is beginning to smell warm. {thief} offers to empty the packs so they can be turned inside out; {carter} looks at everything already stacked for departure."
+      }
+    ],
+    "pack_fire_decision": [
+      {
+        "id": "original",
+        "text": "One pack needs moving at once. The rest need either more space or more work."
+      }
+    ],
+    "hem_or_cloth_opening": [
+      {
+        "id": "original",
+        "text": "{noble} points to the fraying edge of his cloak. {tailor} has found enough blue cloth to turn it, but wants to save the strip for mending the baggage.\n\n\"The cloak catches every time I climb onto the wagon,\" {noble} says. \"Another town and there will be nothing left to mend.\"\n\n{tailor} lifts the helmet that has been keeping the cloth from blowing away. \"Then stop climbing on it. That strip would patch three sack corners.\"\n\nThe shears lie between the red cloth and the blue. {noble} keeps his boot on the troublesome hem."
+      }
+    ],
+    "hem_or_cloth_decision": [
+      {
+        "id": "original",
+        "text": "{tailor} waits for you to choose which repair comes first."
+      }
+    ],
+    "half_shave_opening": [
+      {
+        "id": "original",
+        "text": "The barber has cleared one cheek of {knight}'s face. He pauses with the razor while his boy holds the helmet out of the way.\n\n\"Twenty crowns for the rest. As agreed.\"\n\n{knight} feels through his pouch, looks inside it, and looks at {mate}.\n\n\"The captain will advance it.\"\n\n{mate} leans close enough to examine the finished cheek. \"For twenty, he ought to have left you the useful half of the beard.\"\n\nThe barber waits. His boy is beginning to find the helmet heavy."
+      }
+    ],
+    "half_shave_decision": [
+      {
+        "id": "original",
+        "text": "{knight} asks you to pay the twenty crowns from the company chest."
+      }
+    ],
+    "bare_knock_opening": [
+      {
+        "id": "original",
+        "text": "{deserter} catches the rim of {militia}'s shield before it reaches the cottage door.\n\n\"Use your knuckles. They see that coming through the window, they will hide the bucket.\"\n\n\"And if there is a dog behind it?\" {militia} asks.\n\n\"Then you will have fetched a shield to ask a dog for water.\"\n\nA shutter clicks above them. Whoever is inside has certainly heard the discussion, but the door stays shut."
+      }
+    ],
+    "bare_knock_decision": [
+      {
+        "id": "original",
+        "text": "{militia} gives you the look of a man who would rather be ordered to do a foolish thing than choose it himself."
+      }
+    ],
+    "sack_mouth_opening": [
+      {
+        "id": "original",
+        "text": "The stallholder catches {hand} by the basket handle as he turns toward the company carts.\n\n\"The turnips were sold. The basket was lent.\"\n\n{hand} points down the street. \"I will empty it at the cart.\"\n\n\"That is where everyone empties them. Apparently the baskets prefer it there.\"\n\n{peddler} tells her he will bring it back himself. She asks whether that means before the company leaves. He says yes, then looks at you for help getting the basket out of her hand."
+      }
+    ],
+    "sack_mouth_decision": [
+      {
+        "id": "original",
+        "text": "{hand} has a spare cloth over his shoulder. It would hold the turnips, though he has been keeping it clean."
+      }
+    ],
+    "dry_claim_opening": [
+      {
+        "id": "original",
+        "text": "The dry blanket is stretched between {newer} and {longer}. Neither is pulling very hard yet. Behind them a second blanket drips from the baggage.\n\n\"I packed this one away before the rain,\" {longer} says. \"He left his where the water runs.\"\n\n\"I was told to unload,\" {newer} answers. \"I took the dry one off. Nobody put a name on it.\"\n\n{longer} looks at you. \"I had my own way of keeping it dry before we started sharing everything.\""
+      }
+    ],
+    "dry_claim_decision": [
+      {
+        "id": "original",
+        "text": "The wet blanket needs hanging whichever man gets this one."
+      }
+    ],
+    "snagged_rope_opening": [
+      {
+        "id": "original",
+        "text": "Beside a stopped cart, {miner} watches a teamster work another turn into the knot around his load.\n\n\"You can finish that with one loop,\" the former caravan hand says. \"It will hold just as well.\"\n\n\"This one holds.\"\n\nThe teamster keeps winding. {miner} reaches toward the rope to show him, but {monk} catches his sleeve.\n\n\"He heard you.\"\n\n\"He could be finished by now.\"\n\nThe teamster looks at the hand nearing his rope, then at you. He has not asked anybody to tie his load."
+      }
+    ],
+    "snagged_rope_decision": [
+      {
+        "id": "original",
+        "text": "There is a loose end long enough for a demonstration. {miner} holds it out, waiting to see whether you will support the lesson."
+      }
+    ]
+  }
+}

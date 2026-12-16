@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_odd_boot",
+  "title": "The Odd Boot",
+  "image": "gfx/ui/events/ne_hundred_fires.png",
+  "rarity": "common",
+  "family": "camp_stores",
+  "tags": [
+    "camp",
+    "night",
+    "records"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 6,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "night"
+  },
+  "participants": [
+    {
+      "id": "clerk",
+      "query": "any",
+      "backgrounds": [
+        "background.servant"
+      ]
+    },
+    {
+      "id": "owner",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "odd_boot_opening",
+    "odd_boot_decision"
+  ],
+  "choices": [
+    {
+      "id": "notch",
+      "label": "Mark the missing boot and finish the count.",
+      "text": "{clerk} cuts a notch beside {owner}'s mark. {owner} takes the lone boot and puts it on his blanket.\n\n\"If it turns up,\" he says, \"I want that notch cut out.\"\n\n{clerk} points out how thin the stick would become if he did that for every lost thing that later returned. {owner} goes to look under the cart.",
+      "effects": []
+    },
+    {
+      "id": "again",
+      "label": "Look for it before marking anyone short.",
+      "text": "You lift the water bucket. There is the other boot, folded beneath it to stop it rocking.\n\n{owner} snatches it away. The bucket rocks. {clerk} puts a stone under it and finishes his count without using the knife.\n\n{owner} checks inside both boots before pulling them on.",
+      "effects": []
+    }
+  ],
+  "template": "odd_boot",
+  "tone": "wry",
+  "length": "short",
+  "review": {
+    "brief": "A shared kit count misidentifies a misplaced boot. The captain chooses finishing the count or searching now, without unsupported native pay deductions.",
+    "status": "sampled",
+    "reviewer": "Codex editorial revision; independent root review pending",
+    "notes": "Complete prompt and both outcomes rewritten from the implementation candidate. Native acceptance and human taste remain unclaimed."
+  }
+}

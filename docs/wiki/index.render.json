@@ -1,0 +1,3734 @@
+{
+  "source": "README.md",
+  "title": "Narrative Expansion wiki",
+  "headings": [
+    {
+      "depth": 1,
+      "text": "Narrative Expansion wiki",
+      "id": "narrative-expansion-wiki"
+    },
+    {
+      "depth": 2,
+      "text": "Contents",
+      "id": "contents"
+    },
+    {
+      "depth": 2,
+      "text": "Installation and optional mods",
+      "id": "installation-and-optional-mods"
+    },
+    {
+      "depth": 2,
+      "text": "Story pacing and settings",
+      "id": "story-pacing-and-settings"
+    },
+    {
+      "depth": 2,
+      "text": "The Ashen Oath",
+      "id": "the-ashen-oath"
+    },
+    {
+      "depth": 3,
+      "text": "Remembered Cut",
+      "id": "remembered-cut"
+    },
+    {
+      "depth": 2,
+      "text": "The Last Yew",
+      "id": "the-last-yew"
+    },
+    {
+      "depth": 2,
+      "text": "Three road weapons",
+      "id": "three-road-weapons"
+    },
+    {
+      "depth": 3,
+      "text": "The Last Due",
+      "id": "the-last-due"
+    },
+    {
+      "depth": 3,
+      "text": "The Blacksmith's Hammer",
+      "id": "the-blacksmiths-hammer"
+    },
+    {
+      "depth": 3,
+      "text": "The Coffin Knife",
+      "id": "the-coffin-knife"
+    },
+    {
+      "depth": 2,
+      "text": "All equipment and artifact recoveries",
+      "id": "all-equipment-and-artifact-recoveries"
+    },
+    {
+      "depth": 3,
+      "text": "The Ashen Oath",
+      "id": "the-ashen-oath-1"
+    },
+    {
+      "depth": 3,
+      "text": "The Road Warden's Sword",
+      "id": "the-road-wardens-sword"
+    },
+    {
+      "depth": 3,
+      "text": "Nine Notches",
+      "id": "nine-notches"
+    },
+    {
+      "depth": 3,
+      "text": "Last Man's Falchion",
+      "id": "last-mans-falchion"
+    },
+    {
+      "depth": 3,
+      "text": "Bridgekeeper's Spear",
+      "id": "bridgekeepers-spear"
+    },
+    {
+      "depth": 3,
+      "text": "Ashglass Crossbow",
+      "id": "ashglass-crossbow"
+    },
+    {
+      "depth": 3,
+      "text": "The Late Bell",
+      "id": "the-late-bell"
+    },
+    {
+      "depth": 3,
+      "text": "Mournmail",
+      "id": "mournmail"
+    },
+    {
+      "depth": 3,
+      "text": "Pilgrim's Coat",
+      "id": "pilgrims-coat"
+    },
+    {
+      "depth": 3,
+      "text": "The Tollkeeper's Coat",
+      "id": "the-tollkeepers-coat"
+    },
+    {
+      "depth": 3,
+      "text": "The Third Face",
+      "id": "the-third-face"
+    },
+    {
+      "depth": 3,
+      "text": "The Hollow King's Buckler",
+      "id": "the-hollow-kings-buckler"
+    },
+    {
+      "depth": 3,
+      "text": "Watchman's Token",
+      "id": "watchmans-token"
+    },
+    {
+      "depth": 3,
+      "text": "Saint's Rib",
+      "id": "saints-rib"
+    },
+    {
+      "depth": 3,
+      "text": "Pearlshell Plates",
+      "id": "pearlshell-plates"
+    },
+    {
+      "depth": 3,
+      "text": "The Last Yew",
+      "id": "the-last-yew-1"
+    },
+    {
+      "depth": 2,
+      "text": "Backgrounds and recruits",
+      "id": "backgrounds-and-recruits"
+    },
+    {
+      "depth": 2,
+      "text": "Company life and personal stories",
+      "id": "company-life-and-personal-stories"
+    },
+    {
+      "depth": 3,
+      "text": "Unequal pay and the hundred-day promise",
+      "id": "unequal-pay-and-the-hundred-day-promise"
+    },
+    {
+      "depth": 2,
+      "text": "Traits and earned lessons",
+      "id": "traits-and-earned-lessons"
+    },
+    {
+      "depth": 2,
+      "text": "Beyond the Last Tale",
+      "id": "beyond-the-last-tale"
+    },
+    {
+      "depth": 2,
+      "text": "The Court of Nine",
+      "id": "the-court-of-nine"
+    },
+    {
+      "depth": 2,
+      "text": "The House of the Third Witness",
+      "id": "the-house-of-the-third-witness"
+    },
+    {
+      "depth": 2,
+      "text": "The Old Craft",
+      "id": "the-old-craft"
+    },
+    {
+      "depth": 3,
+      "text": "Staters and recovered formulae",
+      "id": "staters-and-recovered-formulae"
+    },
+    {
+      "depth": 3,
+      "text": "Foundation treatments",
+      "id": "foundation-treatments"
+    },
+    {
+      "depth": 3,
+      "text": "Stillwater, habitat and Pearlshell Plates",
+      "id": "stillwater-habitat-and-pearlshell-plates"
+    },
+    {
+      "depth": 3,
+      "text": "Otmar and the scholar's other work",
+      "id": "otmar-and-the-scholars-other-work"
+    },
+    {
+      "depth": 2,
+      "text": "Optional company and Exchange connections",
+      "id": "optional-company-and-exchange-connections"
+    },
+    {
+      "depth": 2,
+      "text": "Every authored event",
+      "id": "every-authored-event"
+    },
+    {
+      "depth": 3,
+      "text": "The Fallen Gallery",
+      "id": "the-fallen-gallery"
+    },
+    {
+      "depth": 3,
+      "text": "A Bad Measure",
+      "id": "a-bad-measure"
+    },
+    {
+      "depth": 3,
+      "text": "The Last Wedge",
+      "id": "the-last-wedge"
+    },
+    {
+      "depth": 3,
+      "text": "Unbadged",
+      "id": "unbadged"
+    },
+    {
+      "depth": 3,
+      "text": "A Man He Arrested",
+      "id": "a-man-he-arrested"
+    },
+    {
+      "depth": 3,
+      "text": "Witness Without a Seal",
+      "id": "witness-without-a-seal"
+    },
+    {
+      "depth": 3,
+      "text": "The Banner in the Sack",
+      "id": "the-banner-in-the-sack"
+    },
+    {
+      "depth": 3,
+      "text": "A Place in the Rear",
+      "id": "a-place-in-the-rear"
+    },
+    {
+      "depth": 3,
+      "text": "The Names at Supper",
+      "id": "the-names-at-supper"
+    },
+    {
+      "depth": 3,
+      "text": "Names Under the Banner",
+      "id": "names-under-the-banner"
+    },
+    {
+      "depth": 3,
+      "text": "The Empty Place",
+      "id": "the-empty-place"
+    },
+    {
+      "depth": 3,
+      "text": "What Remains of the Company",
+      "id": "what-remains-of-the-company"
+    },
+    {
+      "depth": 3,
+      "text": "The Stranger by the Road",
+      "id": "the-stranger-by-the-road"
+    },
+    {
+      "depth": 3,
+      "text": "A Coin for the Ferryman",
+      "id": "a-coin-for-the-ferryman"
+    },
+    {
+      "depth": 3,
+      "text": "The Cost of Applause",
+      "id": "the-cost-of-applause"
+    },
+    {
+      "depth": 3,
+      "text": "A Hundred Fires",
+      "id": "a-hundred-fires"
+    },
+    {
+      "depth": 3,
+      "text": "A Stitch Left Open",
+      "id": "a-stitch-left-open"
+    },
+    {
+      "depth": 3,
+      "text": "Count the Packs",
+      "id": "count-the-packs"
+    },
+    {
+      "depth": 3,
+      "text": "The Name Behind the Boast",
+      "id": "the-name-behind-the-boast"
+    },
+    {
+      "depth": 3,
+      "text": "The Dry Blanket",
+      "id": "the-dry-blanket"
+    },
+    {
+      "depth": 3,
+      "text": "Water in the Basin",
+      "id": "water-in-the-basin"
+    },
+    {
+      "depth": 3,
+      "text": "Tools for the Dead",
+      "id": "tools-for-the-dead"
+    },
+    {
+      "depth": 3,
+      "text": "The Broken Ferry",
+      "id": "the-broken-ferry"
+    },
+    {
+      "depth": 3,
+      "text": "The Wrong Colours",
+      "id": "the-wrong-colours"
+    },
+    {
+      "depth": 3,
+      "text": "The Shield and the Door",
+      "id": "the-shield-and-the-door"
+    },
+    {
+      "depth": 3,
+      "text": "Ten Breaths Before the Shot",
+      "id": "ten-breaths-before-the-shot"
+    },
+    {
+      "depth": 3,
+      "text": "A Blade Above the Clouds",
+      "id": "a-blade-above-the-clouds"
+    },
+    {
+      "depth": 3,
+      "text": "The Ashen Oath",
+      "id": "the-ashen-oath-2"
+    },
+    {
+      "depth": 3,
+      "text": "Beyond the Last Tale",
+      "id": "beyond-the-last-tale-1"
+    },
+    {
+      "depth": 3,
+      "text": "Beyond the Last Tale",
+      "id": "beyond-the-last-tale-2"
+    },
+    {
+      "depth": 3,
+      "text": "Beyond the Last Tale",
+      "id": "beyond-the-last-tale-3"
+    },
+    {
+      "depth": 3,
+      "text": "Beyond the Last Tale",
+      "id": "beyond-the-last-tale-4"
+    },
+    {
+      "depth": 3,
+      "text": "Beyond the Last Tale",
+      "id": "beyond-the-last-tale-5"
+    },
+    {
+      "depth": 3,
+      "text": "A Rubbing of Nine Chairs",
+      "id": "a-rubbing-of-nine-chairs"
+    },
+    {
+      "depth": 3,
+      "text": "The Court of Nine",
+      "id": "the-court-of-nine-1"
+    },
+    {
+      "depth": 3,
+      "text": "Shirts on the Far Bank",
+      "id": "shirts-on-the-far-bank"
+    },
+    {
+      "depth": 3,
+      "text": "King of the Stone",
+      "id": "king-of-the-stone"
+    },
+    {
+      "depth": 3,
+      "text": "The Last Onion",
+      "id": "the-last-onion"
+    },
+    {
+      "depth": 3,
+      "text": "A Copper on the Post",
+      "id": "a-copper-on-the-post"
+    },
+    {
+      "depth": 3,
+      "text": "A Verse Too Many",
+      "id": "a-verse-too-many"
+    },
+    {
+      "depth": 3,
+      "text": "What the Letter Says",
+      "id": "what-the-letter-says"
+    },
+    {
+      "depth": 3,
+      "text": "Bones in a Helmet",
+      "id": "bones-in-a-helmet"
+    },
+    {
+      "depth": 3,
+      "text": "The Cart in the Mire",
+      "id": "the-cart-in-the-mire"
+    },
+    {
+      "depth": 3,
+      "text": "The Wrong Password",
+      "id": "the-wrong-password"
+    },
+    {
+      "depth": 3,
+      "text": "A Supper of Knuckles",
+      "id": "a-supper-of-knuckles"
+    },
+    {
+      "depth": 3,
+      "text": "The Red Book",
+      "id": "the-red-book"
+    },
+    {
+      "depth": 3,
+      "text": "The Man Who Fenced the Rain",
+      "id": "the-man-who-fenced-the-rain"
+    },
+    {
+      "depth": 3,
+      "text": "The Bell Beneath the Earth",
+      "id": "the-bell-beneath-the-earth"
+    },
+    {
+      "depth": 3,
+      "text": "The Man Under His Own Stone",
+      "id": "the-man-under-his-own-stone"
+    },
+    {
+      "depth": 3,
+      "text": "A Sword for the Wrong Grave",
+      "id": "a-sword-for-the-wrong-grave"
+    },
+    {
+      "depth": 3,
+      "text": "The Seamstress at the Tollhouse",
+      "id": "the-seamstress-at-the-tollhouse"
+    },
+    {
+      "depth": 3,
+      "text": "A Stone for Every Sin",
+      "id": "a-stone-for-every-sin"
+    },
+    {
+      "depth": 3,
+      "text": "No Pay for the Dead",
+      "id": "no-pay-for-the-dead"
+    },
+    {
+      "depth": 3,
+      "text": "Breath in the Black",
+      "id": "breath-in-the-black"
+    },
+    {
+      "depth": 3,
+      "text": "The Road the Map Forgot",
+      "id": "the-road-the-map-forgot"
+    },
+    {
+      "depth": 3,
+      "text": "A Pin for the Current",
+      "id": "a-pin-for-the-current"
+    },
+    {
+      "depth": 3,
+      "text": "The Woman in the Dry Well",
+      "id": "the-woman-in-the-dry-well"
+    },
+    {
+      "depth": 3,
+      "text": "One More Bowl",
+      "id": "one-more-bowl"
+    },
+    {
+      "depth": 3,
+      "text": "The Quarry Court",
+      "id": "the-quarry-court"
+    },
+    {
+      "depth": 3,
+      "text": "The Barber's Third Face",
+      "id": "the-barbers-third-face"
+    },
+    {
+      "depth": 3,
+      "text": "A Soldier Without Scars",
+      "id": "a-soldier-without-scars"
+    },
+    {
+      "depth": 3,
+      "text": "A Chorus Without a Patron",
+      "id": "a-chorus-without-a-patron"
+    },
+    {
+      "depth": 3,
+      "text": "The Rope Above the Ruts",
+      "id": "the-rope-above-the-ruts"
+    },
+    {
+      "depth": 3,
+      "text": "A Chorus for Worn Boots",
+      "id": "a-chorus-for-worn-boots"
+    },
+    {
+      "depth": 3,
+      "text": "The Song He Does Not Finish",
+      "id": "the-song-he-does-not-finish"
+    },
+    {
+      "depth": 3,
+      "text": "A Needle Through the Rain",
+      "id": "a-needle-through-the-rain"
+    },
+    {
+      "depth": 3,
+      "text": "Before the Second Bell",
+      "id": "before-the-second-bell"
+    },
+    {
+      "depth": 3,
+      "text": "A Name That Rings",
+      "id": "a-name-that-rings"
+    },
+    {
+      "depth": 3,
+      "text": "Leave Out the Refrain",
+      "id": "leave-out-the-refrain"
+    },
+    {
+      "depth": 3,
+      "text": "The Man Before the Name",
+      "id": "the-man-before-the-name"
+    },
+    {
+      "depth": 3,
+      "text": "A Crown in Every Chorus",
+      "id": "a-crown-in-every-chorus"
+    },
+    {
+      "depth": 3,
+      "text": "His First Camps",
+      "id": "his-first-camps"
+    },
+    {
+      "depth": 3,
+      "text": "Relieved at Dawn",
+      "id": "relieved-at-dawn"
+    },
+    {
+      "depth": 3,
+      "text": "Room for One More",
+      "id": "room-for-one-more"
+    },
+    {
+      "depth": 3,
+      "text": "The Crossing on Dry Land",
+      "id": "the-crossing-on-dry-land"
+    },
+    {
+      "depth": 3,
+      "text": "The Name at Muster",
+      "id": "the-name-at-muster"
+    },
+    {
+      "depth": 3,
+      "text": "The Bandage He Kept",
+      "id": "the-bandage-he-kept"
+    },
+    {
+      "depth": 3,
+      "text": "The Ninth Place",
+      "id": "the-ninth-place"
+    },
+    {
+      "depth": 3,
+      "text": "One Too Many at Supper",
+      "id": "one-too-many-at-supper"
+    },
+    {
+      "depth": 3,
+      "text": "Same Fire, Different Pay",
+      "id": "same-fire-different-pay"
+    },
+    {
+      "depth": 3,
+      "text": "A Hundred Days Is a Long Promise",
+      "id": "a-hundred-days-is-a-long-promise"
+    },
+    {
+      "depth": 3,
+      "text": "The Timber Account",
+      "id": "the-timber-account"
+    },
+    {
+      "depth": 3,
+      "text": "A Name on the Roll",
+      "id": "a-name-on-the-roll"
+    },
+    {
+      "depth": 3,
+      "text": "The Defeated Banner",
+      "id": "the-defeated-banner"
+    },
+    {
+      "depth": 3,
+      "text": "The Survey Book",
+      "id": "the-survey-book"
+    },
+    {
+      "depth": 3,
+      "text": "A Name Across the Fire",
+      "id": "a-name-across-the-fire"
+    },
+    {
+      "depth": 3,
+      "text": "Before the News Goes Round",
+      "id": "before-the-news-goes-round"
+    },
+    {
+      "depth": 3,
+      "text": "One Clean Bandage",
+      "id": "one-clean-bandage"
+    },
+    {
+      "depth": 3,
+      "text": "The Posted Account",
+      "id": "the-posted-account"
+    },
+    {
+      "depth": 3,
+      "text": "The Posted Account",
+      "id": "the-posted-account-1"
+    },
+    {
+      "depth": 3,
+      "text": "The Posted Account",
+      "id": "the-posted-account-2"
+    },
+    {
+      "depth": 3,
+      "text": "The Posted Account",
+      "id": "the-posted-account-3"
+    },
+    {
+      "depth": 3,
+      "text": "The Mark on the Stone",
+      "id": "the-mark-on-the-stone"
+    },
+    {
+      "depth": 3,
+      "text": "The Mark on the Stone",
+      "id": "the-mark-on-the-stone-1"
+    },
+    {
+      "depth": 3,
+      "text": "The Mark on the Stone",
+      "id": "the-mark-on-the-stone-2"
+    },
+    {
+      "depth": 3,
+      "text": "What the Lane Heard",
+      "id": "what-the-lane-heard"
+    },
+    {
+      "depth": 3,
+      "text": "What the Lane Heard",
+      "id": "what-the-lane-heard-1"
+    },
+    {
+      "depth": 3,
+      "text": "What the Lane Heard",
+      "id": "what-the-lane-heard-2"
+    },
+    {
+      "depth": 2,
+      "text": "Every camp vignette",
+      "id": "every-camp-vignette"
+    },
+    {
+      "depth": 3,
+      "text": "A Clean Strip",
+      "id": "a-clean-strip"
+    },
+    {
+      "depth": 3,
+      "text": "Bare Hand on the Door",
+      "id": "bare-hand-on-the-door"
+    },
+    {
+      "depth": 3,
+      "text": "The Last Move",
+      "id": "the-last-move"
+    },
+    {
+      "depth": 3,
+      "text": "A Borrowed Cup",
+      "id": "a-borrowed-cup"
+    },
+    {
+      "depth": 3,
+      "text": "The Boundary Stone",
+      "id": "the-boundary-stone"
+    },
+    {
+      "depth": 3,
+      "text": "A Turn at the Target",
+      "id": "a-turn-at-the-target"
+    },
+    {
+      "depth": 3,
+      "text": "The Bigger Bowl",
+      "id": "the-bigger-bowl"
+    },
+    {
+      "depth": 3,
+      "text": "A Little Light",
+      "id": "a-little-light"
+    },
+    {
+      "depth": 3,
+      "text": "Not for a Watch",
+      "id": "not-for-a-watch"
+    },
+    {
+      "depth": 3,
+      "text": "The Bucket Below",
+      "id": "the-bucket-below"
+    },
+    {
+      "depth": 3,
+      "text": "The Clasp Weight",
+      "id": "the-clasp-weight"
+    },
+    {
+      "depth": 3,
+      "text": "Before the Bread",
+      "id": "before-the-bread"
+    },
+    {
+      "depth": 3,
+      "text": "The Copper Disk",
+      "id": "the-copper-disk"
+    },
+    {
+      "depth": 3,
+      "text": "The Right of Way",
+      "id": "the-right-of-way"
+    },
+    {
+      "depth": 3,
+      "text": "Twenty Crowns for the Cup",
+      "id": "twenty-crowns-for-the-cup"
+    },
+    {
+      "depth": 3,
+      "text": "The Cup at First Light",
+      "id": "the-cup-at-first-light"
+    },
+    {
+      "depth": 3,
+      "text": "Who Holds the Lantern?",
+      "id": "who-holds-the-lantern"
+    },
+    {
+      "depth": 3,
+      "text": "Not That Word",
+      "id": "not-that-word"
+    },
+    {
+      "depth": 3,
+      "text": "The Drinking Basin",
+      "id": "the-drinking-basin"
+    },
+    {
+      "depth": 3,
+      "text": "The Dry Blanket",
+      "id": "the-dry-blanket-1"
+    },
+    {
+      "depth": 3,
+      "text": "Before His Supper Cools",
+      "id": "before-his-supper-cools"
+    },
+    {
+      "depth": 3,
+      "text": "A Place at Supper",
+      "id": "a-place-at-supper"
+    },
+    {
+      "depth": 3,
+      "text": "Something in the Flour",
+      "id": "something-in-the-flour"
+    },
+    {
+      "depth": 3,
+      "text": "The Borrowed Pot",
+      "id": "the-borrowed-pot"
+    },
+    {
+      "depth": 3,
+      "text": "The Green Plank",
+      "id": "the-green-plank"
+    },
+    {
+      "depth": 3,
+      "text": "The Grip",
+      "id": "the-grip"
+    },
+    {
+      "depth": 3,
+      "text": "Half a Shave",
+      "id": "half-a-shave"
+    },
+    {
+      "depth": 3,
+      "text": "Half Speed",
+      "id": "half-speed"
+    },
+    {
+      "depth": 3,
+      "text": "The Wrong Three Marks",
+      "id": "the-wrong-three-marks"
+    },
+    {
+      "depth": 3,
+      "text": "Under the Rim",
+      "id": "under-the-rim"
+    },
+    {
+      "depth": 3,
+      "text": "A Finger of Blue",
+      "id": "a-finger-of-blue"
+    },
+    {
+      "depth": 3,
+      "text": "The Knot Beneath the Load",
+      "id": "the-knot-beneath-the-load"
+    },
+    {
+      "depth": 3,
+      "text": "A Draught Through the Kiln",
+      "id": "a-draught-through-the-kiln"
+    },
+    {
+      "depth": 3,
+      "text": "The Lee of the Kiln",
+      "id": "the-lee-of-the-kiln"
+    },
+    {
+      "depth": 3,
+      "text": "The Wood Underneath",
+      "id": "the-wood-underneath"
+    },
+    {
+      "depth": 3,
+      "text": "The Knife at the Fire",
+      "id": "the-knife-at-the-fire"
+    },
+    {
+      "depth": 3,
+      "text": "A Light for the Latecomers",
+      "id": "a-light-for-the-latecomers"
+    },
+    {
+      "depth": 3,
+      "text": "The Letter He Still Has",
+      "id": "the-letter-he-still-has"
+    },
+    {
+      "depth": 3,
+      "text": "One More Line",
+      "id": "one-more-line"
+    },
+    {
+      "depth": 3,
+      "text": "The Missing Sack",
+      "id": "the-missing-sack"
+    },
+    {
+      "depth": 3,
+      "text": "Where the Price Ends",
+      "id": "where-the-price-ends"
+    },
+    {
+      "depth": 3,
+      "text": "The Leaning Load",
+      "id": "the-leaning-load"
+    },
+    {
+      "depth": 3,
+      "text": "The Morning Word",
+      "id": "the-morning-word"
+    },
+    {
+      "depth": 3,
+      "text": "Before the Column Moves",
+      "id": "before-the-column-moves"
+    },
+    {
+      "depth": 3,
+      "text": "To the Next Gate",
+      "id": "to-the-next-gate"
+    },
+    {
+      "depth": 3,
+      "text": "The Odd Boot",
+      "id": "the-odd-boot"
+    },
+    {
+      "depth": 3,
+      "text": "The Name in the Chorus",
+      "id": "the-name-in-the-chorus"
+    },
+    {
+      "depth": 3,
+      "text": "One at a Time",
+      "id": "one-at-a-time"
+    },
+    {
+      "depth": 3,
+      "text": "The Purse on the Crate",
+      "id": "the-purse-on-the-crate"
+    },
+    {
+      "depth": 3,
+      "text": "The Oven Door",
+      "id": "the-oven-door"
+    },
+    {
+      "depth": 3,
+      "text": "The Name He Uses",
+      "id": "the-name-he-uses"
+    },
+    {
+      "depth": 3,
+      "text": "Off the Fire",
+      "id": "off-the-fire"
+    },
+    {
+      "depth": 3,
+      "text": "A Place for Everything",
+      "id": "a-place-for-everything"
+    },
+    {
+      "depth": 3,
+      "text": "Beside the New Seal",
+      "id": "beside-the-new-seal"
+    },
+    {
+      "depth": 3,
+      "text": "The Point Stays",
+      "id": "the-point-stays"
+    },
+    {
+      "depth": 3,
+      "text": "Sit With the Pot",
+      "id": "sit-with-the-pot"
+    },
+    {
+      "depth": 3,
+      "text": "Behind the Line",
+      "id": "behind-the-line"
+    },
+    {
+      "depth": 3,
+      "text": "Under the Bedroom",
+      "id": "under-the-bedroom"
+    },
+    {
+      "depth": 3,
+      "text": "A Little Maintenance",
+      "id": "a-little-maintenance"
+    },
+    {
+      "depth": 3,
+      "text": "The Second Track",
+      "id": "the-second-track"
+    },
+    {
+      "depth": 3,
+      "text": "A Poor Net",
+      "id": "a-poor-net"
+    },
+    {
+      "depth": 3,
+      "text": "The Shirt on the Bank",
+      "id": "the-shirt-on-the-bank"
+    },
+    {
+      "depth": 3,
+      "text": "Between Halts",
+      "id": "between-halts"
+    },
+    {
+      "depth": 3,
+      "text": "The Borrowed Basket",
+      "id": "the-borrowed-basket"
+    },
+    {
+      "depth": 3,
+      "text": "Salt in the Helmet",
+      "id": "salt-in-the-helmet"
+    },
+    {
+      "depth": 3,
+      "text": "Tomorrow's Meat",
+      "id": "tomorrows-meat"
+    },
+    {
+      "depth": 3,
+      "text": "The Saved Fat",
+      "id": "the-saved-fat"
+    },
+    {
+      "depth": 3,
+      "text": "The Number on the Scrap",
+      "id": "the-number-on-the-scrap"
+    },
+    {
+      "depth": 3,
+      "text": "Before Anyone Eats",
+      "id": "before-anyone-eats"
+    },
+    {
+      "depth": 3,
+      "text": "Turn the Page",
+      "id": "turn-the-page"
+    },
+    {
+      "depth": 3,
+      "text": "Leave That Fight Out",
+      "id": "leave-that-fight-out"
+    },
+    {
+      "depth": 3,
+      "text": "Sideways Through",
+      "id": "sideways-through"
+    },
+    {
+      "depth": 3,
+      "text": "The Short Nails",
+      "id": "the-short-nails"
+    },
+    {
+      "depth": 3,
+      "text": "A Short Account",
+      "id": "a-short-account"
+    },
+    {
+      "depth": 3,
+      "text": "The Captain's Loaf",
+      "id": "the-captains-loaf"
+    },
+    {
+      "depth": 3,
+      "text": "The Short Rope",
+      "id": "the-short-rope"
+    },
+    {
+      "depth": 3,
+      "text": "The Spare Shroud",
+      "id": "the-spare-shroud"
+    },
+    {
+      "depth": 3,
+      "text": "Under the Strap",
+      "id": "under-the-strap"
+    },
+    {
+      "depth": 3,
+      "text": "A Small Purchase",
+      "id": "a-small-purchase"
+    },
+    {
+      "depth": 3,
+      "text": "Smoke on the Castle Road",
+      "id": "smoke-on-the-castle-road"
+    },
+    {
+      "depth": 3,
+      "text": "Unasked Advice",
+      "id": "unasked-advice"
+    },
+    {
+      "depth": 3,
+      "text": "The Cord on the Pack",
+      "id": "the-cord-on-the-pack"
+    },
+    {
+      "depth": 3,
+      "text": "Ash for the Pots",
+      "id": "ash-for-the-pots"
+    },
+    {
+      "depth": 3,
+      "text": "The Spare Shovel",
+      "id": "the-spare-shovel"
+    },
+    {
+      "depth": 3,
+      "text": "An Empty Stall",
+      "id": "an-empty-stall"
+    },
+    {
+      "depth": 3,
+      "text": "Two Lists",
+      "id": "two-lists"
+    },
+    {
+      "depth": 3,
+      "text": "The Low Side of the Tent",
+      "id": "the-low-side-of-the-tent"
+    },
+    {
+      "depth": 3,
+      "text": "Two Cloths",
+      "id": "two-cloths"
+    },
+    {
+      "depth": 3,
+      "text": "The Unfinished Line",
+      "id": "the-unfinished-line"
+    },
+    {
+      "depth": 3,
+      "text": "The Stone in the Track",
+      "id": "the-stone-in-the-track"
+    },
+    {
+      "depth": 3,
+      "text": "The Flapping Corner",
+      "id": "the-flapping-corner"
+    },
+    {
+      "depth": 3,
+      "text": "The Last Dry Shirt",
+      "id": "the-last-dry-shirt"
+    },
+    {
+      "depth": 3,
+      "text": "The Password Was Too Long",
+      "id": "the-password-was-too-long"
+    },
+    {
+      "depth": 3,
+      "text": "The Crack in the Rim",
+      "id": "the-crack-in-the-rim"
+    },
+    {
+      "depth": 3,
+      "text": "The Wet Sack",
+      "id": "the-wet-sack"
+    },
+    {
+      "depth": 3,
+      "text": "The Hand at the Wheel",
+      "id": "the-hand-at-the-wheel"
+    },
+    {
+      "depth": 3,
+      "text": "The Word Along the File",
+      "id": "the-word-along-the-file"
+    },
+    {
+      "depth": 3,
+      "text": "Days He Saw",
+      "id": "days-he-saw"
+    },
+    {
+      "depth": 3,
+      "text": "The Added Line",
+      "id": "the-added-line"
+    },
+    {
+      "depth": 3,
+      "text": "The Yard",
+      "id": "the-yard"
+    },
+    {
+      "depth": 2,
+      "text": "Location chapter screens",
+      "id": "location-chapter-screens"
+    },
+    {
+      "depth": 3,
+      "text": "Old Craft screens",
+      "id": "old-craft-screens"
+    },
+    {
+      "depth": 3,
+      "text": "House of the Third Witness screens",
+      "id": "house-of-the-third-witness-screens"
+    },
+    {
+      "depth": 2,
+      "text": "Images and source reference",
+      "id": "images-and-source-reference"
+    }
+  ],
+  "links": [
+    {
+      "source": "assets/gfx__ui__events__ne_ashen_oath_stone.png",
+      "rendered": "assets/gfx__ui__events__ne_ashen_oath_stone.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_artifact_last_yew.png",
+      "rendered": "assets/gfx__ui__events__ne_artifact_last_yew.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/96_last_due.json",
+      "rendered": "../../content/events/96_last_due.json",
+      "type": "link"
+    },
+    {
+      "source": "../../mod/scripts/items/weapons/ne_last_due.nut",
+      "rendered": "../../mod/scripts/items/weapons/ne_last_due.nut",
+      "type": "link"
+    },
+    {
+      "source": "../../content/events/97_blacksmiths_hammer.json",
+      "rendered": "../../content/events/97_blacksmiths_hammer.json",
+      "type": "link"
+    },
+    {
+      "source": "../../mod/scripts/items/weapons/ne_blacksmiths_hammer.nut",
+      "rendered": "../../mod/scripts/items/weapons/ne_blacksmiths_hammer.nut",
+      "type": "link"
+    },
+    {
+      "source": "../../content/events/98_coffin_knife.json",
+      "rendered": "../../content/events/98_coffin_knife.json",
+      "type": "link"
+    },
+    {
+      "source": "../../mod/scripts/items/weapons/ne_coffin_knife.nut",
+      "rendered": "../../mod/scripts/items/weapons/ne_coffin_knife.nut",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__items__weapons__melee__ne_ashen_oath_70x70.png",
+      "rendered": "assets/gfx__ui__items__weapons__melee__ne_ashen_oath_70x70.png",
+      "type": "image"
+    },
+    {
+      "source": "../../mod/scripts/items/weapons/ne_ashen_oath.nut",
+      "rendered": "../../mod/scripts/items/weapons/ne_ashen_oath.nut",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__items__weapons__melee__ne_road_warden_sword_70x70.png",
+      "rendered": "assets/gfx__ui__items__weapons__melee__ne_road_warden_sword_70x70.png",
+      "type": "image"
+    },
+    {
+      "source": "../../mod/scripts/items/weapons/ne_road_warden_sword.nut",
+      "rendered": "../../mod/scripts/items/weapons/ne_road_warden_sword.nut",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__items__weapons__melee__ne_nine_notches_70x70.png",
+      "rendered": "assets/gfx__ui__items__weapons__melee__ne_nine_notches_70x70.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/artifact_stories.json",
+      "rendered": "../../content/artifact_stories.json",
+      "type": "link"
+    },
+    {
+      "source": "../../mod/scripts/items/weapons/ne_nine_notches.nut",
+      "rendered": "../../mod/scripts/items/weapons/ne_nine_notches.nut",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__items__weapons__melee__ne_last_man_falchion_70x70.png",
+      "rendered": "assets/gfx__ui__items__weapons__melee__ne_last_man_falchion_70x70.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/artifact_stories.json",
+      "rendered": "../../content/artifact_stories.json",
+      "type": "link"
+    },
+    {
+      "source": "../../mod/scripts/items/weapons/ne_last_man_falchion.nut",
+      "rendered": "../../mod/scripts/items/weapons/ne_last_man_falchion.nut",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__items__weapons__melee__ne_bridgekeeper_spear_70x70.png",
+      "rendered": "assets/gfx__ui__items__weapons__melee__ne_bridgekeeper_spear_70x70.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/artifact_stories.json",
+      "rendered": "../../content/artifact_stories.json",
+      "type": "link"
+    },
+    {
+      "source": "../../mod/scripts/items/weapons/ne_bridgekeeper_spear.nut",
+      "rendered": "../../mod/scripts/items/weapons/ne_bridgekeeper_spear.nut",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__items__weapons__ranged__ne_ashglass_crossbow_70x70.png",
+      "rendered": "assets/gfx__ui__items__weapons__ranged__ne_ashglass_crossbow_70x70.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/artifact_stories.json",
+      "rendered": "../../content/artifact_stories.json",
+      "type": "link"
+    },
+    {
+      "source": "../../mod/scripts/items/weapons/ne_ashglass_crossbow.nut",
+      "rendered": "../../mod/scripts/items/weapons/ne_ashglass_crossbow.nut",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__items__weapons__melee__ne_late_bell_70x70.png",
+      "rendered": "assets/gfx__ui__items__weapons__melee__ne_late_bell_70x70.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/artifact_stories.json",
+      "rendered": "../../content/artifact_stories.json",
+      "type": "link"
+    },
+    {
+      "source": "../../mod/scripts/items/weapons/ne_late_bell.nut",
+      "rendered": "../../mod/scripts/items/weapons/ne_late_bell.nut",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__items__armor__ne_mournmail_70x70.png",
+      "rendered": "assets/gfx__ui__items__armor__ne_mournmail_70x70.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/artifact_stories.json",
+      "rendered": "../../content/artifact_stories.json",
+      "type": "link"
+    },
+    {
+      "source": "../../mod/scripts/items/armor/ne_mournmail.nut",
+      "rendered": "../../mod/scripts/items/armor/ne_mournmail.nut",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__items__armor__ne_pilgrims_coat_70x70.png",
+      "rendered": "assets/gfx__ui__items__armor__ne_pilgrims_coat_70x70.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/artifact_stories.json",
+      "rendered": "../../content/artifact_stories.json",
+      "type": "link"
+    },
+    {
+      "source": "../../mod/scripts/items/armor/ne_pilgrims_coat.nut",
+      "rendered": "../../mod/scripts/items/armor/ne_pilgrims_coat.nut",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__items__armor__ne_tollkeeper_coat_70x70.png",
+      "rendered": "assets/gfx__ui__items__armor__ne_tollkeeper_coat_70x70.png",
+      "type": "image"
+    },
+    {
+      "source": "../../mod/scripts/items/armor/ne_tollkeeper_coat.nut",
+      "rendered": "../../mod/scripts/items/armor/ne_tollkeeper_coat.nut",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__items__helmets__ne_third_face.png",
+      "rendered": "assets/gfx__ui__items__helmets__ne_third_face.png",
+      "type": "image"
+    },
+    {
+      "source": "../../mod/scripts/items/helmets/ne_third_face.nut",
+      "rendered": "../../mod/scripts/items/helmets/ne_third_face.nut",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__items__shields__ne_hollow_kings_buckler_70x70.png",
+      "rendered": "assets/gfx__ui__items__shields__ne_hollow_kings_buckler_70x70.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/artifact_stories.json",
+      "rendered": "../../content/artifact_stories.json",
+      "type": "link"
+    },
+    {
+      "source": "../../mod/scripts/items/shields/ne_hollow_kings_buckler.nut",
+      "rendered": "../../mod/scripts/items/shields/ne_hollow_kings_buckler.nut",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__items__accessory__ne_watchmans_token_70x70.png",
+      "rendered": "assets/gfx__ui__items__accessory__ne_watchmans_token_70x70.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/artifact_stories.json",
+      "rendered": "../../content/artifact_stories.json",
+      "type": "link"
+    },
+    {
+      "source": "../../mod/scripts/items/accessory/ne_watchmans_token.nut",
+      "rendered": "../../mod/scripts/items/accessory/ne_watchmans_token.nut",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__items__accessory__ne_saints_rib_70x70.png",
+      "rendered": "assets/gfx__ui__items__accessory__ne_saints_rib_70x70.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/artifact_stories.json",
+      "rendered": "../../content/artifact_stories.json",
+      "type": "link"
+    },
+    {
+      "source": "../../mod/scripts/items/accessory/ne_saints_rib.nut",
+      "rendered": "../../mod/scripts/items/accessory/ne_saints_rib.nut",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__items__armor_upgrades__ne_pearlshell_plates.png",
+      "rendered": "assets/gfx__ui__items__armor_upgrades__ne_pearlshell_plates.png",
+      "type": "image"
+    },
+    {
+      "source": "../../mod/scripts/items/armor_upgrades/ne_pearlshell_plates_upgrade.nut",
+      "rendered": "../../mod/scripts/items/armor_upgrades/ne_pearlshell_plates_upgrade.nut",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__items__weapons__ranged__ne_last_yew_70x70.png",
+      "rendered": "assets/gfx__ui__items__weapons__ranged__ne_last_yew_70x70.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/artifact_stories.json",
+      "rendered": "../../content/artifact_stories.json",
+      "type": "link"
+    },
+    {
+      "source": "../../mod/scripts/items/weapons/ne_last_yew.nut",
+      "rendered": "../../mod/scripts/items/weapons/ne_last_yew.nut",
+      "type": "link"
+    },
+    {
+      "source": "../../mod/scripts/skills/backgrounds/ne_corpse_carter_background.nut",
+      "rendered": "../../mod/scripts/skills/backgrounds/ne_corpse_carter_background.nut",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__backgrounds__ne_corpse_carter.png",
+      "rendered": "assets/gfx__ui__backgrounds__ne_corpse_carter.png",
+      "type": "image"
+    },
+    {
+      "source": "../../mod/scripts/skills/backgrounds/ne_tollboat_hand_background.nut",
+      "rendered": "../../mod/scripts/skills/backgrounds/ne_tollboat_hand_background.nut",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__backgrounds__ne_tollboat_hand.png",
+      "rendered": "assets/gfx__ui__backgrounds__ne_tollboat_hand.png",
+      "type": "image"
+    },
+    {
+      "source": "../../mod/scripts/skills/backgrounds/ne_disbanded_levy_background.nut",
+      "rendered": "../../mod/scripts/skills/backgrounds/ne_disbanded_levy_background.nut",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__backgrounds__ne_disbanded_levy.png",
+      "rendered": "assets/gfx__ui__backgrounds__ne_disbanded_levy.png",
+      "type": "image"
+    },
+    {
+      "source": "../../mod/scripts/skills/backgrounds/ne_stage1_roadside_stranger_background.nut",
+      "rendered": "../../mod/scripts/skills/backgrounds/ne_stage1_roadside_stranger_background.nut",
+      "type": "link"
+    },
+    {
+      "source": "../../mod/scripts/skills/backgrounds/ne_last_watchman_background.nut",
+      "rendered": "../../mod/scripts/skills/backgrounds/ne_last_watchman_background.nut",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__backgrounds__ne_last_watchman.png",
+      "rendered": "assets/gfx__ui__backgrounds__ne_last_watchman.png",
+      "type": "image"
+    },
+    {
+      "source": "../../mod/scripts/skills/backgrounds/ne_company_cantor_background.nut",
+      "rendered": "../../mod/scripts/skills/backgrounds/ne_company_cantor_background.nut",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__backgrounds__ne_company_cantor.png",
+      "rendered": "assets/gfx__ui__backgrounds__ne_company_cantor.png",
+      "type": "image"
+    },
+    {
+      "source": "../../mod/scripts/skills/backgrounds/ne_caravan_ropewalker_background.nut",
+      "rendered": "../../mod/scripts/skills/backgrounds/ne_caravan_ropewalker_background.nut",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__backgrounds__ne_caravan_ropewalker.png",
+      "rendered": "assets/gfx__ui__backgrounds__ne_caravan_ropewalker.png",
+      "type": "image"
+    },
+    {
+      "source": "../../mod/scripts/skills/backgrounds/ne_siege_sapper_background.nut",
+      "rendered": "../../mod/scripts/skills/backgrounds/ne_siege_sapper_background.nut",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__backgrounds__ne_siege_sapper.png",
+      "rendered": "assets/gfx__ui__backgrounds__ne_siege_sapper.png",
+      "type": "image"
+    },
+    {
+      "source": "../../mod/scripts/skills/backgrounds/ne_disgraced_bailiff_background.nut",
+      "rendered": "../../mod/scripts/skills/backgrounds/ne_disgraced_bailiff_background.nut",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__backgrounds__ne_disgraced_bailiff.png",
+      "rendered": "assets/gfx__ui__backgrounds__ne_disgraced_bailiff.png",
+      "type": "image"
+    },
+    {
+      "source": "../../mod/scripts/skills/backgrounds/ne_broken_banner_veteran_background.nut",
+      "rendered": "../../mod/scripts/skills/backgrounds/ne_broken_banner_veteran_background.nut",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__backgrounds__ne_broken_banner_veteran.png",
+      "rendered": "assets/gfx__ui__backgrounds__ne_broken_banner_veteran.png",
+      "type": "image"
+    },
+    {
+      "source": "../../mod/scripts/skills/backgrounds/ne_restored_apprentice_background.nut",
+      "rendered": "../../mod/scripts/skills/backgrounds/ne_restored_apprentice_background.nut",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__backgrounds__ne_restored_apprentice.png",
+      "rendered": "assets/gfx__ui__backgrounds__ne_restored_apprentice.png",
+      "type": "image"
+    },
+    {
+      "source": "../../mod/scripts/skills/backgrounds/ne_uncounted_background.nut",
+      "rendered": "../../mod/scripts/skills/backgrounds/ne_uncounted_background.nut",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__backgrounds__ne_uncounted.png",
+      "rendered": "assets/gfx__ui__backgrounds__ne_uncounted.png",
+      "type": "image"
+    },
+    {
+      "source": "../../mod/scripts/skills/backgrounds/ne_ninth_background.nut",
+      "rendered": "../../mod/scripts/skills/backgrounds/ne_ninth_background.nut",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__backgrounds__ne_ninth.png",
+      "rendered": "assets/gfx__ui__backgrounds__ne_ninth.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_mirror_approach.png",
+      "rendered": "assets/gfx__ui__events__ne_mirror_approach.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_oldcraft_alchemist.png",
+      "rendered": "assets/gfx__ui__events__ne_oldcraft_alchemist.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_013_sapper.png",
+      "rendered": "assets/gfx__ui__events__ne_013_sapper.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/013_01_sapper_recruit.json",
+      "rendered": "../../content/events/013_01_sapper_recruit.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_013_sapper.png",
+      "rendered": "assets/gfx__ui__events__ne_013_sapper.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/013_02_sapper_measure.json",
+      "rendered": "../../content/events/013_02_sapper_measure.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_013_sapper.png",
+      "rendered": "assets/gfx__ui__events__ne_013_sapper.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/013_03_sapper_finale.json",
+      "rendered": "../../content/events/013_03_sapper_finale.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_013_bailiff.png",
+      "rendered": "assets/gfx__ui__events__ne_013_bailiff.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/013_04_bailiff_hire.json",
+      "rendered": "../../content/events/013_04_bailiff_hire.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_013_bailiff.png",
+      "rendered": "assets/gfx__ui__events__ne_013_bailiff.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/013_05_bailiff_accuse.json",
+      "rendered": "../../content/events/013_05_bailiff_accuse.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_013_bailiff.png",
+      "rendered": "assets/gfx__ui__events__ne_013_bailiff.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/013_06_bailiff_finale.json",
+      "rendered": "../../content/events/013_06_bailiff_finale.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_013_veteran.png",
+      "rendered": "assets/gfx__ui__events__ne_013_veteran.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/013_07_veteran_hire.json",
+      "rendered": "../../content/events/013_07_veteran_hire.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_013_veteran.png",
+      "rendered": "assets/gfx__ui__events__ne_013_veteran.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/013_08_veteran_rear.json",
+      "rendered": "../../content/events/013_08_veteran_rear.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_013_veteran.png",
+      "rendered": "assets/gfx__ui__events__ne_013_veteran.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/013_09_veteran_finale.json",
+      "rendered": "../../content/events/013_09_veteran_finale.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_new_banner.png",
+      "rendered": "assets/gfx__ui__events__ne_081_new_banner.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/013_10_company_intro.json",
+      "rendered": "../../content/events/013_10_company_intro.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_new_banner.png",
+      "rendered": "assets/gfx__ui__events__ne_081_new_banner.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/013_11_company_change.json",
+      "rendered": "../../content/events/013_11_company_change.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_letter.png",
+      "rendered": "assets/gfx__ui__events__ne_road_letter.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/013_12_company_end.json",
+      "rendered": "../../content/events/013_12_company_end.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_stranger.png",
+      "rendered": "assets/gfx__ui__events__ne_stranger.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/01_stranger.json",
+      "rendered": "../../content/events/01_stranger.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_ferryman.png",
+      "rendered": "assets/gfx__ui__events__ne_ferryman.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/04_ferryman.json",
+      "rendered": "../../content/events/04_ferryman.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_applause.png",
+      "rendered": "assets/gfx__ui__events__ne_applause.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/05_applause.json",
+      "rendered": "../../content/events/05_applause.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_hundred_fires.png",
+      "rendered": "assets/gfx__ui__events__ne_hundred_fires.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/06_hundred_fires.json",
+      "rendered": "../../content/events/06_hundred_fires.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_stitch_left_open.png",
+      "rendered": "assets/gfx__ui__events__ne_stitch_left_open.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/07_stitch_left_open.json",
+      "rendered": "../../content/events/07_stitch_left_open.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_count_the_packs.png",
+      "rendered": "assets/gfx__ui__events__ne_count_the_packs.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/08_count_the_packs.json",
+      "rendered": "../../content/events/08_count_the_packs.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_name_behind_the_boast.png",
+      "rendered": "assets/gfx__ui__events__ne_name_behind_the_boast.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/09_name_behind_the_boast.json",
+      "rendered": "../../content/events/09_name_behind_the_boast.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_dry_blanket.png",
+      "rendered": "assets/gfx__ui__events__ne_dry_blanket.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/10_dry_blanket.json",
+      "rendered": "../../content/events/10_dry_blanket.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_water_in_the_basin.png",
+      "rendered": "assets/gfx__ui__events__ne_water_in_the_basin.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/11_water_in_the_basin.json",
+      "rendered": "../../content/events/11_water_in_the_basin.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_tools_for_the_dead.png",
+      "rendered": "assets/gfx__ui__events__ne_tools_for_the_dead.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/12_tools_for_the_dead.json",
+      "rendered": "../../content/events/12_tools_for_the_dead.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_broken_ferry.png",
+      "rendered": "assets/gfx__ui__events__ne_broken_ferry.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/13_broken_ferry.json",
+      "rendered": "../../content/events/13_broken_ferry.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_wrong_colours.png",
+      "rendered": "assets/gfx__ui__events__ne_wrong_colours.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/14_wrong_colours.json",
+      "rendered": "../../content/events/14_wrong_colours.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_shield_and_door.png",
+      "rendered": "assets/gfx__ui__events__ne_shield_and_door.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/15_shield_and_door.json",
+      "rendered": "../../content/events/15_shield_and_door.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_ten_breaths_before_shot.png",
+      "rendered": "assets/gfx__ui__events__ne_ten_breaths_before_shot.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/16_ten_breaths_before_shot.json",
+      "rendered": "../../content/events/16_ten_breaths_before_shot.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_ashen_oath_rumor.png",
+      "rendered": "assets/gfx__ui__events__ne_ashen_oath_rumor.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/30_ashen_oath_discovery.json",
+      "rendered": "../../content/events/30_ashen_oath_discovery.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_ashen_oath_stone.png",
+      "rendered": "assets/gfx__ui__events__ne_ashen_oath_stone.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/33_ashen_oath_trial.json",
+      "rendered": "../../content/events/33_ashen_oath_trial.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_hundred_fires.png",
+      "rendered": "assets/gfx__ui__events__ne_hundred_fires.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/40_last_tale_discovery.json",
+      "rendered": "../../content/events/40_last_tale_discovery.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_hundred_fires.png",
+      "rendered": "assets/gfx__ui__events__ne_hundred_fires.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/41_last_tale_investigation.json",
+      "rendered": "../../content/events/41_last_tale_investigation.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_hundred_fires.png",
+      "rendered": "assets/gfx__ui__events__ne_hundred_fires.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/42_last_tale_commitment.json",
+      "rendered": "../../content/events/42_last_tale_commitment.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_hundred_fires.png",
+      "rendered": "assets/gfx__ui__events__ne_hundred_fires.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/43_last_tale_finale.json",
+      "rendered": "../../content/events/43_last_tale_finale.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_hundred_fires.png",
+      "rendered": "assets/gfx__ui__events__ne_hundred_fires.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/44_last_tale_aftermath.json",
+      "rendered": "../../content/events/44_last_tale_aftermath.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_ninth_rumor.png",
+      "rendered": "assets/gfx__ui__events__ne_ninth_rumor.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/50_ninth_rumor.json",
+      "rendered": "../../content/events/50_ninth_rumor.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_ninth_court.png",
+      "rendered": "assets/gfx__ui__events__ne_ninth_court.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/51_ninth_court.json",
+      "rendered": "../../content/events/51_ninth_court.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_swim.png",
+      "rendered": "assets/gfx__ui__events__ne_road_swim.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/60_swim.json",
+      "rendered": "../../content/events/60_swim.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_stone.png",
+      "rendered": "assets/gfx__ui__events__ne_road_stone.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/61_stone.json",
+      "rendered": "../../content/events/61_stone.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_onion.png",
+      "rendered": "assets/gfx__ui__events__ne_road_onion.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/62_onion.json",
+      "rendered": "../../content/events/62_onion.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_copper.png",
+      "rendered": "assets/gfx__ui__events__ne_road_copper.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/63_copper.json",
+      "rendered": "../../content/events/63_copper.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_verse.png",
+      "rendered": "assets/gfx__ui__events__ne_road_verse.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/64_verse.json",
+      "rendered": "../../content/events/64_verse.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_letter.png",
+      "rendered": "assets/gfx__ui__events__ne_road_letter.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/65_letter.json",
+      "rendered": "../../content/events/65_letter.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_dice.png",
+      "rendered": "assets/gfx__ui__events__ne_road_dice.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/66_dice.json",
+      "rendered": "../../content/events/66_dice.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_mire.png",
+      "rendered": "assets/gfx__ui__events__ne_road_mire.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/67_mire.json",
+      "rendered": "../../content/events/67_mire.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_password.png",
+      "rendered": "assets/gfx__ui__events__ne_road_password.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/68_password.json",
+      "rendered": "../../content/events/68_password.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_brawl.png",
+      "rendered": "assets/gfx__ui__events__ne_road_brawl.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/69_brawl.json",
+      "rendered": "../../content/events/69_brawl.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_red_book.png",
+      "rendered": "assets/gfx__ui__events__ne_road_red_book.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/70_red_book.json",
+      "rendered": "../../content/events/70_red_book.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_fencing.png",
+      "rendered": "assets/gfx__ui__events__ne_road_fencing.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/71_fencing.json",
+      "rendered": "../../content/events/71_fencing.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_bell.png",
+      "rendered": "assets/gfx__ui__events__ne_road_bell.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/72_bell.json",
+      "rendered": "../../content/events/72_bell.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_watchman.png",
+      "rendered": "assets/gfx__ui__events__ne_road_watchman.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/73_watchman.json",
+      "rendered": "../../content/events/73_watchman.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_grave_sword.png",
+      "rendered": "assets/gfx__ui__events__ne_road_grave_sword.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/74_grave_sword.json",
+      "rendered": "../../content/events/74_grave_sword.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_tollhouse.png",
+      "rendered": "assets/gfx__ui__events__ne_road_tollhouse.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/75_tollhouse.json",
+      "rendered": "../../content/events/75_tollhouse.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_sins.png",
+      "rendered": "assets/gfx__ui__events__ne_road_sins.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/76_sins.json",
+      "rendered": "../../content/events/76_sins.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_dead_pay.png",
+      "rendered": "assets/gfx__ui__events__ne_road_dead_pay.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/77_dead_pay.json",
+      "rendered": "../../content/events/77_dead_pay.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_kiln.png",
+      "rendered": "assets/gfx__ui__events__ne_road_kiln.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/78_kiln.json",
+      "rendered": "../../content/events/78_kiln.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_lost_road.png",
+      "rendered": "assets/gfx__ui__events__ne_road_lost_road.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/79_lost_road.json",
+      "rendered": "../../content/events/79_lost_road.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_first_water_pin.png",
+      "rendered": "assets/gfx__ui__events__ne_first_water_pin.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/80_first_water_pin.json",
+      "rendered": "../../content/events/80_first_water_pin.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_dry_well.png",
+      "rendered": "assets/gfx__ui__events__ne_dry_well.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/81_dry_well.json",
+      "rendered": "../../content/events/81_dry_well.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_ninth_bowl.png",
+      "rendered": "assets/gfx__ui__events__ne_ninth_bowl.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/82_ninth_bowl.json",
+      "rendered": "../../content/events/82_ninth_bowl.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_quarry_court.png",
+      "rendered": "assets/gfx__ui__events__ne_quarry_court.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/83_quarry_court.json",
+      "rendered": "../../content/events/83_quarry_court.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_barber_faces.png",
+      "rendered": "assets/gfx__ui__events__ne_barber_faces.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/84_barber_faces.json",
+      "rendered": "../../content/events/84_barber_faces.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_soldier_scars.png",
+      "rendered": "assets/gfx__ui__events__ne_soldier_scars.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/85_soldier_scars.json",
+      "rendered": "../../content/events/85_soldier_scars.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_cantor_meeting.png",
+      "rendered": "assets/gfx__ui__events__ne_081_cantor_meeting.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/90_01_cantor_meeting.json",
+      "rendered": "../../content/events/90_01_cantor_meeting.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_rope_meeting.png",
+      "rendered": "assets/gfx__ui__events__ne_081_rope_meeting.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/90_02_rope_meeting.json",
+      "rendered": "../../content/events/90_02_rope_meeting.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_boots_chorus.png",
+      "rendered": "assets/gfx__ui__events__ne_081_boots_chorus.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/90_03_boots_chorus.json",
+      "rendered": "../../content/events/90_03_boots_chorus.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_unfinished_song.png",
+      "rendered": "assets/gfx__ui__events__ne_081_unfinished_song.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/90_04_unfinished_song.json",
+      "rendered": "../../content/events/90_04_unfinished_song.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_rain_needle.png",
+      "rendered": "assets/gfx__ui__events__ne_081_rain_needle.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/90_05_rain_needle.json",
+      "rendered": "../../content/events/90_05_rain_needle.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_second_bell.png",
+      "rendered": "assets/gfx__ui__events__ne_081_second_bell.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/90_06_second_bell.json",
+      "rendered": "../../content/events/90_06_second_bell.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_name_rings.png",
+      "rendered": "assets/gfx__ui__events__ne_081_name_rings.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/90_07_name_rings.json",
+      "rendered": "../../content/events/90_07_name_rings.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_no_refrain.png",
+      "rendered": "assets/gfx__ui__events__ne_081_no_refrain.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/90_08_no_refrain.json",
+      "rendered": "../../content/events/90_08_no_refrain.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_old_name.png",
+      "rendered": "assets/gfx__ui__events__ne_081_old_name.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/90_09_old_name.json",
+      "rendered": "../../content/events/90_09_old_name.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_crown_chorus.png",
+      "rendered": "assets/gfx__ui__events__ne_081_crown_chorus.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/90_10_crown_chorus.json",
+      "rendered": "../../content/events/90_10_crown_chorus.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_new_banner.png",
+      "rendered": "assets/gfx__ui__events__ne_081_new_banner.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/90_11_new_banner.json",
+      "rendered": "../../content/events/90_11_new_banner.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_watchman_dawn.png",
+      "rendered": "assets/gfx__ui__events__ne_081_watchman_dawn.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/90_12_watchman_dawn.json",
+      "rendered": "../../content/events/90_12_watchman_dawn.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_carter_room.png",
+      "rendered": "assets/gfx__ui__events__ne_081_carter_room.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/90_13_carter_room.json",
+      "rendered": "../../content/events/90_13_carter_room.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_dry_crossing.png",
+      "rendered": "assets/gfx__ui__events__ne_081_dry_crossing.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/90_14_dry_crossing.json",
+      "rendered": "../../content/events/90_14_dry_crossing.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_muster_name.png",
+      "rendered": "assets/gfx__ui__events__ne_081_muster_name.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/90_15_muster_name.json",
+      "rendered": "../../content/events/90_15_muster_name.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_kept_bandage.png",
+      "rendered": "assets/gfx__ui__events__ne_081_kept_bandage.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/90_16_kept_bandage.json",
+      "rendered": "../../content/events/90_16_kept_bandage.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_ninth_place.png",
+      "rendered": "assets/gfx__ui__events__ne_081_ninth_place.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/90_17_ninth_place.json",
+      "rendered": "../../content/events/90_17_ninth_place.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_extra_spoon.png",
+      "rendered": "assets/gfx__ui__events__ne_081_extra_spoon.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/90_18_extra_spoon.json",
+      "rendered": "../../content/events/90_18_extra_spoon.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_different_pay.png",
+      "rendered": "assets/gfx__ui__events__ne_081_different_pay.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/90_19_different_pay.json",
+      "rendered": "../../content/events/90_19_different_pay.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_hundred_days.png",
+      "rendered": "assets/gfx__ui__events__ne_081_hundred_days.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/90_20_hundred_days.json",
+      "rendered": "../../content/events/90_20_hundred_days.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_mire.png",
+      "rendered": "assets/gfx__ui__events__ne_road_mire.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/91_01_timber_account.json",
+      "rendered": "../../content/events/91_01_timber_account.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_letter.png",
+      "rendered": "assets/gfx__ui__events__ne_road_letter.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/91_02_name_on_roll.json",
+      "rendered": "../../content/events/91_02_name_on_roll.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_new_banner.png",
+      "rendered": "assets/gfx__ui__events__ne_081_new_banner.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/91_03_defeated_banner.json",
+      "rendered": "../../content/events/91_03_defeated_banner.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_0115_survey_book.png",
+      "rendered": "assets/gfx__ui__events__ne_0115_survey_book.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/91_04_survey_book.json",
+      "rendered": "../../content/events/91_04_survey_book.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_new_banner.png",
+      "rendered": "assets/gfx__ui__events__ne_081_new_banner.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/92_01_rival_spacing.json",
+      "rendered": "../../content/events/92_01_rival_spacing.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_new_banner.png",
+      "rendered": "assets/gfx__ui__events__ne_081_new_banner.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/92_02_rival_account.json",
+      "rendered": "../../content/events/92_02_rival_account.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_kept_bandage.png",
+      "rendered": "assets/gfx__ui__events__ne_081_kept_bandage.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/92_03_rival_bandage.json",
+      "rendered": "../../content/events/92_03_rival_bandage.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_letter.png",
+      "rendered": "assets/gfx__ui__events__ne_road_letter.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/93_01_posted_account_discovery.json",
+      "rendered": "../../content/events/93_01_posted_account_discovery.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_hundred_fires.png",
+      "rendered": "assets/gfx__ui__events__ne_hundred_fires.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/93_02_posted_account_hearing.json",
+      "rendered": "../../content/events/93_02_posted_account_hearing.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_letter.png",
+      "rendered": "assets/gfx__ui__events__ne_road_letter.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/93_03_posted_account_company.json",
+      "rendered": "../../content/events/93_03_posted_account_company.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_letter.png",
+      "rendered": "assets/gfx__ui__events__ne_road_letter.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/93_04_posted_account_miller.json",
+      "rendered": "../../content/events/93_04_posted_account_miller.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_lost_road.png",
+      "rendered": "assets/gfx__ui__events__ne_road_lost_road.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/94_01_waystone_discovery.json",
+      "rendered": "../../content/events/94_01_waystone_discovery.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_lost_road.png",
+      "rendered": "assets/gfx__ui__events__ne_road_lost_road.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/94_02_waystone_claims.json",
+      "rendered": "../../content/events/94_02_waystone_claims.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_lost_road.png",
+      "rendered": "assets/gfx__ui__events__ne_road_lost_road.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/94_03_waystone_pour.json",
+      "rendered": "../../content/events/94_03_waystone_pour.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_letter.png",
+      "rendered": "assets/gfx__ui__events__ne_road_letter.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/95_01_later_oath_discovery.json",
+      "rendered": "../../content/events/95_01_later_oath_discovery.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_letter.png",
+      "rendered": "assets/gfx__ui__events__ne_road_letter.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/95_02_later_oath_book.json",
+      "rendered": "../../content/events/95_02_later_oath_book.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_letter.png",
+      "rendered": "assets/gfx__ui__events__ne_road_letter.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/events/95_03_later_oath_master.json",
+      "rendered": "../../content/events/95_03_later_oath_master.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_kept_bandage.png",
+      "rendered": "assets/gfx__ui__events__ne_081_kept_bandage.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/bandage_water.json",
+      "rendered": "../../content/vignettes/bandage_water.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_shield_and_door.png",
+      "rendered": "assets/gfx__ui__events__ne_shield_and_door.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/bare_knock.json",
+      "rendered": "../../content/vignettes/bare_knock.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_0115_board_piece.png",
+      "rendered": "assets/gfx__ui__events__ne_0115_board_piece.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/board_piece.json",
+      "rendered": "../../content/vignettes/board_piece.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_extra_spoon.png",
+      "rendered": "assets/gfx__ui__events__ne_081_extra_spoon.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/borrowed_cup.json",
+      "rendered": "../../content/vignettes/borrowed_cup.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_stone.png",
+      "rendered": "assets/gfx__ui__events__ne_road_stone.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/boundary_stone.json",
+      "rendered": "../../content/vignettes/boundary_stone.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_ten_breaths_before_shot.png",
+      "rendered": "assets/gfx__ui__events__ne_ten_breaths_before_shot.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/bow_wait.json",
+      "rendered": "../../content/vignettes/bow_wait.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_onion.png",
+      "rendered": "assets/gfx__ui__events__ne_road_onion.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/bowl_measure.json",
+      "rendered": "../../content/vignettes/bowl_measure.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_letter.png",
+      "rendered": "assets/gfx__ui__events__ne_road_letter.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/candle_up.json",
+      "rendered": "../../content/vignettes/candle_up.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_0115_board_piece.png",
+      "rendered": "assets/gfx__ui__events__ne_0115_board_piece.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/chore_stake.json",
+      "rendered": "../../content/vignettes/chore_stake.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_bell.png",
+      "rendered": "assets/gfx__ui__events__ne_road_bell.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/cistern_short.json",
+      "rendered": "../../content/vignettes/cistern_short.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_tollhouse.png",
+      "rendered": "assets/gfx__ui__events__ne_road_tollhouse.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/clasp_weight.json",
+      "rendered": "../../content/vignettes/clasp_weight.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_water_in_the_basin.png",
+      "rendered": "assets/gfx__ui__events__ne_water_in_the_basin.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/clean_basin.json",
+      "rendered": "../../content/vignettes/clean_basin.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_copper.png",
+      "rendered": "assets/gfx__ui__events__ne_road_copper.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/copper_disk.json",
+      "rendered": "../../content/vignettes/copper_disk.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_dry_crossing.png",
+      "rendered": "assets/gfx__ui__events__ne_081_dry_crossing.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/crossing_order.json",
+      "rendered": "../../content/vignettes/crossing_order.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_0115_market_corner.png",
+      "rendered": "assets/gfx__ui__events__ne_0115_market_corner.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/cup_sale.json",
+      "rendered": "../../content/vignettes/cup_sale.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_second_bell.png",
+      "rendered": "assets/gfx__ui__events__ne_081_second_bell.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/dawn_cup.json",
+      "rendered": "../../content/vignettes/dawn_cup.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_watchman_dawn.png",
+      "rendered": "assets/gfx__ui__events__ne_081_watchman_dawn.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/dawn_relief.json",
+      "rendered": "../../content/vignettes/dawn_relief.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_verse.png",
+      "rendered": "assets/gfx__ui__events__ne_road_verse.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/defeat_verse.json",
+      "rendered": "../../content/vignettes/defeat_verse.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_water_in_the_basin.png",
+      "rendered": "assets/gfx__ui__events__ne_water_in_the_basin.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/drinking_basin.json",
+      "rendered": "../../content/vignettes/drinking_basin.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_dry_blanket.png",
+      "rendered": "assets/gfx__ui__events__ne_dry_blanket.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/dry_claim.json",
+      "rendered": "../../content/vignettes/dry_claim.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_extra_spoon.png",
+      "rendered": "assets/gfx__ui__events__ne_081_extra_spoon.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/first_kill_supper.json",
+      "rendered": "../../content/vignettes/first_kill_supper.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_extra_spoon.png",
+      "rendered": "assets/gfx__ui__events__ne_081_extra_spoon.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/first_supper.json",
+      "rendered": "../../content/vignettes/first_supper.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_onion.png",
+      "rendered": "assets/gfx__ui__events__ne_road_onion.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/flour_sieve.json",
+      "rendered": "../../content/vignettes/flour_sieve.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_kiln.png",
+      "rendered": "assets/gfx__ui__events__ne_road_kiln.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/foreign_pot.json",
+      "rendered": "../../content/vignettes/foreign_pot.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_carter_room.png",
+      "rendered": "assets/gfx__ui__events__ne_081_carter_room.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/green_plank.json",
+      "rendered": "../../content/vignettes/green_plank.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_fencing.png",
+      "rendered": "assets/gfx__ui__events__ne_road_fencing.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/grip_lesson.json",
+      "rendered": "../../content/vignettes/grip_lesson.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_barber_faces.png",
+      "rendered": "assets/gfx__ui__events__ne_barber_faces.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/half_shave.json",
+      "rendered": "../../content/vignettes/half_shave.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_fencing.png",
+      "rendered": "assets/gfx__ui__events__ne_road_fencing.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/half_speed.json",
+      "rendered": "../../content/vignettes/half_speed.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_muster_name.png",
+      "rendered": "assets/gfx__ui__events__ne_081_muster_name.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/handover_marks.json",
+      "rendered": "../../content/vignettes/handover_marks.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_barber_faces.png",
+      "rendered": "assets/gfx__ui__events__ne_barber_faces.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/helmet_hair.json",
+      "rendered": "../../content/vignettes/helmet_hair.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_wrong_colours.png",
+      "rendered": "assets/gfx__ui__events__ne_wrong_colours.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/hem_or_cloth.json",
+      "rendered": "../../content/vignettes/hem_or_cloth.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_count_the_packs.png",
+      "rendered": "assets/gfx__ui__events__ne_count_the_packs.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/hook_line.json",
+      "rendered": "../../content/vignettes/hook_line.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_kiln.png",
+      "rendered": "assets/gfx__ui__events__ne_road_kiln.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/kiln_draft.json",
+      "rendered": "../../content/vignettes/kiln_draft.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_kiln.png",
+      "rendered": "assets/gfx__ui__events__ne_road_kiln.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/kiln_lee.json",
+      "rendered": "../../content/vignettes/kiln_lee.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_new_banner.png",
+      "rendered": "assets/gfx__ui__events__ne_081_new_banner.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/kindling_stack.json",
+      "rendered": "../../content/vignettes/kindling_stack.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_brawl.png",
+      "rendered": "assets/gfx__ui__events__ne_road_brawl.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/knife_at_fire.json",
+      "rendered": "../../content/vignettes/knife_at_fire.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_watchman_dawn.png",
+      "rendered": "assets/gfx__ui__events__ne_081_watchman_dawn.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/lantern_post.json",
+      "rendered": "../../content/vignettes/lantern_post.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_letter.png",
+      "rendered": "assets/gfx__ui__events__ne_road_letter.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/leftover_letter.json",
+      "rendered": "../../content/vignettes/leftover_letter.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_letter.png",
+      "rendered": "assets/gfx__ui__events__ne_road_letter.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/letter_margin.json",
+      "rendered": "../../content/vignettes/letter_margin.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_0115_oven_door.png",
+      "rendered": "assets/gfx__ui__events__ne_0115_oven_door.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/loaf_count.json",
+      "rendered": "../../content/vignettes/loaf_count.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_0115_market_corner.png",
+      "rendered": "assets/gfx__ui__events__ne_0115_market_corner.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/market_witness.json",
+      "rendered": "../../content/vignettes/market_witness.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_mire.png",
+      "rendered": "assets/gfx__ui__events__ne_road_mire.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/mire_axle.json",
+      "rendered": "../../content/vignettes/mire_axle.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_password.png",
+      "rendered": "assets/gfx__ui__events__ne_road_password.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/morning_word.json",
+      "rendered": "../../content/vignettes/morning_word.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_muster_name.png",
+      "rendered": "assets/gfx__ui__events__ne_081_muster_name.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/muster_count.json",
+      "rendered": "../../content/vignettes/muster_count.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_0115_market_corner.png",
+      "rendered": "assets/gfx__ui__events__ne_0115_market_corner.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/next_gate.json",
+      "rendered": "../../content/vignettes/next_gate.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_hundred_fires.png",
+      "rendered": "assets/gfx__ui__events__ne_hundred_fires.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/odd_boot.json",
+      "rendered": "../../content/vignettes/odd_boot.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_old_name.png",
+      "rendered": "assets/gfx__ui__events__ne_081_old_name.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/old_name_song.json",
+      "rendered": "../../content/vignettes/old_name_song.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_dry_crossing.png",
+      "rendered": "assets/gfx__ui__events__ne_081_dry_crossing.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/one_at_a_time.json",
+      "rendered": "../../content/vignettes/one_at_a_time.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_crown_chorus.png",
+      "rendered": "assets/gfx__ui__events__ne_081_crown_chorus.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/open_purse.json",
+      "rendered": "../../content/vignettes/open_purse.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_0115_oven_door.png",
+      "rendered": "assets/gfx__ui__events__ne_0115_oven_door.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/oven_door.json",
+      "rendered": "../../content/vignettes/oven_door.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_muster_name.png",
+      "rendered": "assets/gfx__ui__events__ne_081_muster_name.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/own_name.json",
+      "rendered": "../../content/vignettes/own_name.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_count_the_packs.png",
+      "rendered": "assets/gfx__ui__events__ne_count_the_packs.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/pack_fire.json",
+      "rendered": "../../content/vignettes/pack_fire.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_count_the_packs.png",
+      "rendered": "assets/gfx__ui__events__ne_count_the_packs.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/pack_places.json",
+      "rendered": "../../content/vignettes/pack_places.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_0115_parcel_seal.png",
+      "rendered": "assets/gfx__ui__events__ne_0115_parcel_seal.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/parcel_seal.json",
+      "rendered": "../../content/vignettes/parcel_seal.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_fencing.png",
+      "rendered": "assets/gfx__ui__events__ne_road_fencing.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/point_stays.json",
+      "rendered": "../../content/vignettes/point_stays.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_soldier_scars.png",
+      "rendered": "assets/gfx__ui__events__ne_soldier_scars.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/pot_seat.json",
+      "rendered": "../../content/vignettes/pot_seat.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_0115_practice_audience.png",
+      "rendered": "assets/gfx__ui__events__ne_0115_practice_audience.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/practice_audience.json",
+      "rendered": "../../content/vignettes/practice_audience.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_0115_quiet_roof.png",
+      "rendered": "assets/gfx__ui__events__ne_0115_quiet_roof.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/quiet_roof.json",
+      "rendered": "../../content/vignettes/quiet_roof.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_count_the_packs.png",
+      "rendered": "assets/gfx__ui__events__ne_count_the_packs.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/quiet_work.json",
+      "rendered": "../../content/vignettes/quiet_work.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_0115_survey_book.png",
+      "rendered": "assets/gfx__ui__events__ne_0115_survey_book.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/reed_track.json",
+      "rendered": "../../content/vignettes/reed_track.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_swim.png",
+      "rendered": "assets/gfx__ui__events__ne_road_swim.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/river_hitch.json",
+      "rendered": "../../content/vignettes/river_hitch.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_swim.png",
+      "rendered": "assets/gfx__ui__events__ne_road_swim.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/river_shirt.json",
+      "rendered": "../../content/vignettes/river_shirt.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_lost_road.png",
+      "rendered": "assets/gfx__ui__events__ne_road_lost_road.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/road_interval.json",
+      "rendered": "../../content/vignettes/road_interval.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_0115_market_corner.png",
+      "rendered": "assets/gfx__ui__events__ne_0115_market_corner.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/sack_mouth.json",
+      "rendered": "../../content/vignettes/sack_mouth.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_dice.png",
+      "rendered": "assets/gfx__ui__events__ne_road_dice.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/salt_helmet.json",
+      "rendered": "../../content/vignettes/salt_helmet.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_0118_salt_tomorrow.png",
+      "rendered": "assets/gfx__ui__events__ne_0118_salt_tomorrow.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/salt_tomorrow.json",
+      "rendered": "../../content/vignettes/salt_tomorrow.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_0115_quiet_roof.png",
+      "rendered": "assets/gfx__ui__events__ne_0115_quiet_roof.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/saved_fat.json",
+      "rendered": "../../content/vignettes/saved_fat.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_letter.png",
+      "rendered": "assets/gfx__ui__events__ne_road_letter.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/scrap_number.json",
+      "rendered": "../../content/vignettes/scrap_number.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_soldier_scars.png",
+      "rendered": "assets/gfx__ui__events__ne_soldier_scars.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/sentries_first.json",
+      "rendered": "../../content/vignettes/sentries_first.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_letter.png",
+      "rendered": "assets/gfx__ui__events__ne_road_letter.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/shared_battle_map.json",
+      "rendered": "../../content/vignettes/shared_battle_map.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_name_rings.png",
+      "rendered": "assets/gfx__ui__events__ne_081_name_rings.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/shared_verse.json",
+      "rendered": "../../content/vignettes/shared_verse.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_shield_and_door.png",
+      "rendered": "assets/gfx__ui__events__ne_shield_and_door.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/shield_at_door.json",
+      "rendered": "../../content/vignettes/shield_at_door.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_0115_shoe_nails.png",
+      "rendered": "assets/gfx__ui__events__ne_0115_shoe_nails.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/shoe_nails.json",
+      "rendered": "../../content/vignettes/shoe_nails.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_new_banner.png",
+      "rendered": "assets/gfx__ui__events__ne_081_new_banner.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/short_account.json",
+      "rendered": "../../content/vignettes/short_account.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_0115_market_corner.png",
+      "rendered": "assets/gfx__ui__events__ne_0115_market_corner.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/short_flour.json",
+      "rendered": "../../content/vignettes/short_flour.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_mire.png",
+      "rendered": "assets/gfx__ui__events__ne_road_mire.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/short_rope.json",
+      "rendered": "../../content/vignettes/short_rope.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_tools_for_the_dead.png",
+      "rendered": "assets/gfx__ui__events__ne_tools_for_the_dead.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/shroud_shovel.json",
+      "rendered": "../../content/vignettes/shroud_shovel.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_wrong_colours.png",
+      "rendered": "assets/gfx__ui__events__ne_wrong_colours.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/sling_cloth.json",
+      "rendered": "../../content/vignettes/sling_cloth.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_hundred_days.png",
+      "rendered": "assets/gfx__ui__events__ne_081_hundred_days.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/small_purchase.json",
+      "rendered": "../../content/vignettes/small_purchase.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_second_bell.png",
+      "rendered": "assets/gfx__ui__events__ne_081_second_bell.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/smoke_road.json",
+      "rendered": "../../content/vignettes/smoke_road.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_carter_room.png",
+      "rendered": "assets/gfx__ui__events__ne_081_carter_room.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/snagged_rope.json",
+      "rendered": "../../content/vignettes/snagged_rope.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_count_the_packs.png",
+      "rendered": "assets/gfx__ui__events__ne_count_the_packs.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/snare_cord.json",
+      "rendered": "../../content/vignettes/snare_cord.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_boots_chorus.png",
+      "rendered": "assets/gfx__ui__events__ne_081_boots_chorus.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/song_or_ward.json",
+      "rendered": "../../content/vignettes/song_or_ward.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_tools_for_the_dead.png",
+      "rendered": "assets/gfx__ui__events__ne_tools_for_the_dead.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/spare_shovel.json",
+      "rendered": "../../content/vignettes/spare_shovel.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_0115_market_corner.png",
+      "rendered": "assets/gfx__ui__events__ne_0115_market_corner.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/stall_ambition.json",
+      "rendered": "../../content/vignettes/stall_ambition.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_letter.png",
+      "rendered": "assets/gfx__ui__events__ne_road_letter.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/tally_copy.json",
+      "rendered": "../../content/vignettes/tally_copy.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_dry_blanket.png",
+      "rendered": "assets/gfx__ui__events__ne_dry_blanket.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/tent_runoff.json",
+      "rendered": "../../content/vignettes/tent_runoff.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_wrong_colours.png",
+      "rendered": "assets/gfx__ui__events__ne_wrong_colours.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/two_cloths.json",
+      "rendered": "../../content/vignettes/two_cloths.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_unfinished_song.png",
+      "rendered": "assets/gfx__ui__events__ne_081_unfinished_song.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/unfinished_line.json",
+      "rendered": "../../content/vignettes/unfinished_line.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_stone.png",
+      "rendered": "assets/gfx__ui__events__ne_road_stone.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/uphill_stone.json",
+      "rendered": "../../content/vignettes/uphill_stone.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_rain_needle.png",
+      "rendered": "assets/gfx__ui__events__ne_081_rain_needle.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/wagon_patch.json",
+      "rendered": "../../content/vignettes/wagon_patch.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_swim.png",
+      "rendered": "assets/gfx__ui__events__ne_road_swim.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/washing_line.json",
+      "rendered": "../../content/vignettes/washing_line.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_password.png",
+      "rendered": "assets/gfx__ui__events__ne_road_password.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/watch_word.json",
+      "rendered": "../../content/vignettes/watch_word.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_dry_well.png",
+      "rendered": "assets/gfx__ui__events__ne_dry_well.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/well_crack.json",
+      "rendered": "../../content/vignettes/well_crack.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_0115_market_corner.png",
+      "rendered": "assets/gfx__ui__events__ne_0115_market_corner.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/wet_sack.json",
+      "rendered": "../../content/vignettes/wet_sack.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_mire.png",
+      "rendered": "assets/gfx__ui__events__ne_road_mire.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/wheel_hand.json",
+      "rendered": "../../content/vignettes/wheel_hand.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_count_the_packs.png",
+      "rendered": "assets/gfx__ui__events__ne_count_the_packs.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/withdrawal_orders.json",
+      "rendered": "../../content/vignettes/withdrawal_orders.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_081_hundred_days.png",
+      "rendered": "assets/gfx__ui__events__ne_081_hundred_days.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/witnessed_days.json",
+      "rendered": "../../content/vignettes/witnessed_days.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_road_letter.png",
+      "rendered": "assets/gfx__ui__events__ne_road_letter.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/written_rate.json",
+      "rendered": "../../content/vignettes/written_rate.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_0115_market_corner.png",
+      "rendered": "assets/gfx__ui__events__ne_0115_market_corner.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/vignettes/yard_manure.json",
+      "rendered": "../../content/vignettes/yard_manure.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_oldcraft_alchemist.png",
+      "rendered": "assets/gfx__ui__events__ne_oldcraft_alchemist.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_oldcraft_apprentice.png",
+      "rendered": "assets/gfx__ui__events__ne_oldcraft_apprentice.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_oldcraft_basin.png",
+      "rendered": "assets/gfx__ui__events__ne_oldcraft_basin.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_oldcraft_channel.png",
+      "rendered": "assets/gfx__ui__events__ne_oldcraft_channel.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_oldcraft_fish.png",
+      "rendered": "assets/gfx__ui__events__ne_oldcraft_fish.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_oldcraft_formula_a.png",
+      "rendered": "assets/gfx__ui__events__ne_oldcraft_formula_a.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_oldcraft_formula_b.png",
+      "rendered": "assets/gfx__ui__events__ne_oldcraft_formula_b.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_oldcraft_plates.png",
+      "rendered": "assets/gfx__ui__events__ne_oldcraft_plates.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_oldcraft_restoration.png",
+      "rendered": "assets/gfx__ui__events__ne_oldcraft_restoration.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_oldcraft_retort.png",
+      "rendered": "assets/gfx__ui__events__ne_oldcraft_retort.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_oldcraft_sage.png",
+      "rendered": "assets/gfx__ui__events__ne_oldcraft_sage.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_oldcraft_toll.png",
+      "rendered": "assets/gfx__ui__events__ne_oldcraft_toll.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_oldcraft_treatment.png",
+      "rendered": "assets/gfx__ui__events__ne_oldcraft_treatment.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/encounters/old_craft.json",
+      "rendered": "../../content/encounters/old_craft.json",
+      "type": "link"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_mirror_approach.png",
+      "rendered": "assets/gfx__ui__events__ne_mirror_approach.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_mirror_battle.png",
+      "rendered": "assets/gfx__ui__events__ne_mirror_battle.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_mirror_victory.png",
+      "rendered": "assets/gfx__ui__events__ne_mirror_victory.png",
+      "type": "image"
+    },
+    {
+      "source": "assets/gfx__ui__events__ne_mirror_defeat.png",
+      "rendered": "assets/gfx__ui__events__ne_mirror_defeat.png",
+      "type": "image"
+    },
+    {
+      "source": "../../content/encounters/third_witness.json",
+      "rendered": "../../content/encounters/third_witness.json",
+      "type": "link"
+    },
+    {
+      "source": "../ART.md",
+      "rendered": "../ART.md",
+      "type": "link"
+    },
+    {
+      "source": "../../assets-source/0.16.0/production-manifest.json",
+      "rendered": "../../assets-source/0.16.0/production-manifest.json",
+      "type": "link"
+    },
+    {
+      "source": "../../CONTENT_FORMAT.md",
+      "rendered": "../../CONTENT_FORMAT.md",
+      "type": "link"
+    },
+    {
+      "source": "../LORE_MAP.md",
+      "rendered": "../LORE_MAP.md",
+      "type": "link"
+    },
+    {
+      "source": "../../content/rewards.json",
+      "rendered": "../../content/rewards.json",
+      "type": "link"
+    },
+    {
+      "source": "catalog.json",
+      "rendered": "catalog.json",
+      "type": "link"
+    },
+    {
+      "source": "sources.json",
+      "rendered": "sources.json",
+      "type": "link"
+    }
+  ],
+  "bytes": 352370
+}

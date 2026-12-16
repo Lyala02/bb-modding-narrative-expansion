@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "template": "persistent_story",
+  "id": "event.ne_account_hearing",
+  "state_prefix": "NE0116.Account.hearing",
+  "title": "The Posted Account",
+  "image": "gfx/ui/events/ne_hundred_fires.png",
+  "weight": 15,
+  "text": "A packet from the clerk catches up with the baggage. The miller's statement is folded round a copy of the notched delivery strip: eight sacks received, two under weight. He says the carrier gave your company's name when asked who stood behind the load.\n\nThe carrier's name is new to you. Beside it, the clerk has added a less reassuring observation: the receiving scale drags against its wooden frame unless someone lifts the pan clear.\n\n%witness% lays the papers flat. \"We can ask him to check the weights, or ask why that carrier used our name.\"\n\nThe messenger has been told to wait for your reply. He knows a sworn weigher in the town, and he knows where the carrier is staying. The clerk can pursue one of those enquiries without turning a complaint about two sacks into a season's employment.",
+  "chain": {
+    "id": "posted_account",
+    "stage": "hearing",
+    "delay_days": 2
+  },
+  "conditions": [
+    {
+      "type": "Unpaused"
+    },
+    {
+      "type": "Travelling"
+    },
+    {
+      "type": "CompanyPresent"
+    },
+    {
+      "type": "MinimumDay",
+      "day": 12
+    },
+    {
+      "type": "HasActor",
+      "actor": "witness"
+    }
+  ],
+  "actors": [
+    {
+      "id": "witness",
+      "select": {
+        "type": "FirstWithoutTrait",
+        "trait": "ruthless",
+        "fallback": true
+      }
+    }
+  ],
+  "choices": [
+    {
+      "id": "CompanyRoll",
+      "outcome": "NE0116.Account.CompanyRoll",
+      "label": "Have an independent weigher check the mill's scale.",
+      "text": "You ask for the scale to be tested with the same weights and the pan free of its frame. %witness% makes the messenger repeat the instruction before sealing the reply.\n\nThe messenger says the miller will dislike a stranger examining his equipment. You tell him that is a good reason to take a stranger. He takes the letter and a copy of the two disputed marks.",
+      "close": "Onward.",
+      "requires": [],
+      "effects": [],
+      "transition": {
+        "stage": "post_company",
+        "status": "waiting",
+        "postpone": false
+      }
+    },
+    {
+      "id": "MillerCount",
+      "outcome": "NE0116.Account.MillerCount",
+      "label": "Find the carrier. Ask why he used our name.",
+      "text": "You send the copied banner back with a question beneath it: who told the carrier he could speak for your company? %witness% adds that the carrier is to be heard before anyone writes his answer for him.\n\nThe messenger knows the lodging house well enough. He asks whether to take a guard. \"Take the clerk,\" you say. \"We need him talking.\"",
+      "close": "Onward.",
+      "requires": [],
+      "effects": [],
+      "transition": {
+        "stage": "post_miller",
+        "status": "waiting",
+        "postpone": false
+      }
+    },
+    {
+      "id": "Later",
+      "outcome": "NE0116.Account.HearingLater",
+      "label": "Enough. Send our denial and close the enquiry.",
+      "text": "You have the messenger take back a plain denial of the company's involvement. The complaint may be posted, but your answer must go beside it.\n\n%witness% folds the remaining papers for the baggage. The messenger leaves without the weigher's address or instructions to visit the carrier.",
+      "close": "Onward.",
+      "requires": [],
+      "effects": [],
+      "transition": {
+        "stage": "hearing",
+        "status": "abandoned",
+        "postpone": false
+      }
+    }
+  ]
+}

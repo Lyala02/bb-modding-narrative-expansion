@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_snagged_rope",
+  "title": "Unasked Advice",
+  "image": "gfx/ui/events/ne_081_carter_room.png",
+  "rarity": "uncommon",
+  "family": "ordinary_courtesy",
+  "tags": [
+    "road",
+    "civilian",
+    "work"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 14,
+    "minimum_roster": 2,
+    "terrain": "road",
+    "time": "day",
+    "location": "wilderness"
+  },
+  "participants": [
+    {
+      "id": "monk",
+      "query": "any"
+    },
+    {
+      "id": "miner",
+      "query": "any",
+      "backgrounds": [
+        "background.caravan_hand"
+      ]
+    }
+  ],
+  "text": [
+    "snagged_rope_opening",
+    "snagged_rope_decision"
+  ],
+  "choices": [
+    {
+      "id": "pull",
+      "label": "Ask before helping. Let him choose.",
+      "text": "{miner} asks whether the man wants to see the quicker knot. The teamster finishes his own fastening first, tests it, then hands over the loose end.\n\n{miner} ties the loop without touching the loaded part. The man undoes it and tries once himself. {monk} waits until he gets it before asking whether the company may have its teacher back.",
+      "effects": []
+    },
+    {
+      "id": "cut",
+      "label": "Show him the knot. Keep your hands off his load.",
+      "text": "You hold the spare end while {miner} ties his knot clear of the cart. He pulls it tight and frees it with one tug.\n\nThe teamster watches, but keeps his own knot. As you leave, he gives the loose end the same turn. {monk} sees him do it and steers {miner} back toward the company before he can offer another correction.",
+      "effects": []
+    }
+  ],
+  "template": "snagged_rope",
+  "tone": "tense",
+  "length": "short",
+  "review": {
+    "brief": "A caravan hand offers unsolicited trade advice to a proud teamster. The captain manages how help is offered, not a snag, shaft, cut rope, dangerous pull or newly repaired native vehicle.",
+    "status": "sampled",
+    "reviewer": "Codex independent editorial revision; root review pending",
+    "notes": "Distinct-premise rewrite after cross-wave overlap audit. Existing owned image visually inspected; illustrative people and ordinary scene props do not assert campaign inventory. Human taste and native acceptance remain pending."
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "schema_version": 2,
+  "id": "event.ne_road_brawl",
+  "state_prefix": "NE076.brawl",
+  "title": "A Supper of Knuckles",
+  "image": "gfx/ui/events/ne_road_brawl.png",
+  "weight": 1,
+  "text": "The noise outside your tent has the rhythm of a battle and none of its useful purpose. You pull on your boots and find the company fighting itself beside the fire. A cooking pot rings against a helmet. Two men tumble over the baggage, dragging a third by his belt. Someone is shouting for help and someone else is shouting encouragement; from the sound of it, they are the same man.\n\n%first% has hold of %second%. Each claims the other began it. Neither is willing to release his evidence. %third% tries to pull them apart and receives a blow intended for somebody else. At the edge of the firelight the watch waits with its crossbows. The men still have their fists out, but knives hang within easy reach.\n\nNobody can tell you what the argument was about. There are enough answers to make you suspect that it no longer matters. What you do in the next few breaths will be remembered longer than whatever started this.",
+  "schedule": {
+    "key": "brawl",
+    "minimum_day": 35,
+    "cooldown_days": 365,
+    "maximum_occurrences": 1
+  },
+  "setting": {
+    "time": "night",
+    "minimum_roster": 8,
+    "resources": {
+      "crowns": 160,
+      "medicine": 3
+    }
+  },
+  "actors": [
+    {
+      "id": "first",
+      "profile": "discontent"
+    },
+    {
+      "id": "second",
+      "profile": "discontent"
+    },
+    {
+      "id": "third",
+      "profile": "veteran"
+    },
+    {
+      "id": "fourth",
+      "profile": "healthy"
+    },
+    {
+      "id": "fifth",
+      "profile": "healthy"
+    }
+  ],
+  "choices": [
+    {
+      "id": "Separate",
+      "label": "Shields and buckets. Budget 60 crowns and 3 medicine.",
+      "text": "You order the watch to sling its crossbows. %third% brings shields; the first bucket of water finds both instigators, and the next finds three men who were enjoying the spectacle. It is difficult to maintain a heroic rage with someone else's washing dripping from your nose.\n\nBy the time the fire is rebuilt, the fighting has stopped. Two men need their wounds cleaned. Sixty crowns go on damaged camp gear and other people's broken belongings. You make the men clean the rest themselves. Nobody wins. For tonight, that is sufficient.",
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "crowns",
+          "amount": -60
+        },
+        {
+          "type": "Resource",
+          "resource": "medicine",
+          "amount": -3
+        },
+        {
+          "type": "Injury",
+          "actor": "first",
+          "severity": "light"
+        },
+        {
+          "type": "Injury",
+          "actor": "second",
+          "severity": "light"
+        },
+        {
+          "type": "Mood",
+          "actor": "third",
+          "amount": 0.1,
+          "reason": "Helped the captain end the company brawl without deaths"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "first",
+          "key": "separated",
+          "memory": "Took part in a dangerous company brawl. The captain separated the men without drawing steel; he suffered light wounds."
+        },
+        {
+          "actor": "second",
+          "key": "separated",
+          "memory": "Took part in a dangerous company brawl. The captain separated the men without drawing steel; he suffered light wounds."
+        },
+        {
+          "actor": "third",
+          "key": "peace",
+          "memory": "Helped the captain break up a company brawl with shields and water. Nobody died."
+        }
+      ]
+    },
+    {
+      "id": "LetFight",
+      "label": "Let them knock the argument out of each other.",
+      "text": "You stand aside. The men take this as permission and spend it generously. By the end, five need tending. %first% has a wound which cannot be laughed off, %second% cannot straighten without help, and the others discover that a victory over a friend does not repair a broken chair.\n\nThe company loses a hundred and twenty crowns in damaged gear and compensation. The argument, whatever it was, has not been settled. It has merely acquired witnesses and bruises. You sleep badly, if at all.",
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "crowns",
+          "amount": -120
+        },
+        {
+          "type": "Injury",
+          "actor": "first",
+          "severity": "brawl"
+        },
+        {
+          "type": "Injury",
+          "actor": "second",
+          "severity": "light"
+        },
+        {
+          "type": "Injury",
+          "actor": "third",
+          "severity": "light"
+        },
+        {
+          "type": "Injury",
+          "actor": "fourth",
+          "severity": "light"
+        },
+        {
+          "type": "Injury",
+          "actor": "fifth",
+          "severity": "light"
+        },
+        {
+          "type": "Mood",
+          "actor": "first",
+          "amount": -0.5,
+          "reason": "The captain let the company brawl continue"
+        },
+        {
+          "type": "Mood",
+          "actor": "second",
+          "amount": -0.5,
+          "reason": "The captain let the company brawl continue"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "first",
+          "key": "unchecked",
+          "memory": "Was injured in a company brawl which the captain allowed to continue."
+        },
+        {
+          "actor": "second",
+          "key": "unchecked",
+          "memory": "Was injured in a company brawl which the captain allowed to continue."
+        }
+      ]
+    },
+    {
+      "id": "Watch",
+      "label": "Watch, level your crossbows. Make them stand apart.",
+      "text": "The click of spanning mechanisms is louder than you expect. The men nearest the watch stop fighting. %first% and %second% do not. Their quarrel has shrunk the world to the space between their fists.\n\nThe watch has a clear shot at both named men. Giving the order will kill %first% and %second% permanently. This is your last chance to lower the weapons.",
+      "next": true
+    },
+    {
+      "id": "Shoot",
+      "label": "Shoot both men. They die permanently.",
+      "text": "The bolts put an end to the argument. For a moment the men are still arranged as they were when it left them: hands raised, shoulders braced, mouths open. Then somebody kneels beside the first body. Nobody kneels beside the second until you tell them to.\n\nTheir equipment is collected. Their names enter the roll of the dead. The camp is orderly by morning. It will be some time before anyone mistakes that order for peace.",
+      "from": "Watch",
+      "effects": [
+        {
+          "type": "BrawlDeaths",
+          "actors": [
+            "first",
+            "second"
+          ]
+        },
+        {
+          "type": "Mood",
+          "actor": "third",
+          "amount": -0.5,
+          "reason": "Saw two companions shot on the captain's order"
+        },
+        {
+          "type": "Mood",
+          "actor": "fourth",
+          "amount": -0.5,
+          "reason": "Saw two companions shot on the captain's order"
+        },
+        {
+          "type": "Mood",
+          "actor": "fifth",
+          "amount": -0.5,
+          "reason": "Saw two companions shot on the captain's order"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "third",
+          "key": "volley",
+          "memory": "Witnessed the captain order two companions shot during a company brawl. Both died; their equipment was recovered."
+        }
+      ],
+      "image": "gfx/ui/events/ne_road_brawl_after.png"
+    },
+    {
+      "id": "Lower",
+      "label": "Lower them. Shields and water: 60 crowns, 3 medicine.",
+      "text": "You raise a hand before anyone looses. The watch lowers its crossbows slowly, as though the movement requires more strength than raising them did. %third% finds the buckets. The quarrel ends under water, shields, and several men who are relieved to have been given an ordinary job.\n\nTwo brothers need treatment. Sixty crowns cover damaged belongings. The men have seen how close you came to another answer, and you make no speech about your restraint.",
+      "from": "Watch",
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "crowns",
+          "amount": -60
+        },
+        {
+          "type": "Resource",
+          "resource": "medicine",
+          "amount": -3
+        },
+        {
+          "type": "Injury",
+          "actor": "first",
+          "severity": "light"
+        },
+        {
+          "type": "Injury",
+          "actor": "second",
+          "severity": "light"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "third",
+          "key": "stood_down",
+          "memory": "Saw the captain stand down the armed watch and end the company brawl without deaths."
+        }
+      ]
+    }
+  ],
+  "template": "road_company"
+}

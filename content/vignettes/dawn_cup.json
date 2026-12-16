@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_dawn_cup",
+  "title": "The Cup at First Light",
+  "image": "gfx/ui/events/ne_081_second_bell.png",
+  "rarity": "common",
+  "family": "orders",
+  "tags": [
+    "camp",
+    "march",
+    "morning"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 8,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "day"
+  },
+  "participants": [
+    {
+      "id": "sleeper",
+      "query": "any",
+      "backgrounds": [
+        "background.daytaler"
+      ]
+    },
+    {
+      "id": "ringer",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "dawn_cup_opening",
+    "dawn_cup_decision"
+  ],
+  "choices": [
+    {
+      "id": "wake",
+      "label": "Wake him. He walks with the rest.",
+      "text": "{ringer} gives the rim one last sharp tap. {sleeper} sits up, finds his boots and rolls the blanket with rather more force than it needs.\n\nBy the time the traces are fastened, he is ready. He takes the cup from {ringer}, checks the dent in it and puts it on the load where it cannot be reached easily.",
+      "effects": []
+    },
+    {
+      "id": "tail",
+      "label": "Let him ride until the next halt.",
+      "text": "You tell {ringer} to leave the cup. When the wagon begins to move, {sleeper} rolls his blanket and climbs onto the tailboard with one boot still unlaced.\n\n{ringer} walks beside him. He does not say anything. At the first jolt, {sleeper} bangs his head against the canvas frame and finishes lacing the boot.",
+      "effects": []
+    }
+  ],
+  "template": "dawn_cup",
+  "tone": "wry",
+  "length": "short",
+  "review": {
+    "brief": "A late riser and an impatient company man make a concrete small discipline choice. Neither actor needs an exact rare trade background.",
+    "status": "sampled",
+    "reviewer": "Codex editorial revision; independent root review pending",
+    "notes": "Complete prompt and both outcomes rewritten from the implementation candidate. Native acceptance and human taste remain unclaimed."
+  }
+}

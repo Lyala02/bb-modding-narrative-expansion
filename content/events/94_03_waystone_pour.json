@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "template": "persistent_story",
+  "id": "event.ne_waystone_pour",
+  "state_prefix": "NE0117.Waystone.pour",
+  "title": "The Mark on the Stone",
+  "image": "gfx/ui/events/ne_road_lost_road.png",
+  "weight": 15,
+  "text": "The baker's wagon finds you again. She has put the reeve's reply in a tin to keep flour off it.\n\n%waystone_report%\n\nFollowing the visible masonry, the reeve's mason has found a small basin below the houses. The old channel once fed it. A newer grave wall cuts across the route, with scarcely any foundation at the corner now slipping.\n\nThe herder calls the basin a trough. The waller says his grandmother knew it as a place for washing the dead. Neither account changes the weak corner of the wall. The baker wants the water running well enough to wash her trays, and is tired of hearing which ancestor would object.\n\nThe reeve has enclosed two workable agreements. The herder and the waller have signed both, accepting the work assigned to each if your company chooses that plan. %witness% lays them beside your old copy of the groove. The baker says it took most of a supper to get them that far.",
+  "chain": {
+    "id": "waystone_mark",
+    "stage": "pour",
+    "delay_days": 1
+  },
+  "conditions": [
+    {
+      "type": "Unpaused"
+    },
+    {
+      "type": "Travelling"
+    },
+    {
+      "type": "CompanyPresent"
+    },
+    {
+      "type": "MinimumDay",
+      "day": 16
+    },
+    {
+      "type": "HasActor",
+      "actor": "witness"
+    }
+  ],
+  "actors": [
+    {
+      "id": "witness",
+      "select": {
+        "type": "FirstWithoutTrait",
+        "trait": "ruthless",
+        "fallback": true
+      }
+    }
+  ],
+  "choices": [
+    {
+      "id": "BookDry",
+      "outcome": "NE0117.Waystone.BookDry",
+      "label": "Support a lined channel and a fence clear of the graves.",
+      "text": "You choose the proposal that carries water past the burial ground in a lined channel, with a fence set far enough back for the wall to be repaired. The herder provides labour for the cut; the waller repairs the damaged corner.\n\nThe baker checks that the basin is included, then puts the chosen paper back in the tin. \"Good. If they start on the old scratch again, I can show them where they signed.\" She gives %witness% the other proposal to keep.",
+      "close": "Onward.",
+      "requires": [],
+      "effects": [],
+      "transition": {
+        "stage": "pour",
+        "status": "success",
+        "postpone": false
+      }
+    },
+    {
+      "id": "HaltUp",
+      "outcome": "NE0117.Waystone.HaltUp",
+      "label": "The watercourse stays. Support moving the fold away from the wall.",
+      "text": "You support keeping the old channel open and moving the fold farther from the soft ground. The herder will lose the convenience of the old pen; the waller must accept water passing below the graves.\n\nThe baker runs her finger down the work each household has offered. \"Neither of them gets to call it the other man's job, then.\" She takes the chosen proposal home, leaving the rejected one with %witness%.",
+      "close": "Onward.",
+      "requires": [],
+      "effects": [],
+      "transition": {
+        "stage": "pour",
+        "status": "success",
+        "postpone": false
+      }
+    },
+    {
+      "id": "ShutBook",
+      "outcome": "NE0117.Waystone.ShutBook",
+      "label": "Send both back. The reeve must settle his own boundary.",
+      "text": "You return both proposals without the company's endorsement. Your men cleared a flooded track; that did not make you owners of the land below it. The reeve must decide how his neighbours share the water.\n\nThe baker packs both papers. Before climbing onto her wagon, she asks whether you will at least stop moving other people's drains. %witness% puts the rubbing away without offering it back.",
+      "close": "Onward.",
+      "requires": [],
+      "effects": [],
+      "transition": {
+        "stage": "pour",
+        "status": "abandoned",
+        "postpone": false
+      }
+    }
+  ]
+}

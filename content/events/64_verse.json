@@ -1,0 +1,127 @@
+{
+  "schema_version": 2,
+  "id": "event.ne_road_verse",
+  "state_prefix": "NE076.verse",
+  "title": "A Verse Too Many",
+  "image": "gfx/ui/events/ne_road_verse.png",
+  "weight": 5,
+  "text": "The marching song has acquired a new verse. It concerns a captain, a purse, and an unfortunate resemblance between the two. The men stop singing when you approach, which is how you know the verse is good.\n\n%first% studies the road with sudden devotion. %second% has the expression of a man trying to keep a sneeze inside his skull. Asked what they were singing, the first gives you the name of an entirely different song. Asked to sing it, he discovers that he has forgotten its words.\n\nThe company has marched too long in the company of its own aches. You could use a song as well as the next man. You would prefer to know whether this particular insult will also require a fee.",
+  "schedule": {
+    "key": "verse",
+    "cooldown_days": 35,
+    "maximum_occurrences": 2
+  },
+  "setting": {
+    "terrain": "road"
+  },
+  "actors": [
+    {
+      "id": "first",
+      "profile": "brother"
+    },
+    {
+      "id": "second",
+      "profile": "brother"
+    }
+  ],
+  "choices": [
+    {
+      "id": "Hear",
+      "label": "Sing it properly. I want to know what my purse did.",
+      "text": "The verse is sung. Your purse has apparently seduced a miller's daughter, deserted three battles, and taken command of the company. You concede that this explains several recent decisions.\n\nThe men laugh with the relief of men whose joke has survived its intended victim. The next verse is about a cook, which restores %first%'s courage. You make no attempt to improve it.",
+      "effects": [
+        {
+          "type": "MoodAll",
+          "amount": 0.2,
+          "reason": "The captain laughed at the company's marching song"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "first",
+          "key": "song",
+          "memory": "Sang a mocking verse about the captain, who heard it out and joined the company's laughter."
+        }
+      ]
+    },
+    {
+      "id": "Answer",
+      "label": "A song deserves an answer.",
+      "text": "You give them a verse concerning a mercenary whose courage was so great that it had to be carried in a second pair of breeches. %first% recognises the metre before the subject.\n\nThe men wait to see who will have the last line. Wit has its uses in command, although you would hesitate to put it between yourself and a spear.",
+      "check": {
+        "actor": "first",
+        "weights": {
+          "Bravery": 70,
+          "Initiative": 30
+        },
+        "difficulty": 35
+      },
+      "success": {
+        "text": "%first% answers before you finish. His rhyme is dreadful, his timing excellent. The men roar, and you let him have the last line. It costs less than winning would have done.\n\nThe company marches to a song for another mile. After that the words deteriorate beyond anything a decent captain could be expected to follow.",
+        "effects": [
+          {
+            "type": "Mood",
+            "actor": "first",
+            "amount": 0.35,
+            "reason": "Held his own in a singing exchange with the captain"
+          },
+          {
+            "type": "MoodAll",
+            "amount": 0.1,
+            "reason": "Enjoyed the exchange of marching verses"
+          }
+        ],
+        "dcd": [
+          {
+            "actor": "first",
+            "key": "answer",
+            "memory": "Answered the captain's teasing verse in front of the company and earned its laughter."
+          }
+        ]
+      },
+      "failure": {
+        "text": "%first% begins his reply, discovers that he has committed himself to rhyming with 'captain,' and spends the rest of the verse searching for somewhere to put it. You wait courteously, which the men find worse than any insult.\n\nHe eventually surrenders the line. You sing the chorus with him. By evening he is laughing too, though he asks that the song be retired before the next village.",
+        "effects": [
+          {
+            "type": "Mood",
+            "actor": "first",
+            "amount": -0.1,
+            "reason": "Lost a friendly exchange of marching verses"
+          },
+          {
+            "type": "MoodAll",
+            "amount": 0.1,
+            "reason": "Enjoyed the captain's answer to a marching song"
+          }
+        ],
+        "dcd": [
+          {
+            "actor": "first",
+            "key": "answer",
+            "memory": "Traded teasing verses with the captain during the march and lost the last rhyme."
+          }
+        ]
+      }
+    },
+    {
+      "id": "Quiet",
+      "label": "Give us an old song. Something worth remembering.",
+      "text": "%second% starts a quieter tune. The men know different words to it, but enough of them agree on the dead that the song holds together.\n\nFor a time you hear boots, breath, and voices which do not need to be loud. Nobody asks you what you are thinking of. You extend the same courtesy to them.",
+      "effects": [
+        {
+          "type": "MoodAll",
+          "amount": 0.1,
+          "reason": "Shared a quiet old song on the march"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "second",
+          "key": "old_song",
+          "memory": "Led the company in a quiet old marching song after the captain asked for something worth remembering."
+        }
+      ]
+    }
+  ],
+  "template": "road_company"
+}

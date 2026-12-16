@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_yard_manure",
+  "title": "The Yard",
+  "image": "gfx/ui/events/ne_0115_market_corner.png",
+  "rarity": "rare",
+  "family": "civil_boundary",
+  "tags": [
+    "settlement",
+    "contract",
+    "employer"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 16,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "day",
+    "location": "settlement",
+    "company": {
+      "counter": "contracts",
+      "minimum": 1
+    }
+  },
+  "participants": [
+    {
+      "id": "speaker",
+      "query": "any"
+    },
+    {
+      "id": "witness",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "yard_manure_opening",
+    "yard_manure_decision"
+  ],
+  "choices": [
+    {
+      "id": "shovel",
+      "label": "Clean his corner and be done with it.",
+      "text": "{speaker} takes the shovel. The reeve shows him the corner, then finds a second shovel when you ask whether he plans to stand and watch.\n\nThey clear it together. The harness seller opens his shutter fully and waves {witness} inside. {speaker} returns the shovel with the handle first. The reeve takes it more quietly than he offered it.",
+      "effects": []
+    },
+    {
+      "id": "elsewhere",
+      "label": "Find another harness seller.",
+      "text": "You tell {speaker} to leave the shovel alone. {witness} asks the man in the stall whether he intends to trade. He glances at his brother and starts closing the shutter.\n\nYou walk on. The reeve calls after you about remembering a company that will not clean its own mess. {speaker} starts to turn; you keep him moving.",
+      "effects": []
+    }
+  ],
+  "template": "yard_manure",
+  "tone": "tense",
+  "length": "standard",
+  "review": {
+    "brief": "A local reeve makes an unproved complaint and pressures one family-run stall. Refusal does not falsely disable the town's native market or assert the company actually held a contract here.",
+    "status": "sampled",
+    "reviewer": "Codex editorial revision; independent root review pending",
+    "notes": "Complete prompt and both outcomes rewritten from the implementation candidate. Native acceptance and human taste remain unclaimed."
+  }
+}

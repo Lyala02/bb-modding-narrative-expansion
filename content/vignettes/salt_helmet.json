@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_salt_helmet",
+  "title": "Salt in the Helmet",
+  "image": "gfx/ui/events/ne_road_dice.png",
+  "rarity": "common",
+  "family": "company_pastimes",
+  "tags": [
+    "camp",
+    "night",
+    "wager"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 7,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "night"
+  },
+  "participants": [
+    {
+      "id": "gambler",
+      "query": "any",
+      "backgrounds": [
+        "background.gambler"
+      ]
+    },
+    {
+      "id": "owner",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "salt_helmet_opening",
+    "salt_helmet_decision"
+  ],
+  "choices": [
+    {
+      "id": "stop",
+      "label": "No throw, no wager. Return the salt.",
+      "text": "{gambler} tips the salt onto a cloth. The two piles have mixed. {owner} divides them with his knife while {gambler} watches the blade.\n\nOne heap is a little larger. {owner} slides it toward the gambler, who accepts the settlement before anybody can improve it. Both men season their stew.",
+      "effects": []
+    },
+    {
+      "id": "throw",
+      "label": "Let the wager stand.",
+      "text": "{owner} takes his hand away. The dice tumble against the helmet and settle in {gambler}'s favor.\n\nThe gambler gathers the salt, then notices {owner} watching him spoon it into his stew. He stops after a pinch and ties the rest away.\n\n{owner} finishes his bowl without salt. When {gambler} offers another throw, he offers to wager the helmet instead.",
+      "effects": []
+    }
+  ],
+  "template": "salt_helmet",
+  "tone": "wry",
+  "length": "short",
+  "review": {
+    "brief": "A withdrawn salt wager creates a small, intelligible camp dispute with distinct outcomes and no unsupported company-wallet or food-store effects.",
+    "status": "sampled",
+    "reviewer": "Codex editorial revision; independent root review pending",
+    "notes": "Complete prompt and both outcomes rewritten from the implementation candidate. Native acceptance and human taste remain unclaimed."
+  }
+}

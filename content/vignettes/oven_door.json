@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_oven_door",
+  "title": "The Oven Door",
+  "image": "gfx/ui/events/ne_0115_oven_door.png",
+  "rarity": "uncommon",
+  "family": "ordinary_courtesy",
+  "tags": [
+    "settlement",
+    "courtesy"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 5,
+    "minimum_roster": 3,
+    "terrain": "any",
+    "time": "day",
+    "location": "settlement"
+  },
+  "participants": [
+    {
+      "id": "helper",
+      "query": "any"
+    },
+    {
+      "id": "witness",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "oven_door_opening",
+    "oven_door_decision"
+  ],
+  "choices": [
+    {
+      "id": "porter",
+      "label": "Pay the porter. (20 crowns)",
+      "text": "You pay twenty crowns. The porter gets the door aboard in three economical movements. The woman asks whether he could have done that as his contribution. He says the first contribution bought the door; this one has bought an answer to where she expects to put it.",
+      "effects": [
+        {
+          "id": "lose_crowns_small"
+        }
+      ]
+    },
+    {
+      "id": "carry",
+      "label": "We will carry it to the oven.",
+      "text": "Your men carry while the woman clears each turn. At the bakehouse they lower the door onto blocks. {helper} brushes rust from his coat. She thanks him and begins wondering aloud how the old door will come out. He points her towards a porter with an excellent handcart.",
+      "effects": []
+    }
+  ],
+  "template": "oven_door",
+  "tone": "warm",
+  "length": "short",
+  "review": {
+    "brief": "The Oven Door",
+    "status": "sampled",
+    "reviewer": "Codex editorial rewrite, 2 November 2026",
+    "notes": "Revised from the 2 November full-library assessment. Source and rendered checks are recorded in the new delivery receipt; historical R6 reviews do not certify these words. Human taste remains separate."
+  }
+}

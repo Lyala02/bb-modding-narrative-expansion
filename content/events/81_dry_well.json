@@ -1,0 +1,42 @@
+{
+  "schema_version": 2,
+  "template": "road_adventure",
+  "id": "event.ne_rumor_dry_well",
+  "state_prefix": "NE080.Rumor.dry_well",
+  "title": "The Woman in the Dry Well",
+  "image": "gfx/ui/events/ne_dry_well.png",
+  "weight": 1,
+  "text": "The well beside the road has been dry long enough for grass to grow from its joints. A mason is taking it apart. He has set three stones on a cloth and is trying to persuade a carter that their scratches are writing.\n\nThe carter calls them the Lady's fingers. The mason calls them measurements. He demonstrates with a thumb, two knuckles and a length of greasy string. The Lady of the First Water, he says, was neither a lady nor the first of anything. It was the name of a spring house. People stopped maintaining the channels, forgot how to read the mark and eventually invented a woman to blame.\n\nThen he turns over a stone bearing what looks rather like a face. He places it facedown again.\n\nYou ask about that one. He says he has not reached that part of the argument.",
+  "schedule": {
+    "key": "dry_well",
+    "minimum_day": 30
+  },
+  "setting": {
+    "terrain": "road",
+    "time": "day",
+    "minimum_roster": 3
+  },
+  "actors": [],
+  "choices": [
+    {
+      "id": "Listen",
+      "label": "Five crowns for a drink. Continue the argument.",
+      "text": "He takes a long drink and tells you that old steel sometimes sings when water moves beneath it. A blade in a stone might have been a tool, a lock or somebody's expensive mistake. He offers three explanations for how it could be drawn, none agreeing with the others.\n\nThe carter asks why his mother left flowers at spring houses if they were only pipes. The mason says mothers have always been troublesome evidence.",
+      "requires": {
+        "crowns": 5
+      },
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "crowns",
+          "amount": -5
+        }
+      ]
+    },
+    {
+      "id": "Leave",
+      "label": "Show me the mark. Keep the rest.",
+      "text": "He rubs the stone clean with his sleeve. Two short curves flank a straight cut. The carter sees fingers, the mason a channel and your quartermaster a place where a metal fitting has been pulled out.\n\nYou leave all three to their conclusions. Behind you the mason turns the faced stone over again."
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "schema_version": 2,
+  "template": "road_company",
+  "id": "event.ne_081_carter_room",
+  "state_prefix": "NE081.Scene.carter_room",
+  "title": "Room for One More",
+  "image": "gfx/ui/events/ne_081_carter_room.png",
+  "weight": 2,
+  "text": "The noise comes from the baggage wagon: the steady tap of a man taking care over work that does not need to be finished tonight. %subject% has removed a loose board and is fitting it again. There is room beside him where a companion's belongings stood.\n\nHe has driven carts for the dead before. That was work for strangers, he says, without looking up. It is a different business knowing how a man liked his blanket folded. %lost_name% will not need the space, but the carter cannot quite leave it broken. A few of the others have found reasons to linger nearby. There is enough work for another pair of hands if you choose to provide them.",
+  "schedule": {
+    "key": "carter_room",
+    "minimum_day": 20,
+    "maximum_occurrences": 1,
+    "cooldown_days": 40
+  },
+  "setting": {
+    "terrain": "any",
+    "time": "night",
+    "minimum_roster": 3
+  },
+  "actors": [
+    {
+      "id": "subject",
+      "profile": "brother",
+      "background": "corpse_carter"
+    }
+  ],
+  "choices": [
+    {
+      "id": "Help",
+      "label": "Two tools. I will hold the board.",
+      "text": "The repair takes longer with you helping, although he is tactful enough not to say so. Other men find small jobs around the wagon. The empty space remains when you finish. At least it no longer looks abandoned.",
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "tools",
+          "amount": -2
+        },
+        {
+          "type": "Mood",
+          "actor": "subject",
+          "amount": 0.3,
+          "reason": "Had company while tending a lost companion's place"
+        },
+        {
+          "type": "MoodAll",
+          "amount": 0.1,
+          "reason": "Helped put the baggage in order after a loss"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "subject",
+          "key": "remembered",
+          "memory": "Tended an empty place in the baggage after a companion's death; the captain stayed to help."
+        }
+      ],
+      "requires": {
+        "tools": 2
+      }
+    },
+    {
+      "id": "Peace",
+      "label": "Let him finish in peace.",
+      "text": "You leave a lamp where it will be useful and ask nobody to explain the work. The tapping continues until the board sits flush. In the morning the wagon is ready, and the carter has slept a little.",
+      "effects": [
+        {
+          "type": "Mood",
+          "actor": "subject",
+          "amount": 0.15,
+          "reason": "Was allowed to tend a companion's empty place"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "subject",
+          "key": "remembered",
+          "memory": "Quietly repaired a lost companion's place in the baggage wagon."
+        }
+      ]
+    },
+    {
+      "id": "Burn",
+      "label": "We need fuel more than an empty shelf.",
+      "text": "He sets down the hammer. The wood burns readily enough, which does not make the supper beside it easier to eat. Afterward the carter checks the lashings on the remaining baggage with unusual care.",
+      "effects": [
+        {
+          "type": "Mood",
+          "actor": "subject",
+          "amount": -0.3,
+          "reason": "Had a lost companion's place broken up for fuel"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "subject",
+          "key": "remembered",
+          "memory": "The captain ordered a lost companion's place in the baggage broken up for firewood."
+        }
+      ]
+    }
+  ],
+  "when": "CompanyWhen",
+  "on_enter": "CompanyPrepare",
+  "on_choice": "CompanyChoice",
+  "on_preflight": "CompanyPreflight"
+}

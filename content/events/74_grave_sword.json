@@ -1,0 +1,95 @@
+{
+  "schema_version": 2,
+  "id": "event.ne_road_grave_sword",
+  "state_prefix": "NE076.grave_sword",
+  "title": "A Sword for the Wrong Grave",
+  "image": "gfx/ui/events/ne_road_grave_sword.png",
+  "weight": 2,
+  "text": "The grave has a sword instead of a marker. It stands point down through a split in an old stone, the guard polished by weather and a great many hands. %finder% reads the name on the guard. It is not the name on the stone beside it.\n\nA shepherd watching his flock says both belonged to honest men. This seems an ambitious claim for a place with so few witnesses. He remembers an older shepherd telling him that one man carried the other's name home from a war. He cannot remember which man, or which war, and shows no sign of considering either detail essential.\n\nThe sword is sound. Its fittings are plain, its balance better than its appearance suggests. There is no miracle holding it here. You could take it, give it a proper burial, or leave a marker which admits what you do not know.",
+  "schedule": {
+    "key": "grave_sword",
+    "minimum_day": 30
+  },
+  "setting": {
+    "terrain": "road"
+  },
+  "actors": [
+    {
+      "id": "finder",
+      "profile": "brother"
+    },
+    {
+      "id": "witness",
+      "profile": "brother"
+    }
+  ],
+  "choices": [
+    {
+      "id": "Take",
+      "label": "The dead have no use for good steel.",
+      "text": "%finder% works the point free and cleans the blade with a rag. There is no voice, flash, or oath. It is a good arming sword, a little keener and more durable than most of its kind.\n\nThe shepherd watches you pack it. He says he hopes the name will be of use. Asked which name, he returns his attention to the sheep. The company receives the Road Warden's Sword.",
+      "effects": [
+        {
+          "type": "AddItem",
+          "actor": "blade",
+          "item": "road_warden_sword"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "finder",
+          "key": "found",
+          "memory": "Helped recover the Road Warden's Sword from a roadside grave bearing a different name.",
+          "item": "weapon.ne_road_warden_sword"
+        }
+      ]
+    },
+    {
+      "id": "Bury",
+      "label": "Open it carefully. Put the sword with whoever is there.",
+      "text": "There are bones, scraps of cloth, and the remains of a belt. Nothing settles the question of the names. %finder% lays the sword along the body and closes the grave more carefully than the first gravedigger did.\n\nHe stays behind the others for a little while. When he catches up, his manner is quieter and firmer. The work has given him two Resolve, permanently. The shepherd thanks him without explaining whom he has served.",
+      "effects": [
+        {
+          "type": "Stat",
+          "actor": "finder",
+          "stat": "Bravery",
+          "amount": 2
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "finder",
+          "key": "buried",
+          "memory": "Laid a good sword to rest in a roadside grave whose occupant could not be identified. The act strengthened his Resolve by two."
+        }
+      ]
+    },
+    {
+      "id": "Marker",
+      "label": "Twenty crowns for a sound marker. Leave the sword.",
+      "text": "You pay for a plain marker without a name. %witness% objects that a marker ought to tell a traveller who lies beneath it. You ask whether the existing two names have helped.\n\nHe thinks about this while the stone is set. The shepherd promises to keep the flock off the grave. It is an ordinary promise, and for once that is enough.",
+      "requires": {
+        "crowns": 20
+      },
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "crowns",
+          "amount": -20
+        },
+        {
+          "type": "Mood",
+          "actor": "witness",
+          "amount": 0.2,
+          "reason": "Helped leave a sound marker for an uncertain grave"
+        }
+      ]
+    },
+    {
+      "id": "Leave",
+      "label": "Leave the names to argue with each other.",
+      "text": "The sword remains. %finder% checks its edge once more before turning away. The shepherd raises a hand in farewell, or warning, or merely to shade his eyes. You do not ask him to choose."
+    }
+  ],
+  "template": "road_adventure"
+}

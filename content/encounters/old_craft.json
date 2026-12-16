@@ -1,0 +1,673 @@
+{
+  "schema_version": 1,
+  "id": "old_craft",
+  "art": {
+    "alchemist": "gfx/ui/events/ne_oldcraft_alchemist.png",
+    "apprentice": "gfx/ui/events/ne_oldcraft_apprentice.png",
+    "basin": "gfx/ui/events/ne_oldcraft_basin.png",
+    "channel": "gfx/ui/events/ne_oldcraft_channel.png",
+    "fish": "gfx/ui/events/ne_oldcraft_fish.png",
+    "formula_a": "gfx/ui/events/ne_oldcraft_formula_a.png",
+    "formula_b": "gfx/ui/events/ne_oldcraft_formula_b.png",
+    "plates": "gfx/ui/events/ne_oldcraft_plates.png",
+    "restoration": "gfx/ui/events/ne_oldcraft_restoration.png",
+    "retort": "gfx/ui/events/ne_oldcraft_retort.png",
+    "sage": "gfx/ui/events/ne_oldcraft_sage.png",
+    "toll": "gfx/ui/events/ne_oldcraft_toll.png",
+    "treatment": "gfx/ui/events/ne_oldcraft_treatment.png"
+  },
+  "screens": {
+    "Toll": {
+      "title": "The Toll That Outlived the Road",
+      "text": "The road ends before the tollhouse does. Grass has pushed the paving stones apart and a birch grows where the collector once sat. %brother% finds the counter by striking his shin against it. His opinion of the old empire improves little when a jar breaks under his boot.\n\nInside are corroded weights and a few pale, flattened objects. One has survived the damp better than the iron around it. He rubs it on his sleeve and holds it beside a weight which has lost its inscription.\n\n\"Buttons,\" someone says. There are no holes in them.\n\nYou turn the largest in your fingers. A man once put it away as carefully as another man puts away his wages. Whatever he meant to buy has waited longer than the buyer. There is only one whole piece worth carrying.",
+      "art": "toll",
+      "options": [
+        {
+          "id": "TakeToll",
+          "label": "Keep the curious piece."
+        },
+        {
+          "id": "Close",
+          "label": "Leave the piece here for now."
+        }
+      ]
+    },
+    "TollTaken": {
+      "title": "An Unspent Toll",
+      "text": "%brother% wraps the pale piece in a scrap of linen. The broken weights remain where he found them. A brother asks what the thing is worth. You tell him that depends on finding someone foolish enough to want it.\n\nThe jar goes back under the counter. You mark the place on the map, though there is little else to take.",
+      "art": "toll",
+      "options": [
+        {
+          "id": "Close",
+          "label": "Pack the piece and move on."
+        }
+      ]
+    },
+    "Alchemist": {
+      "title": "The Man Gathering Bitter Leaves",
+      "text": "An old man squats at the roadside cutting bitter leaves into a sack. A wheeled basket carries clay jars, a folded apron and enough glass to make every rut a personal enemy. He looks at the company, then at the road behind you, as if the two explain one another.\n\nHe offers an antidote and clean dressings for crowns. Nothing that will make a king of a fool, he says. Nothing that will persuade a king to stop being one either.\n\nWhen %brother% opens the purse, the old man sees the pale object wrapped beside it. His counting stops. He asks to hold it. After a long silence he asks where you found it, and this time he is looking at your face.",
+      "art": "alchemist",
+      "options": [
+        {
+          "id": "Recognize",
+          "label": "Tell him about the old tollhouse."
+        },
+        {
+          "id": "Store",
+          "label": "Ask about his ordinary preparations."
+        },
+        {
+          "id": "Close",
+          "label": "Leave the scholar to his gathering."
+        }
+      ]
+    },
+    "Recognized": {
+      "title": "Counted Before It Was Weighed",
+      "text": "\"A stater,\" he says. \"Not what men call pearls now. A proper one.\"\n\nHe returns it before you ask. He tells you of freshwater shells wider than a man's helmet, of pearls counted before gold could be weighed honestly, and of a craft which learned to make altered matter hold its shape. The shells are gone, or so every account he trusts has told him. Their pearls were spent long after anyone remembered what was spending them.\n\n\"Does it heal a wound?\" %brother% asks.\n\n\"A needle heals a wound. This may persuade the flesh it was never there. That is a different difficulty.\"\n\nHe gives directions to a modest stillhouse called the White Retort. Bring the piece if you wish. Keep it if you do not. Either way, he asks that you stop calling it a button.",
+      "art": "alchemist",
+      "options": [
+        {
+          "id": "Retort",
+          "label": "Return to the workbench."
+        },
+        {
+          "id": "Close",
+          "label": "Keep the directions. Return to the road."
+        }
+      ]
+    },
+    "Retort": {
+      "title": "The White Retort",
+      "text": "The White Retort is less white than advertised. Soot climbs its chimney and a broken retort supports a shelf of ordinary onions. Through the open door you can see rows of dark bottles and a workbench scarred by the failures its owner chose to keep.\n\nThe scholar takes your packs off the workbench before greeting you. He has pages to show you, questions to avoid, and a kettle whose contents he insists are tea.\n\n\"Miracles are what people call work they have not had to clean up after,\" he says. \"Sit where you are told. Don't touch the blue jar. It isn't valuable. It is poisonous.\"\n\nStaters available: %staters%.",
+      "art": "retort",
+      "options": [
+        {
+          "id": "Speak",
+          "label": "Speak with the scholar."
+        },
+        {
+          "id": "Store",
+          "label": "Purchase ordinary preparations."
+        },
+        {
+          "id": "Work",
+          "label": "Discuss Foundation work."
+        },
+        {
+          "id": "LeadA",
+          "label": "Ask after ancient formulae."
+        },
+        {
+          "id": "DeliverA",
+          "label": "Give him the first recovered text."
+        },
+        {
+          "id": "DeliverB",
+          "label": "Give him the second recovered text."
+        },
+        {
+          "id": "LeadBasin",
+          "label": "Ask about the basin in the margin."
+        },
+        {
+          "id": "Close",
+          "label": "Leave the White Retort."
+        }
+      ]
+    },
+    "Speak": {
+      "title": "What the Old Craft Remembers",
+      "text": "He sets a common tonic beside the stater. One works until the liver has dealt with it. The other, he says, can help a changed thing remain changed. He will not say whether it is chemistry, an old natural force, or merely a very stubborn habit of matter.\n\n\"Common alchemists treat what is wrong today. Anatomists ask what else a body might become. My predecessors asked what it had been before it was damaged. None of these questions is innocent merely because it is clever.\"\n\nHe has only fragments of his predecessors' work. They killed the great shells to practice it, then left their students books and no means to learn from their mistakes. He turns the pearl over once, carefully.",
+      "art": "retort",
+      "options": [
+        {
+          "id": "Schools",
+          "label": "Let the Anatomist answer him."
+        },
+        {
+          "id": "Apprentice",
+          "label": "Ask after the young man at the door."
+        },
+        {
+          "id": "Plates",
+          "label": "Show him the ancient empty shell."
+        },
+        {
+          "id": "Fish",
+          "label": "Ask whether news has come from the basin."
+        },
+        {
+          "id": "Retort",
+          "label": "Return to the workbench."
+        },
+        {
+          "id": "Close",
+          "label": "Leave the White Retort."
+        }
+      ]
+    },
+    "Schools": {
+      "title": "Two Directions of Travel",
+      "text": "The Anatomist rolls the pearl between two fingers. \"An impressive fixative. But you spend an extinct material forcing tissue backward.\"\n\n\"Toward what it was,\" the scholar says.\n\n\"Yes. That is precisely the waste. Nature has already devised stronger things than a man. Why restore his limitations?\"\n\nThe scholar wipes a glass which is already clean. \"Any butcher can add something to flesh. The difficulty is knowing what belongs there.\"\n\n%brother% tries to carry a bowl between them. He says he would be obliged if both schools of learning could leave room for a hungry man. Neither scholar moves quickly enough.",
+      "art": "retort",
+      "options": [
+        {
+          "id": "BackDebate",
+          "label": "A man ought to keep the shape he was born with."
+        },
+        {
+          "id": "StopDebate",
+          "label": "A sound improvement is worth having. Let the man decide."
+        },
+        {
+          "id": "Retort",
+          "label": "Return to the workbench."
+        },
+        {
+          "id": "Close",
+          "label": "Leave them to the argument."
+        }
+      ]
+    },
+    "Debate": {
+      "title": "The Man's Choice",
+      "text": "Your opinion settles nothing. The Anatomist has examples; the old man has objections. Both have seen men ruined by such work. Each calls his own caution wisdom.\n\nYou ask whether either has finished an argument by asking the man whose body was being discussed. The scholar puts down the glass. \"Agreement to the work is not agreement to every use somebody finds for it afterward.\"\n\nThe Anatomist says that depends on what was agreed. %brother% takes his bowl outside before the discussion can begin again.",
+      "art": "retort",
+      "options": [
+        {
+          "id": "Retort",
+          "label": "Return to the workbench."
+        },
+        {
+          "id": "Close",
+          "label": "Return to the company."
+        }
+      ]
+    },
+    "FormulaA": {
+      "title": "A Recipe Without Its Measure",
+      "text": "The mapped workroom has no roof. A furnace remains beneath the rubble, and beside it a stone box which was sealed more carefully than the door was built. %brother% lifts out two flattened pearls and a bundle of hard, waxed leaves covered in cramped writing.\n\nMost of the instructions are useless to you. One line repeats a word which a later hand has translated as pearl. Another hand has angrily corrected the translation. The word is margarite, and the weight beside it is a stater.\n\nA brother asks whether the writer ever considered drawing a picture. Whoever wrapped the leaves expected someone to understand them. You know one man who might.",
+      "art": "formula_a",
+      "options": [
+        {
+          "id": "TakeA",
+          "label": "Take the sealed text and its two Staters."
+        },
+        {
+          "id": "Close",
+          "label": "Leave the sealed box for now."
+        }
+      ]
+    },
+    "FormulaB": {
+      "title": "The Weight in the Cellar",
+      "text": "A shepherd has built a pen against the cellar entrance. His grandfather found it full of bottles, he says, all empty and all smelling of things which ought to stay dead. He lets the sheep use the good stones.\n\nBehind a fallen lintel lies a comparative weight made to fit a pale pearl exactly, and a second set of leaves protected in a lead-lined box. There are two Staters beneath it. The shepherd wants payment before you dismantle his wall; he would also accept enough tools to rebuild what your men must move.\n\n\"You can keep the writing,\" he says. \"If it was any use, the fellow would have written himself a new roof.\"",
+      "art": "formula_b",
+      "options": [
+        {
+          "id": "PayB",
+          "label": "Pay 750 crowns for access."
+        },
+        {
+          "id": "ToolsB",
+          "label": "Leave him 15 tools and lift the lintel."
+        },
+        {
+          "id": "Close",
+          "label": "Leave the cellar for now."
+        }
+      ]
+    },
+    "DeliveredA": {
+      "title": "What the Translation Left Out",
+      "text": "The scholar reads the disputed line three times. He does not thank you until the fourth.\n\n\"Not any pearl. Mature material from the Great Pearlshell. That is why their copies failed. They followed the words and substituted the substance.\"\n\nThe apprentice brings out a second lamp. By midnight the old man has a controlled method for Wholeness, and a note in the margin has given him somewhere else to look. He offers no speech about recovering a lost age. He asks whether you will lend him the clean side of the table.",
+      "art": "retort",
+      "options": [
+        {
+          "id": "Retort",
+          "label": "Return to the workbench."
+        },
+        {
+          "id": "Close",
+          "label": "Leave him to the translation."
+        }
+      ]
+    },
+    "DeliveredB": {
+      "title": "The Measure of a Former Man",
+      "text": "The second text supplies a method which the first assumed its reader already knew. The scholar compares the two weights, swears at a dead copyist, and laughs once without noticing.\n\nSecond Spring, he says, restores a body's earlier vigor. Deep Renewal strengthens its ordinary endurance. Together the texts suggest a greater procedure, but that will need careful preparation and a subject who understands its price.\n\n\"That one would restore the man,\" he says, watching the row of stoppered bottles. \"Not every improvement someone has put into him.\"",
+      "art": "retort",
+      "options": [
+        {
+          "id": "Retort",
+          "label": "Return to the workbench."
+        },
+        {
+          "id": "Close",
+          "label": "Leave him to compare the texts."
+        }
+      ]
+    },
+    "Work": {
+      "title": "Foundation Work",
+      "text": "The scholar weighs out nothing until you have agreed what is being attempted. A full Stater is too rare to spend on a tonic a village apothecary could make.\n\nWholeness restores injuries and lends the body strength. Second Spring removes Old, with its benefits as well as its penalties. Deep Renewal increases health and endurance. Ordinary preparations preserve Anatomist mutations. The Great Restoration does not.\n\nPermanent Foundation bonuses keep the strongest contribution to each attribute; drinking more bottles cannot pile the same strength on itself. Staters available: %staters%.",
+      "art": "treatment",
+      "options": [
+        {
+          "id": "Experiment",
+          "label": "Commission the uncertain preparation: 2 Staters, 2,000 crowns."
+        },
+        {
+          "id": "Wholeness",
+          "label": "Commission Wholeness: 2 Staters, 2,500 crowns."
+        },
+        {
+          "id": "Spring",
+          "label": "Commission Second Spring: 2 Staters, 2,500 crowns."
+        },
+        {
+          "id": "Renewal",
+          "label": "Commission Deep Renewal: 3 Staters, 3,500 crowns."
+        },
+        {
+          "id": "Collect",
+          "label": "Collect the preparation which is ready."
+        },
+        {
+          "id": "Apex",
+          "label": "Discuss the Great Restoration."
+        },
+        {
+          "id": "Retort",
+          "label": "Return to the workbench."
+        },
+        {
+          "id": "Close",
+          "label": "Commission nothing more. Leave the Retort."
+        }
+      ]
+    },
+    "Commissioned": {
+      "title": "A Day at the Furnace",
+      "text": "The scholar checks the agreed work in his notebook and puts your material away. A named preparation will follow its recovered formula. If you chose the uncertain preparation, he repeats that he cannot promise which part of a body it will restore.\n\nThe bottle will be ready after a day of work. You may go about your business. The furnace does not need an audience, and there are already enough people telling him how to stir.",
+      "art": "treatment",
+      "options": [
+        {
+          "id": "Retort",
+          "label": "Return to the workbench."
+        },
+        {
+          "id": "Close",
+          "label": "Return when the bottle is ready."
+        }
+      ]
+    },
+    "Collect": {
+      "title": "Glass Worth Carrying",
+      "text": "The bottle is cold, its stopper sealed with plain wax. The scholar tells you to give it to a living brother between battles, while the company is on the road. Nothing in it will teach him to swing a sword or turn a stranger into his friend.\n\n\"If it would do him no further good, keep it for somebody else. I have lost enough material to pride.\"\n\nThe apprentice wraps it twice before handing it over.",
+      "art": "treatment",
+      "options": [
+        {
+          "id": "Retort",
+          "label": "Return to the workbench."
+        },
+        {
+          "id": "Close",
+          "label": "Pack the bottle and leave."
+        }
+      ]
+    },
+    "Apex": {
+      "title": "What Belongs to a Man",
+      "text": "%subject% sits beside the workbench while the scholar explains the Great Restoration. It will mend his injuries, remove Old and restore natural strength. It will preserve his profession, training and the history which brought him here.\n\nIt will also remove the Anatomists' alterations listed below. Those consumed potions are not returned. The old man will not pretend that this is an incidental matter. A man who values those changes should keep them.\n\nSubject: %subject%.\nAlterations to be lost: %mutations%.\n%hollowed%Foundation bonuses after treatment: +20 HP, +15 maximum Fatigue, +10 Initiative, taking the strongest existing contribution per attribute.\nCost: 4 Staters and 6,000 crowns. Only one Great Restoration can be commissioned in this campaign.",
+      "art": "restoration",
+      "options": [
+        {
+          "id": "CycleSubject",
+          "label": "Consider another brother."
+        },
+        {
+          "id": "RestoreApex",
+          "label": "He understands. Begin the Great Restoration."
+        },
+        {
+          "id": "Retort",
+          "label": "Return to the workbench."
+        },
+        {
+          "id": "Close",
+          "label": "Leave without beginning the procedure."
+        }
+      ]
+    },
+    "Restored": {
+      "title": "The Remembered Form",
+      "text": "At first %subject% says nothing. He opens and closes one hand, as if expecting it to belong to someone else. There is sweat on the scholar's forehead and a dark ring around the bottom of an empty vessel.\n\n\"Do you feel like a new man?\" a brother asks.\n\nHe shakes his head. \"No.\"\n\nAfter a while he stands. \"I feel like the fellow who had to live through it. Only he can stand up straight now.\"\n\nThe scholar accepts that answer. Someone opens a window. Outside, ordinary men are arguing over a horse.",
+      "art": "restoration",
+      "options": [
+        {
+          "id": "Retort",
+          "label": "Return to the workbench."
+        },
+        {
+          "id": "Close",
+          "label": "Take him back to the company."
+        }
+      ]
+    },
+    "BasinLead": {
+      "title": "A Place Left Out of the Book",
+      "text": "There is a basin drawn in the margin, above a narrow channel and a fish whose fins have been counted with great care. No modern map gives the place a name. The old directions use a ruined wall as their landmark; that, at least, is a kind of landmark the world has never lacked.\n\nThe scholar thinks the note describes a Great Pearlshell bed. It will be empty, he says. Everything reliable says the last beds were emptied centuries ago.\n\nHe copies the directions anyway.",
+      "art": "formula_a",
+      "options": [
+        {
+          "id": "LeadBasin",
+          "label": "Put the basin on the map."
+        },
+        {
+          "id": "Retort",
+          "label": "Return to the workbench."
+        },
+        {
+          "id": "Close",
+          "label": "Leave the directions for now."
+        }
+      ]
+    },
+    "Basin": {
+      "title": "Something Beneath the Silt",
+      "text": "The basin is fed by a spring so cold that %brother% jerks his hand from it. Dark ridged shells lie beneath the clear water, larger than helmets and half buried in the gravel. One closes when his shadow crosses it.\n\nFor a moment nobody speaks. The men had been looking for remains.\n\nIn the sediment lie three loose mature pearls. There is no need to open a living shell to take them. Most of the animals are old; you see few small ones. A narrow channel ends at a collapsed wall of stone, dry on the far side.\n\nThe place has survived by being overlooked. You understand, with an uncomfortable clarity, how many sorts of men would wish to stop overlooking it.",
+      "art": "basin",
+      "options": [
+        {
+          "id": "TakePearls",
+          "label": "Recover only the three loose Staters."
+        },
+        {
+          "id": "Secret",
+          "label": "Keep the place between the men who found it."
+        },
+        {
+          "id": "InspectChannel",
+          "label": "Inspect the broken watercourse."
+        },
+        {
+          "id": "AskSage",
+          "label": "Bring the scholar here, if he will come."
+        },
+        {
+          "id": "Close",
+          "label": "Leave the basin for now."
+        }
+      ]
+    },
+    "Channel": {
+      "title": "The Water's Old Road",
+      "text": "Water seeps through the fallen stones but a fish could not pass. The old channel once joined a larger stream. Whatever carried the young shells away, or brought what they needed back, has not passed here in a long time.\n\nYour men can clear the blockage. It is ordinary work: lifting stones, setting a sound edge, keeping provisions dry and paying the hands who know how to do it. A day will pass before the new channel can be safely opened. The old animals have already waited longer than your company is likely to exist.",
+      "art": "channel",
+      "options": [
+        {
+          "id": "StartHabitat",
+          "label": "Begin: 1,000 crowns, 35 tools and 50 provisions."
+        },
+        {
+          "id": "StartAssisted",
+          "label": "Use the scholar's plan: 500 crowns, 20 tools and 30 provisions."
+        },
+        {
+          "id": "CompleteHabitat",
+          "label": "Inspect the completed channel after a day."
+        },
+        {
+          "id": "Close",
+          "label": "Leave the channel for now."
+        }
+      ]
+    },
+    "Sage": {
+      "title": "The Old Man Has No Name for It",
+      "text": "The scholar kneels beside the water. He has argued with you about almost everything that has ever been dead. Confronted with something living, he finds nothing to say.\n\nAt last he points out the different growth ridges and the fish drawn in the margin. The larvae need a host for part of their journey. The old adults can live a century; their presence is not proof that another generation will follow them. The blocked channel is a patient sort of extinction.\n\nOne brother suggests opening a specimen to see what makes it valuable. The old man says that his own predecessors settled so much that there are no specimens left anywhere else he knows.\n\nThe scholar points to a small shell among the stones. \"Watch that one. We have already learned what happens when we open them.\"",
+      "art": "sage",
+      "options": [
+        {
+          "id": "StartAssisted",
+          "label": "Use his plan: 500 crowns, 20 tools and 30 provisions."
+        },
+        {
+          "id": "Secret",
+          "label": "Keep the colony undisturbed for now."
+        },
+        {
+          "id": "Close",
+          "label": "End the discussion for now."
+        }
+      ]
+    },
+    "HabitatStarted": {
+      "title": "Work for Men with Hands",
+      "text": "The first stones come away with ropes and bad language. The men who laughed at the idea of digging a road for fish stop laughing when the largest slab moves.\n\nThe work will take a full day. You leave the last narrow barrier in place until the bed has settled. Nobody is ordered to stand watching it. The basin is still there when you turn your back.",
+      "art": "channel",
+      "options": [
+        {
+          "id": "Close",
+          "label": "Give the work its day."
+        }
+      ]
+    },
+    "HabitatFinished": {
+      "title": "The Channel Opens",
+      "text": "The first water over the sill carries mud, a dead leaf and nothing worth selling. Then the flow clears. %brother% watches it run around a shell which has outlived three of the stones in the old wall.\n\nAn empty shell lies under the cleared bank. It died naturally long ago; there is no animal left to disturb. Its pale inner layers are still sound. You keep the material for the scholar.\n\nNo great change announces itself. The fish will have to find their way back. The men wash their hands and ask what is for supper.",
+      "art": "channel",
+      "options": [
+        {
+          "id": "Close",
+          "label": "Return to the road."
+        }
+      ]
+    },
+    "Fish": {
+      "title": "Fish in the Channel",
+      "text": "A folded note from the White Retort reaches the company. Fish have passed the cleared channel, and careful hands have found signs of larval settlement on the downstream gravel. The writer underlines signs, as if expecting the old man to object to excessive optimism.\n\nWrapped in the paper is a Stater found loose in the old sediment during the work. No living shell was opened. It was not made in the weeks since you left.\n\nThe old adults will not be replaced in your lifetime. For the first time in a long while, there may be someone to replace them at all.",
+      "art": "fish",
+      "options": [
+        {
+          "id": "TakeLetter",
+          "label": "Keep the note and the single old Stater."
+        },
+        {
+          "id": "Retort",
+          "label": "Return to the workbench."
+        },
+        {
+          "id": "Close",
+          "label": "Leave the note for now."
+        }
+      ]
+    },
+    "Plates": {
+      "title": "Plates from an Empty Shell",
+      "text": "The scholar turns the empty shell toward the light. There is no pearl in it. There is no reason, he says, that there ought to be. The shell itself is a different material, built to bear water, age and the rude attention of heavier things.\n\nHe can prepare pale layers for a suit of body armor. It will take ordinary workshop supplies and crowns. He does not ask for a Stater, and seems offended that you expected him to grind one into every jar.\n\nThere is material for one set. The animal which made it is long past needing your thanks.",
+      "art": "plates",
+      "options": [
+        {
+          "id": "MakePlates",
+          "label": "Prepare one set: the dead shell and 2,500 crowns."
+        },
+        {
+          "id": "Retort",
+          "label": "Return to the workbench."
+        },
+        {
+          "id": "Close",
+          "label": "Leave the shell for now."
+        }
+      ]
+    },
+    "PlateMade": {
+      "title": "What the Shell Left Behind",
+      "text": "The plates are pale without shining. Bound over a breast and shoulder, they look like something a practical man might wear after he had stopped asking whether it would make him handsome.\n\nThe scholar taps one with a spoon. \"It holds,\" he says. Then he gives the spoon to the apprentice, who knows better than to ask for a demonstration with an axe.",
+      "art": "plates",
+      "options": [
+        {
+          "id": "Retort",
+          "label": "Return to the workbench."
+        },
+        {
+          "id": "Close",
+          "label": "Pack the plates and leave."
+        }
+      ]
+    },
+    "Apprentice": {
+      "title": "A Trade with Moving Men",
+      "text": "The apprentice waits until the scholar has finished speaking before asking you whether the company needs another pair of hands. The old man looks up, though neither seems surprised.\n\n\"You've learned what can be learned from glass, bones and my bad temper,\" the scholar says.\n\n\"Then I ought to learn from men who are still moving.\"\n\n\"Most of these are moving toward an early grave.\"\n\n\"A change of scenery, then.\"\n\nHe has been a subject, a workshop hand and an apprentice. He would like to be a man earning his own pay. Six hundred crowns will settle his equipment and outstanding work. His common learning does not include the Old Craft; the Retort remains here.",
+      "art": "apprentice",
+      "options": [
+        {
+          "id": "Hire",
+          "label": "Offer him a place: 600 crowns."
+        },
+        {
+          "id": "DeclineRecruit",
+          "label": "Tell him honestly that this life is not his to follow."
+        },
+        {
+          "id": "Retort",
+          "label": "Return to the workbench."
+        },
+        {
+          "id": "Close",
+          "label": "Decide another time."
+        }
+      ]
+    },
+    "Joined": {
+      "title": "A Place of His Own",
+      "text": "Otmar brings a bag of clean clothes, a small box of ordinary remedies and no book of secret formulae. The scholar checks the bag as if hoping to find an excuse to object. He finds none.\n\nOutside, a brother asks what special work the newcomer can do. Otmar says he can wash a bowl properly. This is received with more enthusiasm than any account of his unusual body.\n\nThe old man closes the door after telling him to write. Otmar waits until you have walked a little way before answering.",
+      "art": "apprentice",
+      "options": [
+        {
+          "id": "Close",
+          "label": "Take Otmar back to the company."
+        }
+      ]
+    },
+    "Declined": {
+      "title": "The Work That Remains",
+      "text": "He takes the answer without asking you to dress it more kindly. There is glass to wash and a lamp to fill. The scholar waits until the young man has left the room before saying that some men are fortunate when an adventure refuses them.\n\nYou cannot tell whether he believes it. There is no reason to ask.",
+      "art": "retort",
+      "options": [
+        {
+          "id": "Retort",
+          "label": "Return to the workbench."
+        },
+        {
+          "id": "Close",
+          "label": "Leave the White Retort."
+        }
+      ]
+    },
+    "Personal": {
+      "title": "The Least Interesting Man in the Room",
+      "text": "Otmar sits by the fire repairing a strap. A brother asks to see the old seams in his hand. Another asks whether an axe would leave the same sort of scar if he were cut again.\n\n\"I had hoped,\" he says, pulling the strap tight, \"eventually to become the least interesting man in the room.\"\n\nHe says it mildly enough that the men can pretend not to have heard. An Anatomist would have several useful questions. A man trying to eat his supper may have useful reasons not to answer them.",
+      "art": "apprentice",
+      "options": [
+        {
+          "id": "Respect",
+          "label": "Tell the men to ask him about his day instead."
+        },
+        {
+          "id": "Mock",
+          "label": "An unusual man must expect unusual questions."
+        },
+        {
+          "id": "Close",
+          "label": "Leave the men to their supper."
+        }
+      ]
+    },
+    "PersonalResult": {
+      "title": "An Ordinary Supper",
+      "text": "Otmar finishes the strap while the talk carries on around him. He puts the work beside his bowl and eats before anyone thinks of another question.\n\nWhen a man asks about a loose buckle, he holds out his hand for the belt. This, at least, is a job he can finish.",
+      "art": "apprentice",
+      "options": [
+        {
+          "id": "Close",
+          "label": "Let him finish his meal."
+        }
+      ]
+    },
+    "Store": {
+      "title": "Preparations for Ordinary Troubles",
+      "text": "The small shelf holds antidote and clean dressings. The scholar charges the ordinary value of the work and will sell at most two preparations in twenty days. He says he has neighbors, and their troubles do not stop merely because yours are more heavily armed.\n\nThere are no mutation draughts here. He points you toward the workbench if that is the argument you have come to have.",
+      "art": "retort",
+      "options": [
+        {
+          "id": "BuyAntidote",
+          "label": "Purchase an ordinary antidote."
+        },
+        {
+          "id": "BuyBandage",
+          "label": "Purchase clean bandages."
+        },
+        {
+          "id": "Retort",
+          "label": "Return to the workbench."
+        },
+        {
+          "id": "Close",
+          "label": "Buy nothing more. Leave."
+        }
+      ]
+    },
+    "Blocked": {
+      "title": "Not Like This",
+      "text": "The scholar puts down his tools. 'Not like this.' He checks the supplies and looks toward the packs. Something needed for the work is missing, or the company is no longer ready to proceed.\n\nAnything already paid or used remains spent. He will check the unfinished work before accepting another price; you cannot assume that an interrupted procedure can simply begin again.",
+      "art": "retort",
+      "options": [
+        {
+          "id": "Retort",
+          "label": "Return to the workbench."
+        },
+        {
+          "id": "Close",
+          "label": "Set the work aside for now."
+        }
+      ]
+    },
+    "Done": {
+      "title": "The Work Is Set Aside",
+      "text": "The scholar closes the relevant page. What was taken, paid or learned has been accounted for. The rest can wait until you return.",
+      "art": "retort",
+      "options": [
+        {
+          "id": "Retort",
+          "label": "Return to the workbench."
+        },
+        {
+          "id": "Close",
+          "label": "Return to the road."
+        }
+      ]
+    }
+  },
+  "beats": {
+    "OC01": "Toll",
+    "OC02": "Alchemist",
+    "OC03": "Retort",
+    "OC04": "Schools",
+    "OC05": "FormulaA",
+    "OC06": "FormulaB",
+    "OC07": "Commissioned",
+    "OC08": "Apex",
+    "OC09": "BasinLead",
+    "OC10": "Basin",
+    "OC11": "Channel",
+    "OC12": "Sage",
+    "OC13": "Fish",
+    "OC14": "Plates",
+    "OC15": "Apprentice",
+    "OC16": "Personal"
+  }
+}

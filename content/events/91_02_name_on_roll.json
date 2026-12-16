@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "template": "road_company",
+  "id": "event.ne_pilot_name_on_roll",
+  "state_prefix": "NE.Pilot.name_on_roll",
+  "title": "A Name on the Roll",
+  "image": "gfx/ui/events/ne_road_letter.png",
+  "weight": 2,
+  "text": "%witness% finds a little stitched book beneath the spare straps. Most of it is blank. A previous owner has ruled the first pages into columns and abandoned the work before putting a name in them.\n\nYour brother tests a loose page around a cracked buckle. It fits admirably. He unwraps it again.\n\n\"Could keep this with the roll.\"\n\nYou ask whether the present roll has offended him. He turns to the blank back pages and taps them.\n\n\"A place for men who stop drawing wages. So the next baggage keeper doesn't throw them out with an old pay list.\"\n\nHe has thought far enough to see the nuisance. Someone must keep the book dry and pass it on. Someone must tell the new keeper which names belong there. He asks what they should write when a man disappears and nobody sees the end.\n\nYou look at the empty column. The buckle needs wrapping whichever answer you give. Your brother holds the loose page flat, waiting to learn whether it is still a page.",
+  "schedule": {
+    "key": "name_on_roll",
+    "family": "company",
+    "minimum_day": 20,
+    "cooldown_days": 30,
+    "maximum_occurrences": 1
+  },
+  "setting": {
+    "terrain": "any",
+    "time": "any",
+    "minimum_roster": 2
+  },
+  "actors": [
+    {
+      "id": "witness",
+      "profile": "brother"
+    }
+  ],
+  "choices": [
+    {
+      "id": "Keep",
+      "label": "Keep it with the roll. The dead belong in our account.",
+      "text": "You put the page back and bind the book with a spare strap. Names, dates and what the company knows: the next keeper is to receive it with the roll.\n\n\"And when we don't know?\"\n\n\"Leave room.\"\n\n%witness% tests the strap, finds a dry place in the chest and moves a sack that would drip on it. The buckle goes into an old rag. He complains that the rag has been waiting for a job all week."
+    },
+    {
+      "id": "Discard",
+      "label": "Use the paper. We have enough to carry.",
+      "text": "You tell him to use the paper. %witness% unpicks the stitching carefully, wraps the buckle and begins folding pockets for the small fittings.\n\nOne sheet still has its ruled columns. He uses it last, with the lines facing inward. The company roll returns to the chest by itself.\n\nWhen the fire is banked, someone asks whether the empty cover is useful. Your brother turns it over, then lets it go with the scraps."
+    }
+  ],
+  "when": "PilotWhen",
+  "on_enter": "PilotPrepare",
+  "on_preflight": "PilotPreflight",
+  "on_prompt": "PilotPrompt",
+  "on_choice": "PilotChoice",
+  "on_result": "PilotResult"
+}

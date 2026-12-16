@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_story_name_behind_the_boast",
+  "state_prefix": "NE.Stories.NameBehindTheBoast",
+  "title": "The Name Behind the Boast",
+  "image": "gfx/ui/events/ne_name_behind_the_boast.png",
+  "weight": 5,
+  "reaction": {
+    "actor": "brother",
+    "kind": "champion"
+  },
+  "text": "At the fire, a brother's victory over a champion has improved in the telling. The opponent has grown another foot and the fight has lost every helping hand. The man who struck the killing blow interrupts to give the champion's name. 'If you are putting it in the account, captain, put the name in too.'",
+  "conditions": [
+    {
+      "type": "Once"
+    },
+    {
+      "type": "Unpaused"
+    },
+    {
+      "type": "Travelling"
+    },
+    {
+      "type": "CompanyPresent"
+    },
+    {
+      "type": "DeedReaction",
+      "actor": "brother",
+      "kind": "champion"
+    }
+  ],
+  "actors": [
+    {
+      "id": "brother",
+      "select": {
+        "type": "DeedBrother",
+        "kind": "champion"
+      }
+    },
+    {
+      "id": "witness_one",
+      "select": {
+        "type": "ReactionWitness",
+        "primary": "brother",
+        "offset": 0
+      }
+    }
+  ],
+  "choices": [
+    {
+      "id": "Honest",
+      "outcome": "account_honest",
+      "label": "His name, and how it happened. Nothing taller.",
+      "text": "You put down an honest account. The helping hands remain in it, and so does the name of the opponent. Your champion reads the line twice. The storyteller complains that accuracy is a poor way to end an evening.",
+      "close": "The account will stand.",
+      "requires": [],
+      "effects": [
+        {
+          "type": "MoodChange",
+          "actor": "brother",
+          "amount": 0.2,
+          "reason": "The captain kept an honest account of his champion kill",
+          "optional": false
+        }
+      ],
+      "memory": "The captain kept an honest account of his credited champion kill, including the opponent rather than only the boast.",
+      "personality": {
+        "greedy": {
+          "text": "He counts the helping hands in your account as if each will claim a share. The opponent keeps his name and ordinary height. Your brother asks whether accuracy will earn anyone an extra crown.",
+          "mood": -0.1
+        },
+        "brutal": {
+          "text": "He checks that the killing blow remains his. The opponent's name can stay beside it. 'Let the next one read it,' he says, though the account is unlikely to travel that far.",
+          "mood": 0.05
+        }
+      }
+    },
+    {
+      "id": "Boast",
+      "outcome": "account_embellished",
+      "label": "Give the men a story worth hearing.",
+      "text": "You allow the larger opponent and the lonely hero. The men enjoy the account immensely. The brother who did the killing says the champion's name once more, then lets the shouting cover it.",
+      "close": "The men have earned their tale.",
+      "requires": [],
+      "effects": [
+        {
+          "type": "MoodChange",
+          "actor": "brother",
+          "amount": -0.2,
+          "reason": "The captain preferred a boast to an honest account of his champion kill",
+          "optional": false
+        },
+        {
+          "type": "MoodChange",
+          "actor": "witness_one",
+          "amount": 0.15,
+          "reason": "Enjoyed the company's tale of a champion kill",
+          "optional": true
+        }
+      ],
+      "memory": "The captain favoured an embellished account of his champion kill; the men enjoyed it while the opponent's name was lost in the telling.",
+      "personality": {
+        "greedy": {
+          "text": "Your champion helps the storyteller improve the opponent. A larger dead man ought to bring a larger future fee. He supplies the name only when somebody asks which champion was so costly.",
+          "mood": 0.2
+        },
+        "brutal": {
+          "text": "He corrects the tale only to make the killing uglier. By the end even the men who were there are listening. He looks pleased with what the champion has become after death.",
+          "mood": 0.25
+        }
+      }
+    },
+    {
+      "id": "Refuse",
+      "outcome": "account_unwritten",
+      "label": "Leave the account. We were there.",
+      "text": "You close the account before either version becomes ink. The brother sits back down. Someone begins another tale, and for once its hero is not required to approve it.",
+      "close": "Let the fire have it.",
+      "requires": [],
+      "effects": [
+        {
+          "type": "MoodChange",
+          "actor": "brother",
+          "amount": 0.05,
+          "reason": "Was spared a written boast about his champion kill",
+          "optional": false
+        }
+      ],
+      "memory": "The captain refused to turn his champion kill into a written company tale.",
+      "personality": {
+        "greedy": {
+          "text": "He watches you close the account. 'We were there,' he repeats, 'but the next employer wasn't.' The fire gets its tale and the account remains blank.",
+          "mood": -0.15
+        },
+        "brutal": {
+          "text": "He shrugs when you close the account. The opponent is just as dead without a line of ink. He asks who is taking the next watch.",
+          "mood": 0
+        }
+      }
+    }
+  ],
+  "pack": "Stories"
+}

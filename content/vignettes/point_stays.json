@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_point_stays",
+  "title": "The Point Stays",
+  "image": "gfx/ui/events/ne_road_fencing.png",
+  "rarity": "uncommon",
+  "family": "practice_order",
+  "tags": [
+    "camp",
+    "drill"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 15,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "day"
+  },
+  "participants": [
+    {
+      "id": "squire",
+      "query": "any",
+      "backgrounds": [
+        "background.squire"
+      ]
+    },
+    {
+      "id": "knight",
+      "query": "any",
+      "backgrounds": [
+        "background.hedge_knight"
+      ]
+    }
+  ],
+  "text": [
+    "point_stays_opening",
+    "point_stays_decision"
+  ],
+  "choices": [
+    {
+      "id": "lower",
+      "label": "Lower it. Let him show the correction.",
+      "text": "{knight} draws the blade back. {squire} brings his shield across the opening and sets his feet again.\n\nThe knight taps the shield once with his point. \"There. Keep it.\" This time the squire watches his own hand through the next pass.",
+      "effects": []
+    },
+    {
+      "id": "answer",
+      "label": "Answer him first. Then reset.",
+      "text": "{squire} says where the shield should have been. {knight} lowers his point and waits while the squire brings it back.\n\nThe next pass is better. When they stop, {squire} asks whether naming his mistakes has to take longer than making them.",
+      "effects": []
+    }
+  ],
+  "template": "point_stays",
+  "tone": "tense",
+  "length": "short",
+  "review": {
+    "brief": "A hedge knight prolongs a safe practice demonstration until a squire names the opening he left.",
+    "status": "sampled",
+    "reviewer": "Codex independent editorial review and rewrite after Grok implementation",
+    "notes": "Complete prompt and both outcomes rewritten after independent audit. Existing exact selectors retained or corrected as recorded in JSON; no age or invented tracked achievement inferred. Reused owned artwork reviewed at native size; human taste and new native acceptance remain pending."
+  }
+}

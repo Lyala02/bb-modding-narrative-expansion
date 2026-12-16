@@ -1,0 +1,22 @@
+{
+  "version": "0.11.8",
+  "kind": "pending-review",
+  "tool": "built-in image_gen",
+  "prompts_sha256": "42d516dc0456ae4f32fd46c853563d99ebac2e45ec34b4fd92e77976a36e7193",
+  "assets": [
+    {
+      "master": "assets-source/0.11.8/masters/salt_tomorrow.png",
+      "master_sha256": "4f90bd9789918c7b2a425a77d6626e618ee1ca75817514dfbde4285bc616544d",
+      "file": "mod/gfx/ui/events/ne_0118_salt_tomorrow.png",
+      "sha256": "e1af242627627445668db41f196544339d9a3c5873791fd54796d3d3bee1ebef",
+      "size": [
+        210,
+        210
+      ]
+    }
+  ],
+  "packed": {
+    "sources": {},
+    "outputs": {}
+  }
+}

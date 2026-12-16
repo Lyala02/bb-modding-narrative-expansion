@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_board_piece",
+  "title": "The Last Move",
+  "image": "gfx/ui/events/ne_0115_board_piece.png",
+  "rarity": "common",
+  "family": "company_pastimes",
+  "tags": [
+    "camp",
+    "company_pastimes"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 5,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "night"
+  },
+  "participants": [
+    {
+      "id": "player",
+      "query": "any"
+    },
+    {
+      "id": "opponent",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "board_piece_opening",
+    "board_piece_decision"
+  ],
+  "choices": [
+    {
+      "id": "replay",
+      "label": "Put it at the agreed start. Let him take that turn again.",
+      "text": "You set the replacement where they both remember the move beginning. “Your turn again,” you tell {player}. {opponent} leans back. “All right. But I'm having the next one.” {player} nods and chooses where to move the pebble. This time {opponent} watches it all the way.",
+      "effects": []
+    },
+    {
+      "id": "keep",
+      "label": "Keep the rest as it stands. Agree a place for that one.",
+      "text": "{opponent} points beside a groove in the board. “There. Leave everything else.” {player} looks over the pieces, then sets the marked pebble in the offered place. “Your turn, then.” {opponent} reaches for a stone. {player} sits back and lets him move it.",
+      "effects": []
+    }
+  ],
+  "template": "board_piece",
+  "tone": "wry",
+  "length": "short",
+  "review": {
+    "brief": "The Last Move",
+    "status": "sampled",
+    "reviewer": "Frozen R6 author and independent editorial review",
+    "notes": "Exact retained R6 text; independent editorial retention. Human taste and final native art/pacing review remain pending."
+  }
+}

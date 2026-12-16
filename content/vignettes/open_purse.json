@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_open_purse",
+  "title": "The Purse on the Crate",
+  "image": "gfx/ui/events/ne_081_crown_chorus.png",
+  "rarity": "common",
+  "family": "camp_stores",
+  "tags": [
+    "camp",
+    "night",
+    "pay"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 10,
+    "minimum_roster": 3,
+    "terrain": "any",
+    "time": "night"
+  },
+  "participants": [
+    {
+      "id": "thief",
+      "query": "any",
+      "backgrounds": [
+        "background.thief"
+      ]
+    },
+    {
+      "id": "noble",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "open_purse_opening",
+    "open_purse_decision"
+  ],
+  "choices": [
+    {
+      "id": "count",
+      "label": "Finish the count. Keep the singer out of it.",
+      "text": "You move the lute case off the crate and stand beside the money. {thief} counts, checks the bottom seam of his purse, and finds the missing coin caught there.\n\n{noble} takes his hand off the crate. The singer asks whether anyone has found something more valuable than a rhyme.",
+      "effects": []
+    },
+    {
+      "id": "lock",
+      "label": "Put it away. Count somewhere quieter.",
+      "text": "{thief} sweeps his coins back into the purse. {noble} leads him to the baggage, where they count them on a folded cloak.\n\nThe song manages well enough without knowing the total. When the two return, {thief} has sewn a loose seam in his purse.",
+      "effects": []
+    }
+  ],
+  "template": "open_purse",
+  "tone": "wry",
+  "length": "short",
+  "review": {
+    "brief": "A brother counts his private coins in front of a campfire audience and attracts unwanted attention.",
+    "status": "sampled",
+    "reviewer": "Codex independent editorial review and rewrite after Grok implementation",
+    "notes": "Complete prompt and both outcomes rewritten after independent audit. Existing exact selectors retained or corrected as recorded in JSON; no age or invented tracked achievement inferred. Reused owned artwork reviewed at native size; human taste and new native acceptance remain pending."
+  }
+}

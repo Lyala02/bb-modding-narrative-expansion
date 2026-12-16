@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_cup_sale",
+  "title": "Twenty Crowns for the Cup",
+  "image": "gfx/ui/events/ne_0115_market_corner.png",
+  "rarity": "common",
+  "family": "small_trade",
+  "tags": [
+    "settlement",
+    "market",
+    "trade"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 8,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "day",
+    "location": "settlement"
+  },
+  "participants": [
+    {
+      "id": "vagabond",
+      "query": "any",
+      "backgrounds": [
+        "background.vagabond"
+      ]
+    },
+    {
+      "id": "peddler",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "cup_sale_opening",
+    "cup_sale_decision"
+  ],
+  "choices": [
+    {
+      "id": "sell",
+      "label": "Take his offer for the company. (Gain 20 crowns)",
+      "text": "{vagabond} hands over the tin cup. The stallholder pays you twenty crowns and puts it where customers can see the decorated handle.\n\n{peddler} offers to help find a replacement. {vagabond} says he can manage the buying himself, then tries the wooden one again. This time he checks whether it stands flat.",
+      "effects": [
+        {
+          "id": "gain_crowns_small"
+        }
+      ]
+    },
+    {
+      "id": "keep",
+      "label": "Keep your cup.",
+      "text": "{vagabond} hooks the handle through his belt. {peddler} tells the stallholder he will have to find another fine antique.\n\n\"It is not that old,\" {vagabond} says as you leave.\n\nHe takes it off his belt, rubs the handle with his thumb and puts it back.",
+      "effects": []
+    }
+  ],
+  "template": "cup_sale",
+  "tone": "wry",
+  "length": "short",
+  "review": {
+    "brief": "A brother voluntarily offers an ordinary sentimental possession for a public company sale; an actual unnamed outside buyer supplies the crowns. No player brother is cast as a departing merchant.",
+    "status": "sampled",
+    "reviewer": "Codex editorial revision; independent root review pending",
+    "notes": "Complete prompt and both outcomes rewritten from the implementation candidate. Native acceptance and human taste remain unclaimed."
+  }
+}

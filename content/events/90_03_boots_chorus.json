@@ -1,0 +1,77 @@
+{
+  "schema_version": 2,
+  "template": "road_company",
+  "id": "event.ne_081_boots_chorus",
+  "state_prefix": "NE081.Scene.boots_chorus",
+  "title": "A Chorus for Worn Boots",
+  "image": "gfx/ui/events/ne_081_boots_chorus.png",
+  "weight": 2,
+  "text": "%cantor% has been listening to complaints about the road. Instead of adding his own, he finds a tune for them. It is a simple tune, well suited to men whose singing has been mistaken for an alarm.\n\nBy the second verse the cook has been blamed for the rain. By the third, somebody has worked your name into a rhyme with a blister. The cantor glances toward your tent to see how far the evening may safely go. Around the fire, men who had been counting the miles are beginning to count the beats instead.",
+  "schedule": {
+    "key": "boots_chorus",
+    "minimum_day": 20,
+    "maximum_occurrences": 3,
+    "cooldown_days": 40
+  },
+  "setting": {
+    "terrain": "any",
+    "time": "night",
+    "minimum_roster": 5,
+    "performer": true
+  },
+  "actors": [
+    {
+      "id": "cantor",
+      "profile": "brother",
+      "background": "company_cantor"
+    }
+  ],
+  "choices": [
+    {
+      "id": "Sing",
+      "label": "Let them finish it. Even the verse about me.",
+      "text": "The rhyme is poor and the delivery worse. The men repeat it anyway. A few minutes later there is room at the fire for men who had been keeping to themselves. Tomorrow their feet will hurt just as much. Tonight the road has finally supplied something worth laughing at.",
+      "effects": [
+        {
+          "type": "MoodAll",
+          "amount": 0.15,
+          "reason": "Sang the chorus about worn boots"
+        }
+      ]
+    },
+    {
+      "id": "Pay",
+      "label": "Twenty-five crowns for a better last verse.",
+      "text": "%cantor% weighs the coins, then announces that the captain has commissioned a revision. It makes you sound considerably wiser until the final rhyme. The company takes to that one immediately. You have paid more for less useful things.",
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "crowns",
+          "amount": -25
+        },
+        {
+          "type": "MoodAll",
+          "amount": 0.25,
+          "reason": "Enjoyed the captain-funded last verse"
+        }
+      ],
+      "requires": {
+        "crowns": 25
+      }
+    },
+    {
+      "id": "Quiet",
+      "label": "Enough. We march early.",
+      "text": "The instrument goes quiet at once. The company settles back into its ordinary murmuring. Later you hear someone repeat the blister rhyme very softly, followed by the sound of a man trying not to laugh."
+    }
+  ],
+  "when": "CompanyWhen",
+  "on_enter": "CompanyPrepare",
+  "on_choice": "CompanyChoice",
+  "on_preflight": "CompanyPreflight",
+  "variants": [
+    "%cantor% turns the evening complaints about torn boots into a tune. The men supply names, places and increasingly unlikely remedies. By the time your name appears, even the cook is listening. The cantor leaves a space for the final verse and looks toward you.",
+    "A boot has been placed beside the fire like an honored guest. %cantor% informs it that its years of faithful service will be remembered, provided its owner stops attempting repairs with cooking string. The owner demands a verse in his defense. The men look to see whether you are enjoying this.",
+    "The company has crossed the same muddy stretch three times in argument about the route. Now %cantor% is singing its praises as though it were a nobleman paying for the privilege. The chorus improves as the compliments become less convincing. Someone asks whether the captain will sponsor the ending."
+  ]
+}

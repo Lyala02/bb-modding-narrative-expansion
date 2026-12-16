@@ -1,0 +1,145 @@
+{
+  "approval": "pending",
+  "method": "Built-in ImageGen simplified sword and circular traits; deterministic native-size exports with 8x affine supersampling and LANCZOS reduction for the tactical sword; same native tactical grip and brush bounds. Earlier originals and unchanged stance/hex art are preserved.",
+  "armament": {
+    "sprite_size": [
+      96,
+      110
+    ],
+    "virtual_size": [
+      130,
+      142
+    ],
+    "bounds": [
+      -64,
+      32,
+      -61,
+      49
+    ],
+    "offset_y": 35,
+    "master_tip": [
+      1271,
+      32
+    ],
+    "master_grip": [
+      278,
+      991
+    ],
+    "sprite_tip": [
+      2,
+      2
+    ],
+    "sprite_grip": [
+      78,
+      92
+    ]
+  },
+  "masters": [
+    {
+      "file": "assets-source/0.7.1/ashen-oath-master.png",
+      "sha256": "e9cf2728a7834404792223b916417d27ab907f20e6a126e6e4cf374aef968e32"
+    },
+    {
+      "file": "assets-source/0.7.0/remembered-cut-master.png",
+      "sha256": "28a7b12d99e671ab171c3cd98611ff0f0473dadc809a84157f2544f916fac88e"
+    },
+    {
+      "file": "assets-source/0.7.1/bladebound-master.png",
+      "sha256": "f3d2ad44c77de31919c8d5e2c8535a7e9b5d6ea76d8e0200f0dabcc869f3ce36"
+    },
+    {
+      "file": "assets-source/0.7.1/oathscarred-master.png",
+      "sha256": "12dbc47a053381e2a28a1785a60456a44f27376c7164b3d8dab3e555b705b688"
+    }
+  ],
+  "exports": [
+    {
+      "file": "mod/gfx/ui/items/weapons/melee/ne_ashen_oath.png",
+      "sha256": "ea11a3c18c7d2bc53e2887f6766c18b7eef4ca66ac34c8edd1152865325dfd8b",
+      "size": [
+        70,
+        140
+      ]
+    },
+    {
+      "file": "mod/gfx/ui/items/weapons/melee/ne_ashen_oath_70x70.png",
+      "sha256": "7c52f3fcf73b08fb3fa3f66b05216f1238be538d83be7f288fde6a7d0c6f109e",
+      "size": [
+        70,
+        70
+      ]
+    },
+    {
+      "file": "mod/gfx/ui/skills/ne_remembered_cut.png",
+      "sha256": "edd7e0ab7b3ab18b46a174be0ae46506731f40aac9022a1e1e437f6dd792dbb4",
+      "size": [
+        56,
+        56
+      ]
+    },
+    {
+      "file": "mod/gfx/ui/traits/ne_bladebound.png",
+      "sha256": "c3e82c1303cf0865f1a2cf8b795c27b71360a108f547b2252916aeea2fee6d71",
+      "size": [
+        56,
+        56
+      ]
+    },
+    {
+      "file": "mod/gfx/ui/traits/ne_oathscarred.png",
+      "sha256": "2cea3dc6012322e9f8add1e2a6ec3b26626a5f11a0588b77a2c56fe0e5912f3e",
+      "size": [
+        56,
+        56
+      ]
+    },
+    {
+      "file": "mod/gfx/ui/events/ne_ashen_oath_rumor.png",
+      "sha256": "c4e5278522e3b521e142a231153aa93813f29990cae885f3a3cb27c83a21fb88",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "file": "mod/gfx/ui/events/ne_ashen_oath_stone.png",
+      "sha256": "a4293bc4fc4a9eafcb0320fb3cb49079fedf8ab6ebab23ce103a3d3d1807649e",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "file": "mod/gfx/ui/events/ne_ashen_oath_draw.png",
+      "sha256": "e1de3ee7273445c943b8982d392024b01ef3650089f526c94967e02317f999bd",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "file": "mod/gfx/ui/events/ne_ashen_oath_unworthy.png",
+      "sha256": "5ce1b671e675a5edc068cb7564b612d4fb4625c84178024eff6bb9acd7b1a7d6",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "file": "mod/gfx/ui/skills/ne_echo_hex.png",
+      "sha256": "809b9bc890c528ff85b093ffdf0abd30546f57da3ba0dce2aed840e8abc6a012",
+      "size": [
+        32,
+        32
+      ]
+    },
+    {
+      "file": "mod/brushes/ne_070.brush",
+      "sha256": "8430dfdc9dafc102d698ab36c08dd73b133307ec6945ea5965490961faed4957"
+    },
+    {
+      "file": "mod/gfx/ne_070.png",
+      "sha256": "cc0f579e197d0999d443661b4efa9cac8d073fcffde346b4372d17dc4a279989"
+    }
+  ]
+}

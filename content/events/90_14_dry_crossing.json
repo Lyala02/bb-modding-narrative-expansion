@@ -1,0 +1,104 @@
+{
+  "schema_version": 2,
+  "template": "road_company",
+  "id": "event.ne_081_dry_crossing",
+  "state_prefix": "NE081.Scene.dry_crossing",
+  "title": "The Crossing on Dry Land",
+  "image": "gfx/ui/events/ne_081_dry_crossing.png",
+  "weight": 2,
+  "text": "The little bridge would barely inconvenience a mule, but %newcomer% has stopped at its first broken plank. The stream below is narrow. It is also deep enough in the middle to swallow a man who lands badly in his mail. Advice from the far bank has not improved matters.\n\n%subject% crosses back without making a demonstration of it. He has spent enough years handling frightened passengers to know that being laughed at does not lighten a load. He puts a hand on the nearest post and points out the places where the wood remains sound. The company waits. Somebody begins another joke, sees the ferryman's face and finds a reason to adjust his pack instead.",
+  "schedule": {
+    "key": "dry_crossing",
+    "minimum_day": 20,
+    "maximum_occurrences": 1,
+    "cooldown_days": 40
+  },
+  "setting": {
+    "terrain": "water",
+    "time": "night",
+    "minimum_roster": 3
+  },
+  "actors": [
+    {
+      "id": "subject",
+      "profile": "brother",
+      "background": "tollboat_hand",
+      "minimum_service": 20
+    },
+    {
+      "id": "newcomer",
+      "profile": "newest"
+    }
+  ],
+  "choices": [
+    {
+      "id": "Guide",
+      "label": "Let the ferryman show him.",
+      "text": "They cross at the pace of the more frightened man. On the far bank %subject% begins talking about baggage before anyone can congratulate them. %newcomer% joins in gratefully. By the time the company moves on, neither man appears to need an audience.",
+      "effects": [
+        {
+          "type": "Mood",
+          "actor": "subject",
+          "amount": 0.25,
+          "reason": "Used his old trade to help a companion"
+        },
+        {
+          "type": "Mood",
+          "actor": "newcomer",
+          "amount": 0.25,
+          "reason": "Was helped across without being humiliated"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "subject",
+          "key": "remembered",
+          "memory": "Drew on his years at the ferry to guide a frightened companion over a damaged bridge."
+        }
+      ]
+    },
+    {
+      "id": "Rail",
+      "label": "Three tools. Give the bridge a handrail.",
+      "text": "The men lash a rope between sound posts. %subject% leans his weight against each fastening, then makes the first crossing with one hand on the line. %newcomer% follows. Nobody on the far bank offers another joke.",
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "tools",
+          "amount": -3
+        },
+        {
+          "type": "MoodAll",
+          "amount": 0.15,
+          "reason": "Crossed safely after repairing a handrail"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "subject",
+          "key": "remembered",
+          "memory": "Helped the company rig a handrail at a damaged crossing."
+        }
+      ],
+      "requires": {
+        "tools": 3
+      }
+    },
+    {
+      "id": "Bank",
+      "label": "Follow the bank to a better crossing.",
+      "text": "The men turn upstream, where the banks run lower. %subject% waits until %newcomer% has started before following. It is a longer walk than the bridge would have been. The advice from the far bank stops when the men there realize they will have to walk it too.",
+      "dcd": [
+        {
+          "actor": "subject",
+          "key": "remembered",
+          "memory": "Turned away from a damaged bridge rather than force a frightened companion across."
+        }
+      ]
+    }
+  ],
+  "when": "CompanyWhen",
+  "on_enter": "CompanyPrepare",
+  "on_choice": "CompanyChoice",
+  "on_preflight": "CompanyPreflight"
+}

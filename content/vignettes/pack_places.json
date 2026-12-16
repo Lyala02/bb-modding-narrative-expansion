@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_pack_places",
+  "title": "A Place for Everything",
+  "image": "gfx/ui/events/ne_count_the_packs.png",
+  "rarity": "common",
+  "family": "camp_stores",
+  "tags": [
+    "camp",
+    "baggage",
+    "fresh_service"
+  ],
+  "cooldown_days": 90,
+  "maximum_occurrences": 3,
+  "requirements": {
+    "minimum_day": 5,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "any"
+  },
+  "participants": [
+    {
+      "id": "newcomer",
+      "query": "newest",
+      "maximum_service": 5
+    },
+    {
+      "id": "keeper",
+      "query": "any",
+      "minimum_service": 14
+    }
+  ],
+  "text": [
+    "pack_places_opening",
+    "pack_places_decision"
+  ],
+  "choices": [
+    {
+      "id": "bundle",
+      "label": "Give him a small bundle for his own things.",
+      "text": "{newcomer} rolls bowl and spoon in his own cloth. {keeper} shows him where to tie it within reach. Later he finds his own bowl in precisely that place and has to ask for it back. The recruit checks both wrappings before trusting the demonstration again.",
+      "effects": []
+    },
+    {
+      "id": "mark",
+      "label": "Mark the flap. Keep the eating gear together.",
+      "text": "{keeper} draws a bowl on the flap. Someone suggests marking the kettle. {newcomer} points out that it is already shaped like one. The keeper laughs until the recruit asks whether all the baggage could not adopt this helpful custom. He puts the charcoal away.",
+      "effects": []
+    }
+  ],
+  "template": "pack_places",
+  "tone": "wry",
+  "length": "short",
+  "review": {
+    "brief": "A recent hire cannot find his bowl in the shared baggage; choose a personal bundle or a marked pocket.",
+    "status": "sampled",
+    "reviewer": "Codex editorial rewrite, 2 November 2026",
+    "notes": "Revised from the 2 November full-library assessment. Source and rendered checks are recorded in the new delivery receipt; historical R6 reviews do not certify these words. Human taste remains separate."
+  },
+  "freshness": {
+    "actor": "newcomer",
+    "maximum_service": 5
+  }
+}

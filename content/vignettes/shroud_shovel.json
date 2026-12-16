@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_shroud_shovel",
+  "title": "The Spare Shroud",
+  "image": "gfx/ui/events/ne_tools_for_the_dead.png",
+  "rarity": "rare",
+  "family": "remembrance",
+  "tags": [
+    "camp",
+    "dead",
+    "labor"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 20,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "day",
+    "location": "wilderness",
+    "company": {
+      "counter": "fallen",
+      "minimum": 1
+    }
+  },
+  "participants": [
+    {
+      "id": "digger",
+      "query": "any"
+    },
+    {
+      "id": "witness",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "shroud_shovel_opening",
+    "shroud_shovel_decision"
+  ],
+  "choices": [
+    {
+      "id": "dig",
+      "label": "Bury the empty shroud and raise a stone.",
+      "text": "{digger} opens a shallow hollow. {witness} helps fold the empty shroud into it, then holds a flat stone while the earth is pressed back.\n\nThey set the stone upright. {digger} cleans the shovel before putting it on the wagon. {witness} checks the lashings around the empty place where the cloth was kept, and tightens them.",
+      "effects": []
+    },
+    {
+      "id": "carry",
+      "label": "Raise the stone. Keep the shroud for someone who needs it.",
+      "text": "{digger} scrapes a seat for the stone and braces it with smaller rocks. {witness} folds the shroud back under the canvas.\n\nBefore the wagon moves, {digger} goes back to straighten the marker. It stays upright when he takes his hand away. He catches up carrying the shovel on his shoulder.",
+      "effects": []
+    }
+  ],
+  "template": "shroud_shovel",
+  "tone": "bleak",
+  "length": "standard",
+  "review": {
+    "brief": "An explicit empty memorial for recorded company losses replaces the incoherent unseen corpse burial. No recent-death, body-location, burial-history or priest claim is invented.",
+    "status": "sampled",
+    "reviewer": "Codex editorial revision; independent root review pending",
+    "notes": "Complete prompt and both outcomes rewritten from the implementation candidate. Native acceptance and human taste remain unclaimed."
+  }
+}

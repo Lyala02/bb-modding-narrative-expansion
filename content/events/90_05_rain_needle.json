@@ -1,0 +1,88 @@
+{
+  "schema_version": 2,
+  "template": "road_company",
+  "id": "event.ne_081_rain_needle",
+  "state_prefix": "NE081.Scene.rain_needle",
+  "title": "A Needle Through the Rain",
+  "image": "gfx/ui/events/ne_081_rain_needle.png",
+  "weight": 2,
+  "text": "Rain has found every weakness in the company canvas. %performer% takes one look at the sagging shelter, moves a peg and sends a small lake down the cook's back. This proves that he understands the problem, if not the correct moment to demonstrate it.\n\nHe runs a cord along a log above the mud and begins stitching without wetting his feet. %first% says there is no trick to that. %second% has the foresight to stand well away from the log before agreeing. The ropewalker offers both men his needle. A little competition would occupy them until the worst of the rain passes.",
+  "schedule": {
+    "key": "rain_needle",
+    "minimum_day": 20,
+    "maximum_occurrences": 3,
+    "cooldown_days": 40
+  },
+  "setting": {
+    "terrain": "marsh",
+    "time": "any",
+    "minimum_roster": 5,
+    "performer": true
+  },
+  "actors": [
+    {
+      "id": "performer",
+      "profile": "brother",
+      "background": "caravan_ropewalker"
+    },
+    {
+      "id": "first",
+      "profile": "healthy"
+    },
+    {
+      "id": "second",
+      "profile": "healthy"
+    }
+  ],
+  "choices": [
+    {
+      "id": "Organize",
+      "label": "Let him put the camp in order.",
+      "text": "The canvas rises, the water runs where it should, and the cook is persuaded that dryness is worth one wet shirt. The men find places for their blankets that do not require moving them every few minutes. %performer% says the master of his old troupe would have called this a miracle and charged extra.",
+      "effects": [
+        {
+          "type": "MoodAll",
+          "amount": 0.15,
+          "reason": "Slept beneath a properly rigged shelter"
+        }
+      ]
+    },
+    {
+      "id": "Contest",
+      "label": "Let them try. Keep the needle away from the cook.",
+      "text": "%first% and %second% take opposite corners of the shelter and promptly disagree about which rope needs tightening. One works carefully, the other quickly. %performer% watches their knots and corrects the worst without interrupting the argument. By the end %winner% has earned the right to explain how easy it was.",
+      "effects": [
+        {
+          "type": "Mood",
+          "actor": "winner",
+          "amount": 0.3,
+          "reason": "Won the rainy camp rigging contest"
+        }
+      ]
+    },
+    {
+      "id": "March",
+      "label": "We keep moving.",
+      "text": "The men pack damp canvas with damp hands. %performer% finishes his knot before helping with another man's load. Some skills remain useful even when nobody applauds."
+    }
+  ],
+  "when": "CompanyWhen",
+  "on_enter": "CompanyPrepare",
+  "on_choice": "CompanyChoice",
+  "on_preflight": "CompanyPreflight",
+  "contest": {
+    "actors": [
+      "first",
+      "second"
+    ],
+    "weights": {
+      "Initiative": 60,
+      "Stamina": 40
+    }
+  },
+  "variants": [
+    "Rain has turned the camp into a test of every bad knot your men have tied. %performer% rigs a dry shelter from a log above the mud. %first% insists that anyone could do it. %second% offers to watch from a safe distance. The ropewalker hands them his spare cord.",
+    "A corner of the shelter has given way. %performer% repairs it while balancing above a puddle broad enough to have a name. %first% claims he is making an ordinary job look difficult. %second% says the claim deserves a practical demonstration.",
+    "The cook has hung a kettle beneath a leaking seam and announced that supper now includes the weather. %performer% knows a better arrangement. %first% and %second% want to know whether his skill survives another pair of hands attempting it."
+  ]
+}

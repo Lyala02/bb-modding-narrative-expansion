@@ -1,0 +1,115 @@
+{
+  "schema_version": 2,
+  "template": "road_company",
+  "id": "event.ne_081_kept_bandage",
+  "state_prefix": "NE081.Scene.kept_bandage",
+  "title": "The Bandage He Kept",
+  "image": "gfx/ui/events/ne_081_kept_bandage.png",
+  "weight": 2,
+  "text": "A strip of old dressing drops from %subject%'s bundle. He catches it against his boot before the wind can take it.\n\nYou remember the cloth from the day the company found him. Washing has made it almost transparent. A brother offers to put it with the scraps for cleaning weapons. Your man folds it into his palm.\n\n\"Not that one.\"\n\nAsked why he still carries it, he says he has not forgotten what the medicine cost. He gives the figure quickly, as though you might ask him to prove it. Then he begins listing work he has done since.\n\nYou stop him before he reaches the next bundle. The medicine chest stands open nearby. He looks at the clean dressings, then back at the poor thing in his hand, waiting to hear what else belongs on the list.",
+  "schedule": {
+    "key": "kept_bandage",
+    "minimum_day": 30,
+    "maximum_occurrences": 1,
+    "cooldown_days": 40
+  },
+  "setting": {
+    "terrain": "any",
+    "time": "night",
+    "minimum_roster": 3
+  },
+  "actors": [
+    {
+      "id": "subject",
+      "profile": "brother",
+      "background": "roadside_stranger",
+      "minimum_service": 30
+    },
+    {
+      "id": "wounded",
+      "profile": "wounded",
+      "optional": true
+    }
+  ],
+  "choices": [
+    {
+      "id": "Care",
+      "label": "Pass the care on: two medicine.",
+      "text": "You spend two medicine on clean dressings and have %subject% take them round the bedrolls before packing away the rest.\n\n\"For the next man who needs them?\" he asks.\n\n\"For any man who needs them. He needn't settle an account first.\"\n\nHe offers help where it is wanted and puts the unused dressings back in the chest, squaring their edges before he closes it. The old strip goes among his own things. When a brother asks him to help lift the baggage, he takes his usual end without first looking towards you.",
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "medicine",
+          "amount": -2
+        },
+        {
+          "type": "Mood",
+          "actor": "subject",
+          "amount": 0.3,
+          "reason": "Passed the company's old kindness on to another man"
+        },
+        {
+          "type": "Mood",
+          "actor": "wounded",
+          "amount": 0.2,
+          "reason": "Received care passed on from an old rescue",
+          "optional": true
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "subject",
+          "key": "remembered",
+          "memory": "Kept the bandage from his rescue, then was asked to pass that care on rather than repay an endless debt."
+        }
+      ],
+      "requires": {
+        "medicine": 2
+      }
+    },
+    {
+      "id": "Paid",
+      "label": "The debt is paid. You have marched beside us.",
+      "text": "You tell him the debt was paid on the road, among the other men carrying company kit.\n\nHe starts to object. You ask whether he keeps a price against a brother who needs his help. He looks offended enough to answer that question before the one he meant to ask.\n\n\"No.\"\n\nHe folds the strip once and puts it away. When the bundles go up, he lets another man take the spare load.",
+      "effects": [
+        {
+          "type": "Mood",
+          "actor": "subject",
+          "amount": 0.35,
+          "reason": "Was told he had earned his place rather than owing it"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "subject",
+          "key": "remembered",
+          "memory": "The captain told him that service had earned his place and that the debt from his rescue was paid."
+        }
+      ]
+    },
+    {
+      "id": "Remind",
+      "label": "Remember who paid for that medicine.",
+      "text": "You remind him who bought the medicine. He folds the strip smaller and promises that he remembers.\n\nBefore you have finished speaking he is offering to carry something. A brother points out that his pack is not tied yet. Your man turns to it at once, pulling the knot so tight he has to borrow a knife to loosen it.",
+      "effects": [
+        {
+          "type": "Mood",
+          "actor": "subject",
+          "amount": -0.3,
+          "reason": "Was reminded that his rescue remained a debt"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "subject",
+          "key": "remembered",
+          "memory": "The captain reminded him of the price of the medicine used to save him."
+        }
+      ]
+    }
+  ],
+  "when": "CompanyWhen",
+  "on_enter": "CompanyPrepare",
+  "on_choice": "CompanyChoice",
+  "on_preflight": "CompanyPreflight"
+}

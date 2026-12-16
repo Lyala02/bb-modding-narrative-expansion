@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_bow_wait",
+  "title": "A Turn at the Target",
+  "image": "gfx/ui/events/ne_ten_breaths_before_shot.png",
+  "rarity": "common",
+  "family": "practice_order",
+  "tags": [
+    "camp",
+    "practice",
+    "equipment"
+  ],
+  "cooldown_days": 90,
+  "maximum_occurrences": 3,
+  "requirements": {
+    "minimum_day": 5,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "day"
+  },
+  "participants": [
+    {
+      "id": "archer",
+      "query": "any",
+      "equipment": "ranged"
+    },
+    {
+      "id": "waiting",
+      "query": "any",
+      "equipment": "ranged"
+    }
+  ],
+  "text": [
+    "bow_wait_opening",
+    "bow_wait_decision"
+  ],
+  "choices": [
+    {
+      "id": "limit",
+      "label": "Three shots each. Lowering the weapon counts as a shot.",
+      "text": "You allow three shots each and count lowering the weapon as one. {archer} starts to lower it, catches your eye and shoots. When the turn changes, {waiting} discovers something wrong with his own stance. His companion counts the adjustment aloud.",
+      "effects": []
+    },
+    {
+      "id": "count",
+      "label": "Take one shot each. I will count the time.",
+      "text": "You count an even interval for each shot. {archer} releases just before the last number. {waiting} comes forward with considerable speed and less certainty. His predecessor offers to count. They keep the rule after you leave, although each man's numbers grow quicker while the other is aiming.",
+      "effects": []
+    }
+  ],
+  "template": "bow_wait",
+  "tone": "mundane",
+  "length": "short",
+  "review": {
+    "brief": "One archer keeps resetting a practice shot while another waits; set a shot limit or a spoken count.",
+    "status": "sampled",
+    "reviewer": "Codex editorial rewrite, 2 November 2026",
+    "notes": "Revised from the 2 November full-library assessment. Source and rendered checks are recorded in the new delivery receipt; historical R6 reviews do not certify these words. Human taste remains separate."
+  }
+}

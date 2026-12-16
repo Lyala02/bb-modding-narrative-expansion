@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_broken_ferry",
+  "state_prefix": "NE.060.broken_ferry",
+  "title": "The Broken Ferry",
+  "image": "gfx/ui/events/ne_broken_ferry.png",
+  "weight": 6,
+  "pack": "Backgrounds",
+  "text": "Near a coastal settlement, a man sits on the wreck of a small tollboat. His creditor has taken the sound wood. 'The rotten parts are mine,' he says, lifting a broken oar. He offers strong arms for ninety crowns to clear what remains of the debt.",
+  "conditions": [
+    {
+      "type": "Once"
+    },
+    {
+      "type": "Unpaused"
+    },
+    {
+      "type": "Travelling"
+    },
+    {
+      "type": "CompanyPresent"
+    },
+    {
+      "type": "Coastal"
+    },
+    {
+      "type": "BackgroundAllowed",
+      "background": "tollboat_hand"
+    }
+  ],
+  "actors": [],
+  "choices": [
+    {
+      "id": "Hire",
+      "outcome": "ferry_hand_hired",
+      "label": "Ninety crowns. Carry our loads instead.",
+      "text": "You pay the last debt and the boat hand picks up his bundle. He leaves the broken oar where it lies. Bertram says he can manage ropes, shields and men who insist they weigh less than they do.",
+      "close": "Back to the road.",
+      "requires": [
+        {
+          "type": "Crowns",
+          "amount": 90
+        },
+        {
+          "type": "RosterRoom"
+        }
+      ],
+      "effects": [
+        {
+          "type": "SpendCrowns",
+          "amount": 90
+        },
+        {
+          "type": "Recruit",
+          "actor": "recruit",
+          "background": "tollboat_hand",
+          "name": "Bertram",
+          "title": "the Tollboat Hand"
+        },
+        {
+          "type": "RecruitmentRecord",
+          "actor": "recruit",
+          "text": "The company hired him by a broken toll ferry after clearing the last of his boat debt."
+        }
+      ]
+    },
+    {
+      "id": "Debt",
+      "outcome": "ferry_debt_helped",
+      "label": "Twenty crowns towards the debt. Find another boat.",
+      "text": "He counts the twenty crowns once, and again as if they might become a hull. They do not. He thanks you anyway, and remains by the landing.",
+      "close": "Back to the road.",
+      "requires": [
+        {
+          "type": "Crowns",
+          "amount": 20
+        }
+      ],
+      "effects": [
+        {
+          "type": "SpendCrowns",
+          "amount": 20
+        }
+      ]
+    },
+    {
+      "id": "Leave",
+      "outcome": "ferry_hand_left",
+      "label": "We cannot carry every man ashore.",
+      "text": "He says this is what his passengers used to tell him about their fares. The company leaves him to the remains of his boat.",
+      "close": "Back to the road.",
+      "requires": [],
+      "effects": []
+    }
+  ]
+}

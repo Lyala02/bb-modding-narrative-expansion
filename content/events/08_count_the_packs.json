@@ -1,0 +1,140 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_story_count_the_packs",
+  "state_prefix": "NE.Stories.CountThePacks",
+  "title": "Count the Packs",
+  "image": "gfx/ui/events/ne_count_the_packs.png",
+  "weight": 5,
+  "reaction": {
+    "actor": "brother",
+    "kind": "withdrawals"
+  },
+  "text": "A brother lays out three escape bundles: spare straps, dry cloth, scraps he calls indispensable. He has withdrawn with the company often enough to dislike leaving anything behind. His largest bundle is already tied to another man's pack. That man asks when his back became company property.",
+  "conditions": [
+    {
+      "type": "Once"
+    },
+    {
+      "type": "Unpaused"
+    },
+    {
+      "type": "Travelling"
+    },
+    {
+      "type": "CompanyPresent"
+    },
+    {
+      "type": "DeedReaction",
+      "actor": "brother",
+      "kind": "withdrawals"
+    },
+    {
+      "type": "HasActor",
+      "actor": "witness_one"
+    }
+  ],
+  "actors": [
+    {
+      "id": "brother",
+      "select": {
+        "type": "DeedBrother",
+        "kind": "withdrawals"
+      }
+    },
+    {
+      "id": "witness_one",
+      "select": {
+        "type": "ReactionWitness",
+        "primary": "brother",
+        "offset": 0
+      }
+    }
+  ],
+  "choices": [
+    {
+      "id": "Straps",
+      "outcome": "packs_secured",
+      "label": "Twenty-five crowns for proper straps. Carry your own insurance.",
+      "text": "You buy sound straps and make the owner carry his bundles. He spends the evening pulling every knot tight. The other man watches with a satisfaction he makes no effort to conceal. Nothing has become lighter, but the weight has found its owner.",
+      "close": "A fair arrangement.",
+      "requires": [
+        {
+          "type": "Crowns",
+          "amount": 25
+        }
+      ],
+      "effects": [
+        {
+          "type": "SpendCrowns",
+          "amount": 25
+        },
+        {
+          "type": "MoodChange",
+          "actor": "brother",
+          "amount": 0.25,
+          "reason": "Received proper straps for the bundles he prepared after company withdrawals",
+          "optional": false
+        },
+        {
+          "type": "MoodChange",
+          "actor": "witness_one",
+          "amount": 0.1,
+          "reason": "No longer had to carry another brother's escape bundle",
+          "optional": false
+        }
+      ],
+      "memory": "The captain bought proper straps after his escape bundles had burdened another brother, and made him carry his own."
+    },
+    {
+      "id": "Share",
+      "outcome": "packs_shared",
+      "label": "Lay them out. We will decide what is worth carrying.",
+      "text": "You make both men unpack the bundles. Out come spare buckles for straps already carrying spare buckles, and enough dry cloth to wrap the baggage twice. You divide what is useful and leave the rest. Your cautious brother keeps checking the smaller load, but at least he no longer checks it alone.",
+      "close": "Keep what earns its weight.",
+      "requires": [],
+      "effects": [
+        {
+          "type": "MoodChange",
+          "actor": "brother",
+          "amount": 0.1,
+          "reason": "His worries about company withdrawals were heard",
+          "optional": false
+        },
+        {
+          "type": "MoodChange",
+          "actor": "witness_one",
+          "amount": 0.1,
+          "reason": "Helped decide how to divide the escape bundles",
+          "optional": false
+        }
+      ],
+      "memory": "After repeated company withdrawals, the captain heard his concerns and helped divide the useful parts of his escape bundles."
+    },
+    {
+      "id": "Unpack",
+      "outcome": "packs_rejected",
+      "label": "One pack each. Leave the duplicates.",
+      "text": "The other man drops the spare bundle at your feet before the order is finished. Its owner picks through it one last time, choosing a length of rope to keep. He coils it around his wrist rather than asking anyone else to carry it.",
+      "close": "That includes you.",
+      "requires": [],
+      "effects": [
+        {
+          "type": "MoodChange",
+          "actor": "brother",
+          "amount": -0.2,
+          "reason": "The captain rejected his escape preparations",
+          "optional": false
+        },
+        {
+          "type": "MoodChange",
+          "actor": "witness_one",
+          "amount": 0.15,
+          "reason": "Was relieved of another brother's spare bundle",
+          "optional": false
+        }
+      ],
+      "memory": "The captain rejected his duplicate escape bundles after repeated company withdrawals and limited each man to his own pack."
+    }
+  ],
+  "pack": "Stories"
+}

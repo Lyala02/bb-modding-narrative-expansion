@@ -1,0 +1,88 @@
+{
+  "schema_version": 2,
+  "template": "road_company",
+  "id": "event.ne_013_veteran_hire",
+  "state_prefix": "NE013.Personal.veteran_hire",
+  "title": "The Banner in the Sack",
+  "image": "gfx/ui/events/ne_013_veteran.png",
+  "weight": 2,
+  "pack": "Backgrounds",
+  "text": "The cloth comes out of the sack wrapped around a kettle hook. Its owner takes considerable care freeing the hook before shaking it open. A copper bird remains on half a pennon. The other half has been cut away.\n\n\"The Copper Rooks,\" he says. \"We are not mustering again.\"\n\nHis name is Hagen. He has the old soldier's habit of standing where he can see the baggage and the road at once. Asked how the Rooks ended, he says they broke during a withdrawal. Asked why he kept the cloth, he says another man was about to wrap a kettle in it.\n\n\"Might have improved the kettle,\" one of your brothers says.\n\n\"It leaked already.\"\n\nHagen folds the bird inward. He is an experienced soldier looking for work: 650 crowns to hire, or 600 and ten provisions. There is nothing fine in the sack beyond the carefully folded pennon. He asks about wages, marching order and who calls the men back when a fight turns bad.\n\nYou begin explaining how you give orders. He waits, then asks who gives them if you fall.\n\nAt that, two of your men stop examining the sack. Hagen notices. He does not repeat the question or lower his price. He sets the kettle hook where its point cannot catch the cloth again.",
+  "schedule": {
+    "key": "ne013_veteran_hire",
+    "family": "company",
+    "minimum_day": 20,
+    "cooldown_days": 30,
+    "maximum_occurrences": 1
+  },
+  "setting": {
+    "terrain": "road",
+    "time": "day",
+    "minimum_roster": 1,
+    "background": "broken_banner_veteran"
+  },
+  "actors": [],
+  "choices": [
+    {
+      "id": "Hire",
+      "label": "Hire Hagen (650 crowns).",
+      "text": "You pay 650 crowns and tell Hagen where to march. He asks his question again while the coins are still in his hand.\n\nYou give him an answer about the orders and the baggage. He asks one further question, specific enough to annoy the man expected to carry the message. The two of them settle it while you wait.\n\nHagen folds the pennon beneath his pack flap. As the column moves, a brother asks whether all Rooks were so full of questions.\n\n\"The ones left to ask them.\"\n\nHe takes his place before the other man finds a reply.",
+      "requires": {
+        "crowns": 650
+      },
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "crowns",
+          "amount": -650
+        },
+        {
+          "type": "Recruit",
+          "actor": "recruit",
+          "background": "broken_banner_veteran",
+          "name": "Hagen",
+          "title": "the Veteran"
+        }
+      ]
+    },
+    {
+      "id": "ShareHire",
+      "label": "Hire Hagen (600 crowns, 10 provisions).",
+      "text": "Hagen accepts 600 crowns and ten provisions. He eats a little, checks the wrapping on the rest and stows it where it will stay dry.\n\nA brother asks whether the Rooks had a song. Hagen names one. The man begins it too quickly and is corrected before the second line.\n\n\"At that pace you arrive hungry.\"\n\nThe marching rhythm settles. Hagen gives the company a question about retreat orders which is harder to sing, and waits until someone answers it. The old pennon disappears beneath his pack flap as he joins the column.",
+      "requires": {
+        "crowns": 600,
+        "food": 10
+      },
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "crowns",
+          "amount": -600
+        },
+        {
+          "type": "Resource",
+          "resource": "food",
+          "amount": -10
+        },
+        {
+          "type": "Recruit",
+          "actor": "recruit",
+          "background": "broken_banner_veteran",
+          "name": "Hagen",
+          "title": "the Veteran"
+        }
+      ]
+    },
+    {
+      "id": "Leave",
+      "label": "Move on.",
+      "text": "Hagen wraps the kettle hook separately this time. He asks which road you are taking so he need not follow looking hired.\n\nWhen you tell him, he moves to the other verge and sits on a dry stone. The sack rests between his boots. Before you leave he asks whether you have heard of another company taking men. You tell him what little you know. He nods and begins mending the sack's mouth."
+    }
+  ],
+  "when": "PersonalWhen",
+  "on_enter": "PersonalPrepare",
+  "on_preflight": "PersonalPreflight",
+  "on_prompt": "PersonalPrompt",
+  "on_choice": "PersonalChoice",
+  "on_result": "PersonalResult"
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "template": "persistent_story",
+  "id": "event.ne_ninth_rumor",
+  "state_prefix": "NE075.Event.ninth_seat.discovery",
+  "title": "A Rubbing of Nine Chairs",
+  "image": "gfx/ui/events/ne_ninth_rumor.png",
+  "weight": 2,
+  "text": "The pilgrim has worn through his boots, but the paper inside his coat is dry. He spreads it beside your fire: eight stone seats facing a ninth which has no back. Grooves join them beneath a drawing of the mountain.\n\nHe says the Keeper Under the Hill once let old hands put their learning into a life with years still ahead of it. A mason could leave the feel of a wall; a hunter, the patience that kept him fed. Eight spoke and a ninth remembered.\n\nAll nine returned, the pilgrim says. You ask him to read the end. He runs a finger along a scraped patch and admits that this part is missing. Another account calls the place a court, another a house. Neither says who was being judged or who paid for the meal.\n\nBelow the damaged line, in a smaller hand, someone has written: Remember us whole.\n\nAround the fire the veterans continue mending their gear. A younger man is watching their hands.",
+  "chain": {
+    "id": "ninth_seat",
+    "stage": "discovery",
+    "delay_days": 0
+  },
+  "actors": [],
+  "choices": [
+    {
+      "id": "Pursue",
+      "outcome": "NE075.Pursue",
+      "label": "Keep the rubbing. We will see the place.",
+      "text": "You fold the paper along its old creases. An old hand says a boy might learn one winter's campaigning without paying for it in fingers. Another asks whether an old fear can be left where it was learned.\n\nThe pilgrim says he has brought you an account, not a promise. That much, at least, is plain.",
+      "close": "Remember them whole.",
+      "requires": [],
+      "effects": [],
+      "transition": {
+        "stage": "court",
+        "status": "waiting",
+        "postpone": false
+      }
+    },
+    {
+      "id": "Leave",
+      "outcome": "NE075.Refused",
+      "label": "Burn it. We have work enough among the living.",
+      "text": "The chairs curl inward as the paper blackens. A veteran watches until the ninth place is gone, then asks whether the kettle is ready.\n\nBy morning ordinary troubles have resumed their proper size. Every voice answers the roll.",
+      "close": "Break camp.",
+      "requires": [],
+      "effects": [],
+      "transition": {
+        "stage": "discovery",
+        "status": "abandoned",
+        "postpone": false
+      }
+    }
+  ]
+}

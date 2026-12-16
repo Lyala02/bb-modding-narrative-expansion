@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_deed_hundred_fires",
+  "state_prefix": "NE.DeedReactions.Service",
+  "title": "A Hundred Fires",
+  "image": "gfx/ui/events/ne_hundred_fires.png",
+  "weight": 5,
+  "reaction": {
+    "actor": "brother",
+    "kind": "service"
+  },
+  "text": "One of the old hands shows you a strip of wood crowded with knife marks. He has counted roughly a hundred days since hiring on. 'I meant to stay until the next payday,' he says. He turns the strip over. There is still room on the back.",
+  "conditions": [
+    {
+      "type": "Once"
+    },
+    {
+      "type": "Unpaused"
+    },
+    {
+      "type": "Travelling"
+    },
+    {
+      "type": "CompanyPresent"
+    },
+    {
+      "type": "DeedReaction",
+      "actor": "brother",
+      "kind": "service"
+    }
+  ],
+  "actors": [
+    {
+      "id": "brother",
+      "select": {
+        "type": "DeedBrother",
+        "kind": "service"
+      }
+    },
+    {
+      "id": "witness_one",
+      "select": {
+        "type": "ReactionWitness",
+        "primary": "brother",
+        "offset": 0
+      }
+    },
+    {
+      "id": "witness_two",
+      "select": {
+        "type": "ReactionWitness",
+        "primary": "brother",
+        "offset": 1
+      }
+    }
+  ],
+  "choices": [
+    {
+      "id": "Supper",
+      "outcome": "service_shared",
+      "label": "Sixty crowns for supper. Let the old hands sit together.",
+      "text": "You pay for a better supper and leave the old hands to themselves. They argue over distances, paydays and boots that fell apart too soon. Your veteran cuts another mark into the wood before putting it away.",
+      "close": "Leave them their evening.",
+      "requires": [
+        {
+          "type": "Crowns",
+          "amount": 60
+        }
+      ],
+      "effects": [
+        {
+          "type": "SpendCrowns",
+          "amount": 60
+        },
+        {
+          "type": "MoodChange",
+          "actor": "brother",
+          "amount": 0.35,
+          "reason": "His hundred days of service were marked with supper",
+          "optional": false
+        },
+        {
+          "type": "MoodChange",
+          "actor": "witness_one",
+          "amount": 0.15,
+          "reason": "Shared supper to mark a veteran's hundred days",
+          "optional": true
+        },
+        {
+          "type": "MoodChange",
+          "actor": "witness_two",
+          "amount": 0.15,
+          "reason": "Shared supper to mark a veteran's hundred days",
+          "optional": true
+        }
+      ],
+      "memory": "His hundred days with the company were marked with a supper shared by the old hands."
+    },
+    {
+      "id": "Bonus",
+      "outcome": "service_compensated",
+      "label": "Thirty crowns. You have earned something of your own.",
+      "text": "You count thirty crowns into his hand. He puts them in a different pocket from his wages. 'Until the next payday, then,' he says, and finds a place in the marching line.",
+      "close": "Until then.",
+      "requires": [
+        {
+          "type": "Crowns",
+          "amount": 30
+        }
+      ],
+      "effects": [
+        {
+          "type": "SpendCrowns",
+          "amount": 30
+        },
+        {
+          "type": "MoodChange",
+          "actor": "brother",
+          "amount": 0.5,
+          "reason": "Received a personal bonus for a hundred days of service",
+          "optional": false
+        }
+      ],
+      "memory": "Received thirty crowns of his own when the captain acknowledged a hundred days of service."
+    },
+    {
+      "id": "March",
+      "outcome": "service_ignored",
+      "label": "Another payday, then. Keep marching.",
+      "text": "You tell him to keep his tally if it pleases him. He slips the wood under his belt and follows. The marks on its back will look much like those on the front.",
+      "close": "There is road left.",
+      "requires": [],
+      "effects": [
+        {
+          "type": "MoodChange",
+          "actor": "brother",
+          "amount": -0.15,
+          "reason": "His hundred days of service passed without recognition",
+          "optional": false
+        }
+      ],
+      "memory": "Marked a hundred days with the company, but the captain treated it as another day on the road."
+    }
+  ],
+  "pack": "Stories"
+}

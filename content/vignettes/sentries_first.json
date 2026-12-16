@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_sentries_first",
+  "title": "Before Anyone Eats",
+  "image": "gfx/ui/events/ne_soldier_scars.png",
+  "rarity": "common",
+  "family": "rationing",
+  "tags": [
+    "camp",
+    "morale",
+    "watch"
+  ],
+  "cooldown_days": 45,
+  "maximum_occurrences": 2,
+  "requirements": {
+    "minimum_day": 6,
+    "minimum_roster": 4,
+    "terrain": "any",
+    "time": "day",
+    "location": "wilderness"
+  },
+  "participants": [
+    {
+      "id": "hungry",
+      "query": "lowest_mood"
+    },
+    {
+      "id": "cook",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "sentries_first_opening",
+    "sentries_first_decision"
+  ],
+  "choices": [
+    {
+      "id": "post",
+      "label": "Send them up. Keep their portions warm.",
+      "text": "The two men take their bread and go to the rise. {cook} fills their bowls, sets them by the coals and starts serving the rest.\n\n{hungry} takes his place in the line. The cook gives him the bowl nearest the bottom of the pot and asks him to carry the sentries their stew afterward. He takes both bowls without objecting.",
+      "effects": []
+    },
+    {
+      "id": "serve",
+      "label": "Feed them first. They go straight to the rise.",
+      "text": "You stand beside the two men while {cook} fills their bowls. They eat quickly, hand the bowls back and shoulder their kit for the rise.\n\n{hungry} watches until both are in place before sitting down. His stew has formed a skin. The cook offers to stir it for him; he takes the spoon himself.",
+      "effects": []
+    }
+  ],
+  "template": "sentries_first",
+  "tone": "mundane",
+  "length": "short",
+  "review": {
+    "brief": "An actual four-brother meal-and-sentry cast decides whether the two guards eat before deployment or receive food on post. No mood or roster action is promised beyond the scene.",
+    "status": "sampled",
+    "reviewer": "Codex editorial revision; independent root review pending",
+    "notes": "Complete prompt and both outcomes rewritten from the implementation candidate. Native acceptance and human taste remain unclaimed."
+  }
+}

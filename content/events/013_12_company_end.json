@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "template": "road_company",
+  "id": "event.ne_013_company_end",
+  "state_prefix": "NE013.Company.end",
+  "title": "What Remains of the Company",
+  "image": "gfx/ui/events/ne_road_letter.png",
+  "weight": 1,
+  "text": "A brother has been reading the newest report with his bowl balanced on one knee. He lifts the bowl, turns a page and stops at %foreign_company%.\n\n\"That was their fire. The fellow with the buckle.\"\n\nHe remembers the argument over the pot rather better than their numbers. He asks whether you remember the captain's name. When you give it, he finds the earlier note among the company papers and puts the two dates beside one another.\n\n%company_final_opening%\n\nYour man reads the new account aloud. The cook wants his bowl back, but stops asking once he hears which company it concerns. Another brother offers a recollection of their baggage that does little to settle anything on the page.\n\nYou put out a hand for the report. Your reader draws it away.\n\n\"A moment. I haven't finished with them.\"\n\nHe could copy the dated report and its source for your company papers, keep just the names, or hand it on. The cook takes the bowl off his knee. This time the reader lets it go.",
+  "schedule": {
+    "key": "ne013_company_end",
+    "family": "adventuring",
+    "minimum_day": 10,
+    "cooldown_days": 30,
+    "maximum_occurrences": 1
+  },
+  "setting": {
+    "terrain": "any",
+    "time": "any",
+    "minimum_roster": 1
+  },
+  "actors": [],
+  "choices": [
+    {
+      "id": "Account",
+      "label": "Keep the report.",
+      "text": "%company_final_account%\n\nYour brother copies the date and source beneath the company name. He asks you to check the earlier captain's spelling against your old note, then reads his copy back.\n\nThe owner reaches for the report. Your man holds up one finger and finishes the last word before letting it go.\n\nThe cook puts a refilled bowl beside him. He carries on reading for a few mouthfuls, then folds the copy with your company papers and takes the bowl in both hands."
+    },
+    {
+      "id": "Names",
+      "label": "Keep the names.",
+      "text": "%company_final_names%\n\nSomeone asks about the cook. Your brother looks up.\n\n\"What was he called?\"\n\nThe man starts an answer, stops, and asks you. You remember the argument over the pot. The name will not come.\n\nYour reader waits a moment, then folds the note with the names he has. He keeps it in his hand until the baggage is called for and tucks it into the company papers himself."
+    },
+    {
+      "id": "Decline",
+      "label": "Let it pass.",
+      "text": "You give the report back. Your brother puts the earlier note where he found it.\n\n\"Knew them well?\" another asks.\n\n\"Met their captain.\"\n\nThe man remembers the cook, then the buckle, then decides he may be thinking of a different camp. You leave him to it. The paper goes on to its next reader as your company gets the loads ready."
+    }
+  ],
+  "when": "CompanyLivesWhen",
+  "on_enter": "CompanyLivesPrepare",
+  "on_preflight": "CompanyLivesPreflight",
+  "on_prompt": "CompanyLivesPrompt",
+  "on_choice": "CompanyLivesChoice",
+  "on_result": "CompanyLivesResult"
+}

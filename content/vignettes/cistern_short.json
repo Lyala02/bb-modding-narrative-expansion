@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_cistern_short",
+  "title": "The Bucket Below",
+  "image": "gfx/ui/events/ne_road_bell.png",
+  "rarity": "uncommon",
+  "family": "water_search",
+  "tags": [
+    "wilderness",
+    "night",
+    "water"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 12,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "night",
+    "location": "wilderness"
+  },
+  "participants": [
+    {
+      "id": "holder",
+      "query": "any"
+    },
+    {
+      "id": "climber",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "cistern_short_opening",
+    "cistern_short_decision"
+  ],
+  "choices": [
+    {
+      "id": "knot",
+      "label": "Secure him and let him free the bucket.",
+      "text": "You brace the rope while {holder} feeds it out. {climber} reaches the ledge and moves the bucket line clear of a fallen block.\n\nHe comes up with grazed knuckles and the bucket rope across his shoulders. The bucket follows, holding a little water. {holder} pours it through a cloth before filling the skins. {climber} asks for the first drink.",
+      "effects": []
+    },
+    {
+      "id": "mark",
+      "label": "Mark the cistern and leave the bucket.",
+      "text": "{holder} ties a strip of cloth to the stones beside the lip. {climber} makes one last attempt from above, then cuts the trapped bucket line where it will not trip anyone.\n\nHe coils the spare rope and shoulders his pack. You keep the remaining water for the road. Behind you, the lantern light leaves the ledge and the bucket disappears again.",
+      "effects": []
+    }
+  ],
+  "template": "cistern_short",
+  "tone": "tense",
+  "length": "short",
+  "review": {
+    "brief": "A stuck water bucket gives a clear physical reason to lower a man into a cistern or abandon the bucket. No unsupported new map marker, water statistic or day-long travel is promised.",
+    "status": "sampled",
+    "reviewer": "Codex editorial revision; independent root review pending",
+    "notes": "Complete prompt and both outcomes rewritten from the implementation candidate. Native acceptance and human taste remain unclaimed."
+  }
+}

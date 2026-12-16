@@ -1,0 +1,42 @@
+{
+  "schema_version": 2,
+  "template": "road_adventure",
+  "id": "event.ne_rumor_soldier_scars",
+  "state_prefix": "NE080.Rumor.soldier_scars",
+  "title": "A Soldier Without Scars",
+  "image": "gfx/ui/events/ne_soldier_scars.png",
+  "weight": 1,
+  "text": "The stranger comes to the edge of your camp with a soldier's walk and a civilian's empty belt. His coat has been patched in places where it should have been cut through. He asks whether any of your men remember serving in a house with two polished walls.\n\nOne brother says he has fought in stranger places. The man replies that the place was ordinary enough. The northern wall held his company. So did the eastern wall. Neither company would look at the other.\n\nHe recognised a man with whom he had shared a tent for six years. On his first telling the likeness lacked that man's scars. On his second it had the scars on the wrong side. When challenged, he says the tent mate was already dead before they entered.\n\nHe has not asked for money. He is looking at the kettle.",
+  "schedule": {
+    "key": "soldier_scars",
+    "minimum_day": 70
+  },
+  "setting": {
+    "terrain": "remote",
+    "time": "evening",
+    "minimum_roster": 3
+  },
+  "actors": [],
+  "choices": [
+    {
+      "id": "Listen",
+      "label": "Give him a bowl. Set aside three rations.",
+      "text": "He eats without haste. Once, he says, a captain hired him to count men through a doorway and make certain the same number came back. He cannot remember whether he was paid.\n\nHe describes the country around the house: bare foothills, a dry court, a wall standing after the roof had gone. He has no map and will not guide you.\n\nBefore leaving he asks whether you can see any scars on his face. There are several.",
+      "requires": {
+        "food": 3
+      },
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "food",
+          "amount": -3
+        }
+      ]
+    },
+    {
+      "id": "Leave",
+      "label": "Tell us the direction, then keep walking.",
+      "text": "He tries to describe the road. His account wanders through several winters and an argument about a bridge. Your men find many reasons to look elsewhere while he stands by the fire.\n\nAs he leaves he says he is certain of one thing: the two companies in the walls did not fight each other. They had no quarrel with themselves."
+    }
+  ]
+}

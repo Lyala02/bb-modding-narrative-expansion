@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "template": "persistent_story",
+  "id": "event.ne_account_discovery",
+  "state_prefix": "NE0116.Account.discovery",
+  "title": "The Posted Account",
+  "image": "gfx/ui/events/ne_road_letter.png",
+  "weight": 2,
+  "text": "A clerk travelling with the supply carts brings you a folded complaint. Someone has put your company's name to a delivery of eight grain sacks. The miller who received them says two were short. He wants the shortage posted at his town gate so that the next buyer will know whom to trust.\n\n%witness% turns the paper round. There is a rough copy of your banner beside the delivery mark, but no name he recognises.\n\n\"Did you see our men unload it?\" you ask.\n\n\"I saw the sacks,\" the clerk says. \"The miller saw the carrier. I would rather have your answer before his notice goes up.\"\n\nHe carries messages between the towns and the supply trains. If you want the complaint examined, he can bring the miller's statement and find the carrier. Otherwise he will take back word that you declined to answer.",
+  "chain": {
+    "id": "posted_account",
+    "stage": "discovery",
+    "delay_days": 0
+  },
+  "conditions": [
+    {
+      "type": "Unpaused"
+    },
+    {
+      "type": "Travelling"
+    },
+    {
+      "type": "CompanyPresent"
+    },
+    {
+      "type": "MinimumDay",
+      "day": 12
+    },
+    {
+      "type": "HasActor",
+      "actor": "witness"
+    }
+  ],
+  "actors": [
+    {
+      "id": "witness",
+      "select": {
+        "type": "FirstWithoutTrait",
+        "trait": "ruthless",
+        "fallback": true
+      }
+    }
+  ],
+  "choices": [
+    {
+      "id": "Sit",
+      "outcome": "NE0116.Account.Sit",
+      "label": "Bring the statements. We will answer the complaint.",
+      "text": "The clerk opens his message bag and writes your request on the back of the complaint. You ask him to bring the delivery strip as well as the miller's account.\n\n%witness% copies the eight delivery marks and circles the two the miller disputes. The clerk takes that copy with him. Before leaving, he asks how a messenger is to recognise your baggage when the company has moved on. You point out the banner he has already copied so badly.",
+      "close": "Onward.",
+      "requires": [],
+      "effects": [],
+      "transition": {
+        "stage": "hearing",
+        "status": "waiting",
+        "postpone": false
+      }
+    },
+    {
+      "id": "WalkOff",
+      "outcome": "NE0116.Account.WalkOff",
+      "label": "We do not recognise the mark. Send back our refusal.",
+      "text": "You tell him that the mark and the company name do not establish who drove the cart. He writes down your answer, reads it back, and puts it beside the complaint.\n\n\"I will post the complaint with that answer,\" he says.\n\n%witness% makes a last attempt to improve the drawing of the banner. The clerk turns the paper over before he can.",
+      "close": "Onward.",
+      "requires": [],
+      "effects": [],
+      "transition": {
+        "stage": "discovery",
+        "status": "abandoned",
+        "postpone": false
+      }
+    }
+  ]
+}

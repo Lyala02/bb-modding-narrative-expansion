@@ -1,0 +1,129 @@
+{
+  "version": "0.7.5",
+  "kind": "pending-review",
+  "tool": "built-in image_gen",
+  "prompts_sha256": "3d9fe5826306ed737c67406770f44bfbc5a10e4679ff6cef6cd955c363c84737",
+  "assets": [
+    {
+      "master": "assets-source/0.7.5/ne_ninth_court-master.png",
+      "master_sha256": "786089692abc7ea7aa72816f812b6475c0f36baee01ff417a37719bd354af3b6",
+      "file": "mod/gfx/ui/events/ne_ninth_court.png",
+      "sha256": "6d4079665fa19191c356f1969de5c6705a334ecadf0a7b934a5e0499d50f3cbc",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.7.5/ne_ninth_rumor-master.png",
+      "master_sha256": "4af5de5738eb6c577ebf717398a2b07ac713f43805c5cc053641dc5579f12691",
+      "file": "mod/gfx/ui/events/ne_ninth_rumor.png",
+      "sha256": "625c9c56aa90f6b88d208e49d74c646689021ef74d15744a1d14f2fce654daca",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.7.5/ne_ninth_dawn-master.png",
+      "master_sha256": "de2909d7abd7a8a8d8ed9dc6a2df3f5c33859d5e5a03dd06851835e971b50cae",
+      "file": "mod/gfx/ui/events/ne_ninth_dawn.png",
+      "sha256": "1e2378a5c027928dedcf8cfd0259b24cfc174c0612ceb96e98aa92aca2c1cf6f",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.7.5/ne_ninth-master.png",
+      "master_sha256": "bf89cde62623be71bb9ef8ac3d22c8a50b6fc6f31b1dbaa02104fa80b2fcb5f5",
+      "file": "mod/gfx/ui/traits/ne_ninth.png",
+      "sha256": "eb66e897479cf5ac78b3d7f7623cb31317ea89503e61ef8a3230bde745e6d771",
+      "size": [
+        56,
+        56
+      ]
+    },
+    {
+      "master": "assets-source/0.7.5/ne_eight_keep_watch-master.png",
+      "master_sha256": "e3f55f337edd614ae869b490676349e598e6f67e027c50ada9edad847437811b",
+      "file": "mod/gfx/ui/skills/ne_eight_keep_watch.png",
+      "sha256": "7077aa9585cdb5d2c6b175f3b1be609331f4fe637a60890641649a400e491bf7",
+      "size": [
+        56,
+        56
+      ]
+    },
+    {
+      "master": "assets-source/0.7.5/ne_lend_a_heartbeat-master.png",
+      "master_sha256": "2bf5128095069fc9eb91cf2a969524290e7b408e67e3e8e59071a82b74e0d29f",
+      "file": "mod/gfx/ui/skills/ne_lend_a_heartbeat.png",
+      "sha256": "8656b28b1f05024429b2321016e2c04a79026bf8366e45c2c50b603aa239b4a3",
+      "size": [
+        56,
+        56
+      ]
+    },
+    {
+      "master": "assets-source/0.7.5/ne_lend_a_heartbeat-master.png",
+      "master_sha256": "2bf5128095069fc9eb91cf2a969524290e7b408e67e3e8e59071a82b74e0d29f",
+      "file": "mod/gfx/ui/skills/ne_lend_a_heartbeat_disabled.png",
+      "sha256": "8a07d0363eb9bebbfb677b7cf0726cdd72b38faddce602b3c329984ece74c1ae",
+      "size": [
+        56,
+        56
+      ],
+      "derived": "grayscale with original alpha"
+    },
+    {
+      "master": "assets-source/0.7.5/ne_ninth_background-master.png",
+      "master_sha256": "4de1ae43a6321e0783fba42d0e974cce0f429642a8815edfea9ed0445753aea6",
+      "file": "mod/gfx/ui/backgrounds/ne_ninth.png",
+      "sha256": "5ae494825a6f405fa86a7b475d81a2bfcca0a6fd2335b2047117467beb37c9ce",
+      "size": [
+        56,
+        56
+      ]
+    },
+    {
+      "master": "assets-source/0.7.5/ne_memory_war-master.png",
+      "master_sha256": "44b61a1ad88b164b648ada5b328671c354a2c989626e231d78f87f26b0b2d002",
+      "file": "mod/gfx/ui/skills/ne_memory_war.png",
+      "sha256": "4badd33b018b35795ed4838092ee16f0407aec59911dfcf626ab44a71dfaa478",
+      "size": [
+        56,
+        56
+      ]
+    },
+    {
+      "master": "assets-source/0.7.5/ne_memory_hunt-master.png",
+      "master_sha256": "c02415565e154fac160d7b06e746de17d21294b51b10f298322f5f0ff206d84b",
+      "file": "mod/gfx/ui/skills/ne_memory_hunt.png",
+      "sha256": "3469c96dab0c666eb649b3980ca480b67b894fb872747473c996dffdc8d7a2e3",
+      "size": [
+        56,
+        56
+      ]
+    },
+    {
+      "master": "assets-source/0.7.5/ne_memory_labour-master.png",
+      "master_sha256": "bf5bede14c5d310f2cdae5f17f5238da3665234a42495a4e756f645e58bcd6ee",
+      "file": "mod/gfx/ui/skills/ne_memory_labour.png",
+      "sha256": "8fbb1f8382983dd8b34a8f57c75127f6d53bf20b7e518fbde3f876febf23caa8",
+      "size": [
+        56,
+        56
+      ]
+    },
+    {
+      "master": "assets-source/0.7.5/ne_memory_counsel-master.png",
+      "master_sha256": "af000ad0d9365936d9dadc4f1f99006fc1b863c8db941ed209bfaaa3fceda8f3",
+      "file": "mod/gfx/ui/skills/ne_memory_counsel.png",
+      "sha256": "4a0e983516cc6be1f7b946f6d32b81c5536540f9bb56138bc4f96b415b7af5b5",
+      "size": [
+        56,
+        56
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_uphill_stone",
+  "title": "The Stone in the Track",
+  "image": "gfx/ui/events/ne_road_stone.png",
+  "rarity": "common",
+  "family": "terrain_obstacle",
+  "tags": [
+    "travel",
+    "mountains",
+    "baggage"
+  ],
+  "cooldown_days": 120,
+  "maximum_occurrences": 3,
+  "requirements": {
+    "minimum_day": 5,
+    "minimum_roster": 2,
+    "terrain": "mountains",
+    "time": "any",
+    "location": "wilderness"
+  },
+  "participants": [
+    {
+      "id": "hauler",
+      "query": "any"
+    },
+    {
+      "id": "spotter",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "uphill_stone_opening",
+    "uphill_stone_decision"
+  ],
+  "choices": [
+    {
+      "id": "shift",
+      "label": "Clear the lower side. Shift it into the hollow.",
+      "text": "Smaller stones brace the hollow. {hauler} gets a shoulder under and rolls the boulder half over. It catches. The first bundle brushes through. {spotter} asks whether it went as far as intended. The hauler wipes his hands and says he only charged it for the distance needed.",
+      "effects": []
+    },
+    {
+      "id": "around",
+      "label": "Leave the stone. Take the loads round separately.",
+      "text": "{hauler} releases the stone with poorly concealed relief. Bundles go hand to hand. The last man tries a shove on his way past and gets exactly nowhere. Your first volunteer watches him with renewed interest, then advises lifting from the other side.",
+      "effects": []
+    }
+  ],
+  "template": "uphill_stone",
+  "tone": "mundane",
+  "length": "short",
+  "review": {
+    "brief": "A loose boulder blocks a mountain baggage path; shift it a little or lead the load around.",
+    "status": "sampled",
+    "reviewer": "Codex editorial rewrite, 2 November 2026",
+    "notes": "Revised from the 2 November full-library assessment. Source and rendered checks are recorded in the new delivery receipt; historical R6 reviews do not certify these words. Human taste remains separate."
+  }
+}

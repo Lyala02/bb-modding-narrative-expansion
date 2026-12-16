@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "template": "persistent_story",
+  "id": "event.ne_later_oath_book",
+  "state_prefix": "NE0118.LaterOath.book",
+  "title": "What the Lane Heard",
+  "image": "gfx/ui/events/ne_road_letter.png",
+  "weight": 15,
+  "text": "The nephew arrives wearing a brighter patch where his pilgrimage badge used to be. He has brought an explanation, and begins it before his uncle has put the bag down.\n\nHe intended a road. The printing cost more than expected. Workmen wanted feeding as well as wages, a point nobody had mentioned when everyone admired the picture. He thought the king's debt would cover the difference once your support was known.\n\n%witness% reads your account to him. %oath_fact%\n\nThe nephew stares at the sheet. His uncle takes out the donor list.\n\n\"Widow at the lower mill. Two silver pieces. Sold a hen.\"\n\nThe boy says he knows who gave. His uncle tells him to stop explaining the road, then.\n\nHe asks to return the remaining money without a public reading of your warning. The printing money is gone. The uncle has kept the rest apart and means to take him through every village. Neither wants the next meeting in those lanes; they disagree about which part can be avoided.",
+  "chain": {
+    "id": "later_oath",
+    "stage": "book",
+    "delay_days": 1
+  },
+  "conditions": [
+    {
+      "type": "Unpaused"
+    },
+    {
+      "type": "Travelling"
+    },
+    {
+      "type": "CompanyPresent"
+    },
+    {
+      "type": "MinimumDay",
+      "day": 24
+    },
+    {
+      "type": "HasActor",
+      "actor": "witness"
+    }
+  ],
+  "actors": [
+    {
+      "id": "witness",
+      "select": {
+        "type": "FirstWithoutTrait",
+        "trait": "ruthless",
+        "fallback": true
+      }
+    },
+    {
+      "id": "master",
+      "select": {
+        "type": "AshenRecipient"
+      }
+    }
+  ],
+  "choices": [
+    {
+      "id": "WriteShort",
+      "outcome": "NE0118.LaterOath.WriteShort",
+      "label": "He reads the correction to the donors before returning their money.",
+      "text": "You make the nephew begin with what he collected and what he promised. He returns twice to his intentions. On the third attempt his uncle points at the mill widow and waits.\n\nAt last the boy gives a correction short enough to remember. %witness% writes it down, leaving no room for the king. The uncle takes it with the list. They will have to ask each donor to listen before they open the purse.",
+      "close": "Onward.",
+      "requires": [],
+      "effects": [],
+      "transition": {
+        "stage": "book",
+        "status": "success",
+        "postpone": false
+      }
+    },
+    {
+      "id": "AskMaster",
+      "outcome": "NE0118.LaterOath.AskMaster",
+      "label": "Let the brother who tried the stone hear what he has done.",
+      "text": "You send for %master%. The nephew looks at the printed blade, then at the brother who tried the real stone. For the first time he asks what the man would like to hear.\n\nHis uncle keeps hold of the donor list. %witness% brings the company account and makes room beside the print. The boy begins with the road again. The drover clears his throat. This explanation will have to be shorter.",
+      "close": "Onward.",
+      "requires": [
+        {
+          "type": "HasActor",
+          "actor": "master"
+        }
+      ],
+      "effects": [],
+      "transition": {
+        "stage": "master",
+        "status": "waiting",
+        "postpone": false
+      }
+    },
+    {
+      "id": "Withdraw",
+      "outcome": "NE0118.LaterOath.Withdraw",
+      "label": "His uncle takes him home and handles the repayments. We are done.",
+      "text": "You tell the drover to take him home and handle the repayments. The warning stands.\n\nThe nephew reaches for his printed sheets. His uncle catches his wrist and makes him leave them. On the road the boy begins asking whether the printer will return anything for unused copies. The uncle tells him to start with the widow instead.\n\n%witness% tears the abandoned promises into strips. The king's debt makes a particularly poor twist of kindling.",
+      "close": "Onward.",
+      "requires": [],
+      "effects": [],
+      "transition": {
+        "stage": "book",
+        "status": "abandoned",
+        "postpone": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "distinctions": [
+    {
+      "key": "red_reader",
+      "Name": "The Red Reader",
+      "Description": "Kept the ruined chapel's anatomical manuscript for study.",
+      "Flavor": "The margins were corrected by hands long gone.",
+      "Icon": "ui/skills/ne_red_reader.png",
+      "Tier": "Notable",
+      "IconInset": 0,
+      "Hidden": false,
+      "Title": "the Red Reader",
+      "Benefit": "Red Anatomy is available to learn with an ordinary perk point."
+    },
+    {
+      "key": "measured",
+      "Name": "A Borrowed Measure",
+      "Description": "Learned the stranger's close fencing measure.",
+      "Flavor": "The lesson remained after the teacher had gone.",
+      "Icon": "ui/skills/ne_measured.png",
+      "Tier": "Notable",
+      "IconInset": 0,
+      "Hidden": false,
+      "Title": "the Measured",
+      "Benefit": "Close Measure is available to learn with an ordinary perk point."
+    },
+    {
+      "key": "bellkeeper",
+      "Name": "The Last Bell",
+      "Description": "Answered the watch beneath the sunken chapel.",
+      "Flavor": "There was room beside the lantern.",
+      "Icon": "ui/skills/ne_bellkeeper.png",
+      "Tier": "Notable",
+      "IconInset": 0,
+      "Hidden": false,
+      "Title": "the Bellkeeper",
+      "Benefit": "The Last Lantern is available to learn with an ordinary perk point."
+    },
+    {
+      "key": "smoke_breather",
+      "Name": "The Breath Below",
+      "Description": "Returned from the smoke with the charcoal burner's breathing lesson.",
+      "Flavor": "Keep a little air for the way back.",
+      "Icon": "ui/skills/ne_smoke_breather.png",
+      "Tier": "Notable",
+      "IconInset": 0,
+      "Hidden": false,
+      "Title": "the Smoke-Breather",
+      "Benefit": "Banked Breath is available to learn with an ordinary perk point."
+    },
+    {
+      "key": "twice_tested",
+      "Name": "Against Twice Their Number",
+      "Description": "Survived the company's victory over two reflected forces at the House of the Third Witness.",
+      "Flavor": "He knows how his own shield looks from the wrong side.",
+      "Icon": "ui/skills/ne_twice_tested.png",
+      "Tier": "Renowned",
+      "IconInset": 12,
+      "Hidden": false,
+      "Title": "the Twice-Tested",
+      "Benefit": "A remembered victory. No statistical effect."
+    }
+  ]
+}

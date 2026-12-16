@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_flour_sieve",
+  "title": "Something in the Flour",
+  "image": "gfx/ui/events/ne_road_onion.png",
+  "rarity": "common",
+  "family": "food_preparation",
+  "tags": [
+    "camp",
+    "food",
+    "background_work"
+  ],
+  "cooldown_days": 100,
+  "maximum_occurrences": 3,
+  "requirements": {
+    "minimum_day": 5,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "any"
+  },
+  "participants": [
+    {
+      "id": "miller",
+      "query": "any",
+      "backgrounds": [
+        "background.miller"
+      ]
+    },
+    {
+      "id": "cook",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "flour_sieve_opening",
+    "flour_sieve_decision"
+  ],
+  "choices": [
+    {
+      "id": "sift",
+      "label": "Sift the flour. Keep the grit out of the pot.",
+      "text": "{miller} sifts while {cook} waits. The hard grains remain in the cloth. He tips them into your palm and asks whether they should be entered among the supplies. The cook says they can go beside the other things he has been told make a meal more substantial.",
+      "effects": []
+    },
+    {
+      "id": "bread",
+      "label": "Use the bread. Set the flour aside for sorting.",
+      "text": "You choose the bread. {cook} crumbles it into the pot, then hands the spoon to {miller}. The former miller points out that he proposed sifting. He stirs anyway, pausing often enough to demonstrate that both solutions have acquired grit.",
+      "effects": []
+    }
+  ],
+  "template": "flour_sieve",
+  "tone": "wry",
+  "length": "short",
+  "review": {
+    "brief": "A miller finds grit in a little flour set aside for supper; sieve it carefully or thicken the pot another way.",
+    "status": "sampled",
+    "reviewer": "Codex editorial rewrite, 2 November 2026",
+    "notes": "Revised from the 2 November full-library assessment. Source and rendered checks are recorded in the new delivery receipt; historical R6 reviews do not certify these words. Human taste remains separate."
+  }
+}

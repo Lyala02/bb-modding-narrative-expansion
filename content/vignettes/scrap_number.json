@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_scrap_number",
+  "title": "The Number on the Scrap",
+  "image": "gfx/ui/events/ne_road_letter.png",
+  "rarity": "uncommon",
+  "family": "correspondence",
+  "tags": [
+    "camp",
+    "night",
+    "records"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 13,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "night"
+  },
+  "participants": [
+    {
+      "id": "historian",
+      "query": "any",
+      "backgrounds": [
+        "background.historian"
+      ]
+    },
+    {
+      "id": "messenger",
+      "query": "any",
+      "backgrounds": [
+        "background.messenger"
+      ]
+    }
+  ],
+  "text": [
+    "scrap_number_opening",
+    "scrap_number_decision"
+  ],
+  "choices": [
+    {
+      "id": "scrap",
+      "label": "Keep the cart route on this copy.",
+      "text": "The longer route is finished first. {messenger} draws the footpath on the back, making the last turning considerably clearer than his companion considers necessary. They compare the two at the edge of the sheet. Neither can turn it over without lending the other his argument.",
+      "effects": []
+    },
+    {
+      "id": "both",
+      "label": "Put in both routes. Mark the footpath clearly.",
+      "text": "{historian} writes the shorter distance with \"on foot\" beside it. {messenger} insists on the lime pits. The historian adds them and asks whether a cart following him should be counted as lost or merely foolish. The former messenger recommends charging it a toll.",
+      "effects": []
+    }
+  ],
+  "template": "scrap_number",
+  "tone": "reflective",
+  "length": "short",
+  "review": {
+    "brief": "Two route lengths turn out to be for different travellers; decide what belongs on the company copy.",
+    "status": "sampled",
+    "reviewer": "Codex editorial rewrite, 2 November 2026",
+    "notes": "Revised from the 2 November full-library assessment. Source and rendered checks are recorded in the new delivery receipt; historical R6 reviews do not certify these words. Human taste remains separate."
+  }
+}

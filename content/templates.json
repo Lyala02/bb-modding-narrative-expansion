@@ -1,0 +1,46 @@
+{
+  "persistent_story": {
+    "conditions": [
+      {
+        "type": "Unpaused"
+      },
+      {
+        "type": "Travelling"
+      },
+      {
+        "type": "CompanyPresent"
+      }
+    ],
+    "pack": "Stories",
+    "on_choice": "StoryChoice",
+    "image": "gfx/ui/events/ne_hundred_fires.png"
+  },
+  "road_company": {
+    "pack": "Stories",
+    "schedule": {
+      "family": "company",
+      "minimum_day": 10,
+      "cooldown_days": 30,
+      "maximum_occurrences": 3
+    },
+    "setting": {
+      "terrain": "any",
+      "time": "any",
+      "minimum_roster": 3
+    }
+  },
+  "road_adventure": {
+    "pack": "Stories",
+    "schedule": {
+      "family": "adventuring",
+      "minimum_day": 40,
+      "cooldown_days": 365,
+      "maximum_occurrences": 1
+    },
+    "setting": {
+      "terrain": "remote",
+      "time": "any",
+      "minimum_roster": 2
+    }
+  }
+}

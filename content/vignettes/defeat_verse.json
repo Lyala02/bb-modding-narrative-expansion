@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_defeat_verse",
+  "title": "Not That Word",
+  "image": "gfx/ui/events/ne_road_verse.png",
+  "rarity": "rare",
+  "family": "battle_recollection",
+  "tags": [
+    "road",
+    "song",
+    "morale"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 18,
+    "minimum_roster": 4,
+    "terrain": "road",
+    "time": "day",
+    "company": {
+      "counter": "defeats",
+      "minimum": 1
+    }
+  },
+  "participants": [
+    {
+      "id": "singer",
+      "query": "any",
+      "backgrounds": [
+        "background.minstrel"
+      ]
+    },
+    {
+      "id": "militia",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "defeat_verse_opening",
+    "defeat_verse_decision"
+  ],
+  "choices": [
+    {
+      "id": "stop",
+      "label": "Put the song away.",
+      "text": "{singer} nods and slings the instrument behind him. {militia} lets go of the sleeve.\n\nSomeone farther back asks for the next verse. The minstrel starts a familiar marching tune instead. {militia} walks beside him until the chorus begins, then drops back to his place.",
+      "effects": []
+    },
+    {
+      "id": "once",
+      "label": "Try it once without the insult. Do not pass it off as testimony.",
+      "text": "{singer} works around the missing word, losing a rhyme and finding another. The new line makes the ground muddy and the commander unlucky.\n\n{militia} raises an eyebrow at that. {singer} says he did warn you it was a song. A few men laugh; the minstrel finishes the verse before anyone can offer improvements.",
+      "effects": []
+    }
+  ],
+  "template": "defeat_verse",
+  "tone": "bleak",
+  "length": "short",
+  "review": {
+    "brief": "A disputed secondhand song uses a genuine company defeat without asserting either brother witnessed it, native wounded-carrier details or a particular reason for the loss.",
+    "status": "sampled",
+    "reviewer": "Codex editorial revision; independent root review pending",
+    "notes": "Complete prompt and both outcomes rewritten from the implementation candidate. Native acceptance and human taste remain unclaimed."
+  }
+}

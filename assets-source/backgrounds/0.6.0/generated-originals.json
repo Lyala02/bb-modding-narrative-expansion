@@ -1,0 +1,31 @@
+{
+  "method": "built-in image_gen",
+  "created": "2026-10-09",
+  "immutable_sources": [
+    {
+      "file": "generated-originals/ne_corpse_carter-cleanup.png",
+      "sha256": "677f8e53335a5a6c58ff8e6b1b849597d8b387b8d1900c75cf47b1e7c6eb2d9b"
+    },
+    {
+      "file": "generated-originals/ne_corpse_carter.png",
+      "sha256": "f3989ad3f5f75e4504932f1b769b25d1ec9d56dc8241ca75b0a059f50e1756cc"
+    },
+    {
+      "file": "generated-originals/ne_disbanded_levy-cleanup.png",
+      "sha256": "2f06bc8054200e7df505767c4d7b70833b2ca885bd22c5013dc3a1961c6ffa8d"
+    },
+    {
+      "file": "generated-originals/ne_disbanded_levy.png",
+      "sha256": "d5663c70bd241dd0c4a18414d96d8b14954f1b321aa3a77991a8560069626474"
+    },
+    {
+      "file": "generated-originals/ne_tollboat_hand-cleanup.png",
+      "sha256": "ba5942a60e00ce1604ba89f0a21f836203ece8953981a1669cf8f8ae08d9d454"
+    },
+    {
+      "file": "generated-originals/ne_tollboat_hand.png",
+      "sha256": "6984afdbcf6da08695eef92f331fc45e7e471feba406fed12eada3eb90a5063c"
+    }
+  ],
+  "derivatives": "Original masters remain mechanical whole-canvas downscales; transparency was padded without repainting. Version 0.9.3 fits the preserved illustrations inside the original vector circle in backgrounds/shared/frame.svg through tools/background-assets.py. Export manifests bind the new composites; artwork requires human review."
+}

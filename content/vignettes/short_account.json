@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_short_account",
+  "title": "A Short Account",
+  "image": "gfx/ui/events/ne_081_new_banner.png",
+  "rarity": "common",
+  "family": "short_account",
+  "tags": [
+    "camp",
+    "short_account"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 20,
+  "requirements": {
+    "minimum_day": 5,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "any"
+  },
+  "participants": [
+    {
+      "id": "elder",
+      "query": "most_battles",
+      "minimum_battles": 50,
+      "minimum_service": 30
+    },
+    {
+      "id": "recruit",
+      "query": "newest",
+      "maximum_service": 10
+    }
+  ],
+  "text": [
+    "veteran_opening",
+    "veteran_detail",
+    "veteran_ending"
+  ],
+  "choices": [
+    {
+      "id": "continue",
+      "label": "Enough stories. On your feet.",
+      "text": "{recruit} rises with another question ready. You point after the baggage. He walks backwards to ask it, and {elder} makes him turn round before answering.",
+      "effects": [
+        {
+          "id": "gain_xp_small",
+          "actor": "recruit"
+        }
+      ]
+    }
+  ],
+  "template": "short_account",
+  "tone": "reflective",
+  "length": "short",
+  "review": {
+    "brief": "A genuinely qualified veteran gives a recent hire an unheroic account; small existing XP effect retained.",
+    "status": "sampled",
+    "reviewer": "Codex targeted follow-up, 3 November 2026",
+    "notes": "Targeted response to docs/PROSE_REVIEW_0_15_6.md. Complete branches and conditional compositions checked; only prose and this editorial metadata are revised. Existing selectors, freshness, tokens and effects are preserved. Source/rendered qualification is recorded in the 0.15.7 receipt; human prose acceptance remains open."
+  },
+  "freshness": {
+    "actor": "recruit",
+    "maximum_service": 10
+  }
+}

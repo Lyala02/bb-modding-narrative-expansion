@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_tally_copy",
+  "title": "Two Lists",
+  "image": "gfx/ui/events/ne_road_letter.png",
+  "rarity": "common",
+  "family": "company_records",
+  "tags": [
+    "camp",
+    "records",
+    "background_work"
+  ],
+  "cooldown_days": 100,
+  "maximum_occurrences": 3,
+  "requirements": {
+    "minimum_day": 5,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "any"
+  },
+  "participants": [
+    {
+      "id": "scribe",
+      "query": "any",
+      "backgrounds": [
+        "background.historian"
+      ]
+    },
+    {
+      "id": "keeper",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "tally_copy_opening",
+    "tally_copy_decision"
+  ],
+  "choices": [
+    {
+      "id": "units",
+      "label": "Write the units beside the numbers.",
+      "text": "Units go beside the numbers. The next doubled entry turns out to mean days, which gives neither man the satisfaction he expected. They start a fresh line. {keeper} leaves the pair of straps on the table until the list has stopped multiplying them.",
+      "effects": []
+    },
+    {
+      "id": "draw",
+      "label": "Draw the bundles. Keep the old numbers.",
+      "text": "{scribe} draws the bundles. His kettle is excellent. His straps resemble two extremely thin fish. {keeper} makes him put a word beneath them, then tells him not to count that as an admission. The picture stays on the page.",
+      "effects": []
+    }
+  ],
+  "template": "tally_copy",
+  "tone": "wry",
+  "length": "short",
+  "review": {
+    "brief": "A historian copying the supply list mixes bundles and individual pieces; choose units or a drawn example.",
+    "status": "sampled",
+    "reviewer": "Codex editorial rewrite, 2 November 2026",
+    "notes": "Revised from the 2 November full-library assessment. Source and rendered checks are recorded in the new delivery receipt; historical R6 reviews do not certify these words. Human taste remains separate."
+  }
+}

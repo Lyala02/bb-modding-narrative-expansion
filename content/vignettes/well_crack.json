@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_well_crack",
+  "title": "The Crack in the Rim",
+  "image": "gfx/ui/events/ne_dry_well.png",
+  "rarity": "rare",
+  "family": "water_search",
+  "tags": [
+    "wilderness",
+    "water",
+    "craft"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 18,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "day",
+    "location": "wilderness"
+  },
+  "participants": [
+    {
+      "id": "nomad",
+      "query": "any",
+      "backgrounds": [
+        "background.nomad"
+      ]
+    },
+    {
+      "id": "mason",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "well_crack_opening",
+    "well_crack_decision"
+  ],
+  "choices": [
+    {
+      "id": "clear",
+      "label": "Clear the loose stone and look.",
+      "text": "{mason} brushes the chips aside. One line wanders through the rim; the other has a straight bottom and the repeated cuts of a tool.\n\n{nomad} taps the deliberate line with a finger. {mason} concedes that someone made a mark, though neither can say why. You leave the bucketless well alone and return to the wagon.",
+      "effects": []
+    },
+    {
+      "id": "river",
+      "label": "Leave the marked well alone.",
+      "text": "You call {mason} away from the rim. He puts the nail back in his pouch and takes a last look at the crossing lines.\n\n{nomad} waits until he is beside the wagon before moving on. He offers him a drink from his own skin. {mason} accepts, wipes the mouth and gives it back.",
+      "effects": []
+    }
+  ],
+  "template": "well_crack",
+  "tone": "reflective",
+  "length": "short",
+  "review": {
+    "brief": "A nomad's caution about a marked unused well competes with a bounded visible inspection. No automatic river journey, new water supply, masonry qualification for an unqualified brother or afternoon cost is invented.",
+    "status": "sampled",
+    "reviewer": "Codex editorial revision; independent root review pending",
+    "notes": "Complete prompt and both outcomes rewritten from the implementation candidate. Native acceptance and human taste remain unclaimed."
+  }
+}

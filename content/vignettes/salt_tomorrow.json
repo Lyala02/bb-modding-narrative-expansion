@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_salt_tomorrow",
+  "title": "Tomorrow's Meat",
+  "image": "gfx/ui/events/ne_0118_salt_tomorrow.png",
+  "rarity": "common",
+  "family": "rationing",
+  "tags": [
+    "camp",
+    "food",
+    "stores"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 8,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "day"
+  },
+  "participants": [
+    {
+      "id": "raider",
+      "query": "any",
+      "backgrounds": [
+        "background.raider"
+      ]
+    },
+    {
+      "id": "butcher",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "salt_tomorrow_opening",
+    "salt_tomorrow_decision"
+  ],
+  "choices": [
+    {
+      "id": "cut",
+      "label": "Put the meat in tonight's pot.",
+      "text": "{butcher} cuts the meat thin and stirs it through the pot. {raider} tastes the broth before asking for his bowl.\n\nThe cook folds the empty cloth and puts it away. When {raider} says that is better, he tells him to remember saying so when breakfast comes around. {raider} takes a second spoonful before agreeing.",
+      "effects": []
+    },
+    {
+      "id": "wait",
+      "label": "Keep it for the morning.",
+      "text": "{raider} puts the knife down. {butcher} wraps the meat again and moves it into the shade of the crate.\n\nThe bowls go around as they were. {raider} eats his, then asks whether he may at least smell the cloth. {butcher} pushes the bread toward him instead.",
+      "effects": []
+    }
+  ],
+  "template": "salt_tomorrow",
+  "tone": "mundane",
+  "length": "short",
+  "review": {
+    "brief": "A hungry brother wants flavor now; a cook keeps a planned share for morning. Ordinary menu choice with no invented food-store changes. A new 0.11.8 painting depicts the undecided cook, meat, board and pot.",
+    "status": "sampled",
+    "reviewer": "Codex editorial revision; independent root review pending",
+    "notes": "Complete prompt and both outcomes rewritten from the implementation candidate. One built-in image_gen master and deterministic 210px export added with exact prompt/provenance. Codex visual review is not human taste approval; native acceptance remains unclaimed."
+  }
+}

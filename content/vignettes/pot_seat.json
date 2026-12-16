@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_pot_seat",
+  "title": "Sit With the Pot",
+  "image": "gfx/ui/events/ne_soldier_scars.png",
+  "rarity": "uncommon",
+  "family": "camp_care",
+  "tags": [
+    "camp",
+    "battle",
+    "food"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 8,
+    "minimum_roster": 4,
+    "terrain": "any",
+    "time": "day",
+    "recent_battle_days": 2
+  },
+  "participants": [
+    {
+      "id": "fighter",
+      "query": "any"
+    },
+    {
+      "id": "cook",
+      "query": "any",
+      "backgrounds": [
+        "background.butcher"
+      ]
+    }
+  ],
+  "text": [
+    "pot_seat_opening",
+    "pot_seat_decision"
+  ],
+  "choices": [
+    {
+      "id": "sit",
+      "label": "Take a few mouthfuls. The pot can wait.",
+      "text": "{cook} hands the ladle to {fighter} and sits. {fighter} discovers that everyone has an opinion about the size of a serving.\n\nBy the time {cook} takes the ladle back, his supper is half gone and {fighter} has stopped recommending improvements.",
+      "effects": []
+    },
+    {
+      "id": "line",
+      "label": "Finish the line. I will save him a place.",
+      "text": "You move a pack off the log beside {fighter}. {cook} serves the remaining men, scrapes a last spoonful into his bowl and sits down heavily.\n\n{fighter} passes him a piece of bread. For once he has nothing to say about how long the meal took.",
+      "effects": []
+    }
+  ],
+  "template": "pot_seat",
+  "tone": "mundane",
+  "length": "short",
+  "review": {
+    "brief": "A cook keeps delaying his own supper after a recent battle; another brother presses him to take a break.",
+    "status": "sampled",
+    "reviewer": "Codex independent editorial review and rewrite after Grok implementation",
+    "notes": "Complete prompt and both outcomes rewritten after independent audit. Existing exact selectors retained or corrected as recorded in JSON; no age or invented tracked achievement inferred. Reused owned artwork reviewed at native size; human taste and new native acceptance remain pending."
+  }
+}

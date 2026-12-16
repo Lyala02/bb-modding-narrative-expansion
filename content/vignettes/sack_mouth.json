@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_sack_mouth",
+  "title": "The Borrowed Basket",
+  "image": "gfx/ui/events/ne_0115_market_corner.png",
+  "rarity": "common",
+  "family": "small_trade",
+  "tags": [
+    "settlement",
+    "market",
+    "trade"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 8,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "day",
+    "location": "settlement"
+  },
+  "participants": [
+    {
+      "id": "hand",
+      "query": "any"
+    },
+    {
+      "id": "peddler",
+      "query": "any",
+      "backgrounds": [
+        "background.peddler"
+      ]
+    }
+  ],
+  "text": [
+    "sack_mouth_opening",
+    "sack_mouth_decision"
+  ],
+  "choices": [
+    {
+      "id": "open",
+      "label": "Empty it into the cloth. Return her basket now.",
+      "text": "{hand} spreads the cloth on the boards. The stallholder tips the turnips into it and takes her basket back.\n\n{peddler} helps lift the four corners. {hand} looks at the soil on the cloth, then at the woman already filling the basket for another buyer. He asks her whether lending out cloths is any better. She says she has never been foolish enough to try.",
+      "effects": []
+    },
+    {
+      "id": "load",
+      "label": "He brings it straight back after unloading.",
+      "text": "You send {peddler} with {hand} and wait at the stall. The woman lets go of the basket, though she keeps watching the carts.\n\n{peddler} returns carrying it upside down to show it is empty. She checks both handles and puts it behind her counter. He asks whether she would have chased the company for it.\n\n\"Not all of you,\" she says. \"Just the man who promised.\"",
+      "effects": []
+    }
+  ],
+  "template": "sack_mouth",
+  "tone": "mundane",
+  "length": "short",
+  "review": {
+    "brief": "A stallholder needs her borrowed container returned while the company moves an already bought small purchase. No inspection, substituted grain, company-wallet change or inventory reward is promised.",
+    "status": "sampled",
+    "reviewer": "Codex independent editorial revision; root review pending",
+    "notes": "Distinct-premise rewrite after cross-wave overlap audit. Existing owned image visually inspected; illustrative people and ordinary scene props do not assert campaign inventory. Human taste and native acceptance remain pending."
+  }
+}

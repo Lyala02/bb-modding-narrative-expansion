@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_handover_marks",
+  "title": "The Wrong Three Marks",
+  "image": "gfx/ui/events/ne_081_muster_name.png",
+  "rarity": "common",
+  "family": "company_records",
+  "tags": [
+    "camp",
+    "duties",
+    "fresh_service"
+  ],
+  "cooldown_days": 100,
+  "maximum_occurrences": 3,
+  "requirements": {
+    "minimum_day": 5,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "any"
+  },
+  "participants": [
+    {
+      "id": "newcomer",
+      "query": "newest",
+      "maximum_service": 7
+    },
+    {
+      "id": "keeper",
+      "query": "any",
+      "minimum_service": 14
+    }
+  ],
+  "text": [
+    "handover_marks_opening",
+    "handover_marks_decision"
+  ],
+  "choices": [
+    {
+      "id": "names",
+      "label": "Put names beside the tasks. Explain the tally.",
+      "text": "Names go beside the tasks. {newcomer} points to each while {keeper} reads it. The buckets return to the water, except the one needed for the new job. The recruit asks whose name goes against carrying the other two back. The keeper takes one before answering.",
+      "effects": []
+    },
+    {
+      "id": "clear",
+      "label": "Clear the finished jobs. Show only what remains.",
+      "text": "You rub out the finished work. {newcomer} copies what remains and checks his own line. {keeper} watches him erase the old marks rather more closely than the copying. When the buckets move, he quietly asks that the board be left alone until the next job is actually done.",
+      "effects": []
+    }
+  ],
+  "template": "handover_marks",
+  "tone": "mundane",
+  "length": "short",
+  "review": {
+    "brief": "A recent hire mistakes a tally on the duty board for a work assignment; write initials or replace crossed tasks.",
+    "status": "sampled",
+    "reviewer": "Codex editorial rewrite, 2 November 2026",
+    "notes": "Revised from the 2 November full-library assessment. Source and rendered checks are recorded in the new delivery receipt; historical R6 reviews do not certify these words. Human taste remains separate."
+  },
+  "freshness": {
+    "actor": "newcomer",
+    "maximum_service": 7
+  }
+}

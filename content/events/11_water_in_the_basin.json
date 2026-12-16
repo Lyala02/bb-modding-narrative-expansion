@@ -1,0 +1,122 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_story_water_in_the_basin",
+  "state_prefix": "NE.Stories.WaterInTheBasin",
+  "title": "Water in the Basin",
+  "image": "gfx/ui/events/ne_water_in_the_basin.png",
+  "weight": 5,
+  "reaction": {
+    "actor": "brother",
+    "kind": "kraken"
+  },
+  "text": "A brother who survived the victorious fight with the Kraken stops before the washbasin. He asks for a cloth instead. Someone points out that the water is shallow. 'Then you put your face in it,' he says. The basin reflects nothing worse than a tired man and the sky, but he will not lean over it.",
+  "conditions": [
+    {
+      "type": "Once"
+    },
+    {
+      "type": "Unpaused"
+    },
+    {
+      "type": "Travelling"
+    },
+    {
+      "type": "CompanyPresent"
+    },
+    {
+      "type": "DeedReaction",
+      "actor": "brother",
+      "kind": "kraken"
+    }
+  ],
+  "actors": [
+    {
+      "id": "brother",
+      "select": {
+        "type": "DeedBrother",
+        "kind": "kraken"
+      }
+    },
+    {
+      "id": "witness_one",
+      "select": {
+        "type": "ReactionWitness",
+        "primary": "brother",
+        "offset": 0
+      }
+    }
+  ],
+  "choices": [
+    {
+      "id": "Bucket",
+      "outcome": "washing_arranged",
+      "label": "Thirty crowns for a bucket and clean cloths. Let him wash his way.",
+      "text": "You buy a sound bucket and cloths, and he sets them where he can reach without leaning over the water. By morning the dirt has come off. He thanks you for the cloths rather than explaining the basin. You accept the difference.",
+      "close": "Put them with the camp gear.",
+      "requires": [
+        {
+          "type": "Crowns",
+          "amount": 30
+        }
+      ],
+      "effects": [
+        {
+          "type": "SpendCrowns",
+          "amount": 30
+        },
+        {
+          "type": "MoodChange",
+          "actor": "brother",
+          "amount": 0.25,
+          "reason": "The captain accommodated his unease after the Kraken battle",
+          "optional": false
+        }
+      ],
+      "memory": "After surviving the Kraken victory, the captain bought a bucket and cloths so he could wash without leaning over still water."
+    },
+    {
+      "id": "Beside",
+      "outcome": "washing_shared",
+      "label": "Pass the cloth. There is enough dirt for two.",
+      "text": "You sit with him and take turns wringing out the cloth. He watches your hands until he can stop doing so. When the water is filthy enough to reflect nothing, he empties it on the ground himself.",
+      "close": "That will do.",
+      "requires": [],
+      "effects": [
+        {
+          "type": "MoodChange",
+          "actor": "brother",
+          "amount": 0.1,
+          "reason": "The captain quietly kept him company after the Kraken battle",
+          "optional": false
+        }
+      ],
+      "memory": "The captain washed beside him without making a spectacle of his unease after the Kraken victory."
+    },
+    {
+      "id": "Lesson",
+      "outcome": "basin_example",
+      "label": "The men are watching. Show them there is nothing in it.",
+      "text": "You call the men over and tip the basin to show its harmless depth. A few laugh with relief. Your brother waits for them to leave, then asks whether the lesson is finished. His face is still dirty.",
+      "close": "Back to your duties.",
+      "requires": [],
+      "effects": [
+        {
+          "type": "MoodChange",
+          "actor": "brother",
+          "amount": -0.2,
+          "reason": "His unease after the Kraken battle was made into a public lesson",
+          "optional": false
+        },
+        {
+          "type": "MoodChange",
+          "actor": "witness_one",
+          "amount": 0.05,
+          "reason": "Was reassured by the captain's demonstration at the basin",
+          "optional": true
+        }
+      ],
+      "memory": "The captain made his unease around still water after the Kraken victory into a public lesson for the company."
+    }
+  ],
+  "pack": "Stories"
+}

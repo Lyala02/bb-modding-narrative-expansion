@@ -1,0 +1,89 @@
+{
+  "schema_version": 2,
+  "template": "road_company",
+  "id": "event.ne_013_sapper_recruit",
+  "state_prefix": "NE013.Personal.sapper_recruit",
+  "title": "The Fallen Gallery",
+  "image": "gfx/ui/events/ne_013_sapper.png",
+  "weight": 2,
+  "pack": "Backgrounds",
+  "text": "The labourers have built a little fence from the timber they mean to burn. Beyond it, the gallery lies folded into the hillside. A cart waits for the iron. Nobody has yet agreed who should go under the last beam to fetch it.\n\nA broad man with dust in his eyebrows knocks a wedge sideways. The beam settles. He puts out an arm before the nearest labourer can follow it.\n\n\"Now it is bearing there. Take that one first.\"\n\n\"You told us where it was bearing last time.\"\n\nThe broad man leaves his arm out. After a moment the labourer goes the other way. Iron scrapes over stone; the beam stays where it is. Only then does the man notice your banner.\n\nHis name is Balthasar. He has dug siege approaches and propped galleries for men who preferred to discuss workmanship after paying for it. This one was his to inspect. Other hands built it, he says, and looks annoyed when one of those hands laughs.\n\n\"I did not say that cleared me.\"\n\nHe wants 450 crowns and a place in a company. Alternatively, four of your tools would finish the awkward salvage and bring his price down to 350. He describes both bargains without taking his eye off the beam.\n\nA labourer asks whether you intend to trust his advice on timber.\n\n\"I would ask twice,\" Balthasar says.",
+  "schedule": {
+    "key": "ne013_sapper_recruit",
+    "family": "company",
+    "minimum_day": 15,
+    "cooldown_days": 30,
+    "maximum_occurrences": 1
+  },
+  "setting": {
+    "terrain": "road",
+    "time": "day",
+    "minimum_roster": 1,
+    "background": "siege_sapper",
+    "near_settlement": 3
+  },
+  "actors": [],
+  "choices": [
+    {
+      "id": "Hire",
+      "label": "Hire (450 crowns).",
+      "text": "You count out 450 crowns. Balthasar divides some among the labourers, who count it again with less confidence in his arithmetic than his ironwork. One hands him a bundle of wedges.\n\n\"Those are yours. We marked them.\"\n\nHe checks the marks before shouldering the bundle. At your baggage cart he stops to press a boot against the wheel chock. The driver asks whether he plans to inspect the whole load.\n\n\"Only what can fall on me.\"\n\nThe driver looks up at the hill. Balthasar has already gone to find his place in the column.",
+      "requires": {
+        "crowns": 450
+      },
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "crowns",
+          "amount": -450
+        },
+        {
+          "type": "Recruit",
+          "actor": "recruit",
+          "background": "siege_sapper",
+          "name": "Balthasar",
+          "title": "the Sapper"
+        }
+      ]
+    },
+    {
+      "id": "HelpHire",
+      "label": "Hire (350 crowns, 4 tools).",
+      "text": "Four tools go into the work. Balthasar makes your men stand clear while a buried fitting comes loose, then gets a shower of grit down his own collar. The labourer beside him finds this extremely satisfactory.\n\nWhen the last iron is on the cart, you pay 350 crowns. Balthasar settles with the crew and takes his wedges.\n\n\"Does all your work fall down?\" a brother asks.\n\n\"This one did.\"\n\nThe answer spoils the next joke. Balthasar shakes the grit from his shirt and asks who looks after your tools.",
+      "requires": {
+        "crowns": 350,
+        "tools": 4
+      },
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "crowns",
+          "amount": -350
+        },
+        {
+          "type": "Resource",
+          "resource": "tools",
+          "amount": -4
+        },
+        {
+          "type": "Recruit",
+          "actor": "recruit",
+          "background": "siege_sapper",
+          "name": "Balthasar",
+          "title": "the Sapper"
+        }
+      ]
+    },
+    {
+      "id": "Leave",
+      "label": "Move on.",
+      "text": "Balthasar puts his wedges down again. A labourer calls him back to the beam, adding that it will not inspect itself.\n\n\"It might give a better account if it did,\" another says.\n\nBalthasar takes the loose end while they drag the iron clear. You leave them arguing over whose turn it is to crawl beneath the cart."
+    }
+  ],
+  "when": "PersonalWhen",
+  "on_enter": "PersonalPrepare",
+  "on_preflight": "PersonalPreflight",
+  "on_prompt": "PersonalPrompt",
+  "on_choice": "PersonalChoice",
+  "on_result": "PersonalResult"
+}

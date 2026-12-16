@@ -1,0 +1,84 @@
+{
+  "schema_version": 2,
+  "template": "road_company",
+  "id": "event.ne_013_bailiff_finale",
+  "state_prefix": "NE013.Personal.bailiff_finale",
+  "title": "Witness Without a Seal",
+  "image": "gfx/ui/events/ne_013_bailiff.png",
+  "weight": 2,
+  "text": "The messenger brings paper, a pen and instructions to wait. A hearing wants %subject%'s account of the old seizures. His former office appears nowhere in the address.\n\nYour man reads it standing up. He asks who else is to speak. Two witnesses are waiting at an inn; another 150 crowns would cover their lodging and lost work. The messenger says the statement can still be carried without that payment. They will have to manage their own expenses.\n\n%personal_approach%\n\nThe first draft begins with the authority under which he acted. The messenger points to the question: what did he see, what did he order, and what did he leave to other men? %subject% reads it again. His pen makes a small blot where his hand has stopped.\n\nHe asks for your seal.\n\n\"Your name,\" you tell him. \"I was not there.\"\n\nFor a while he argues about how the statement will be received. A former bailiff's unsupported word may count for less than an office stamp. The messenger tests the pen, then gives it back point first.\n\n\"It is the word they asked for.\"\n\nYou can fund the witnesses and insist on the statement, have him give it without the payment, or allow him to decline. The clean sheet has room for any of those decisions.",
+  "schedule": {
+    "key": "ne013_bailiff_finale",
+    "family": "company",
+    "minimum_day": 12,
+    "cooldown_days": 30,
+    "maximum_occurrences": 1
+  },
+  "setting": {
+    "terrain": "any",
+    "time": "day",
+    "minimum_roster": 1
+  },
+  "actors": [
+    {
+      "id": "subject",
+      "profile": "brother",
+      "background": "disgraced_bailiff",
+      "filter": "PersonalSubject",
+      "minimum_service": 35
+    }
+  ],
+  "choices": [
+    {
+      "id": "Support",
+      "label": "Testify; pay 150 crowns.",
+      "text": "You pay 150 crowns towards the witnesses' costs. The messenger writes the amount down and leaves the receipt separate from the statement.\n\n%subject% begins again. He crosses out something he had heard from a clerk and replaces it with the order he gave himself. When he reaches the missing property, his pen stops once more. This time he puts the uncertainty on the page.\n\nThe messenger asks for a seal out of habit.\n\n\"No office now. The name will have to do.\"\n\nYour brother signs. He insists on hearing the whole sheet read back before it is folded.",
+      "requires": {
+        "crowns": 150
+      },
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "crowns",
+          "amount": -150
+        },
+        {
+          "type": "Mood",
+          "actor": "subject",
+          "amount": 0.2,
+          "reason": "Gave his own account and helped the witnesses stay"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "subject",
+          "key": "supported",
+          "memory": "Gave a signed account of his former official duties while the company paid for the witnesses' lodging; no verdict was promised."
+        }
+      ]
+    },
+    {
+      "id": "Testify",
+      "label": "Give the statement.",
+      "text": "%subject% writes slowly. The messenger has to move the lamp once and trim it once before he is finished.\n\nHe separates the orders he carried from the things he learned afterwards. An elegant sentence about lawful duty disappears under a thick black stroke. Beneath it goes a much shorter account of an open yard.\n\nHe signs his own name and listens while the messenger reads the statement back. Outside, rain is beginning. Your brother helps tie the packet against it, pulling the cord tight enough to make the messenger object.\n\nHe loosens it a little. The paper goes.",
+      "dcd": [
+        {
+          "actor": "subject",
+          "key": "testified",
+          "memory": "Signed a limited factual account of his former official duties under his own name, without claiming the company's witness or promising a verdict."
+        }
+      ]
+    },
+    {
+      "id": "Decline",
+      "label": "Decline to testify.",
+      "text": "%subject% lays the pen down. The messenger waits long enough for him to pick it up again, then packs the clean sheet.\n\nYour man offers an explanation for the hearing. The messenger writes that on a separate scrap and asks whether he will sign it. He does.\n\nAfter the packet has gone, your brother takes the blotting rag to the baggage and scrubs the mark from his fingers. The witnesses at the inn will have to speak without his account."
+    }
+  ],
+  "when": "PersonalWhen",
+  "on_enter": "PersonalPrepare",
+  "on_preflight": "PersonalPreflight",
+  "on_prompt": "PersonalPrompt",
+  "on_choice": "PersonalChoice",
+  "on_result": "PersonalResult"
+}

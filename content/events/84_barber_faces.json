@@ -1,0 +1,42 @@
+{
+  "schema_version": 2,
+  "template": "road_adventure",
+  "id": "event.ne_rumor_barber_faces",
+  "state_prefix": "NE080.Rumor.barber_faces",
+  "title": "The Barber's Third Face",
+  "image": "gfx/ui/events/ne_barber_faces.png",
+  "weight": 1,
+  "text": "A barber has set up beneath a patched awning by the road. He hangs a polished plate from one pole and covers it with a cloth whenever he turns to sharpen his razor. His apprentice waits until his back is turned, lifts a corner, and nearly receives the strop across his hands.\n\nThe barber tells you a man should not leave his face idle while he is busy elsewhere. An unwatched likeness grows curious. After it has learned to shave, it starts considering what other work the man might be spared.\n\nThe apprentice says covers cost two crowns and the story comes free with one. The barber says an apprentice with so much wit ought to have enough sense to remain quiet near an open razor.\n\nHe offers a shave for five crowns. The plate will remain covered unless you insist.",
+  "schedule": {
+    "key": "barber_faces",
+    "minimum_day": 50
+  },
+  "setting": {
+    "terrain": "road",
+    "time": "day",
+    "minimum_roster": 3
+  },
+  "actors": [],
+  "choices": [
+    {
+      "id": "Listen",
+      "label": "Five crowns. Let him keep his precautions.",
+      "text": "The razor is sharp and his hands are steady. As he works, he tells you of a Witness with no face of its own. Some said it judged men fairly because it could wear any face. Others said it could judge nothing, having never lived a day.\n\nHe wipes the blade and turns the plate toward you for a moment. A tired mercenary captain looks back. The barber covers him before either of you can find fault.",
+      "requires": {
+        "crowns": 5
+      },
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "crowns",
+          "amount": -5
+        }
+      ]
+    },
+    {
+      "id": "Leave",
+      "label": "Uncover it. I want to see this dangerous customer.",
+      "text": "The apprentice pulls the cloth aside. Dust, a crooked pole and several badly shaved men stare out of the metal. Nothing moves except a fly which has settled on the frame.\n\nThe barber watches the plate until you are back on the road. You hear his apprentice begin another argument, then stop."
+    }
+  ]
+}

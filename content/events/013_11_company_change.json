@@ -1,0 +1,47 @@
+{
+  "schema_version": 2,
+  "template": "road_company",
+  "id": "event.ne_013_company_change",
+  "state_prefix": "NE013.Company.change",
+  "title": "The Empty Place",
+  "image": "gfx/ui/events/ne_081_new_banner.png",
+  "weight": 1,
+  "text": "The banner is the same. The men packing beneath it are less interested in watching your company than in getting a badly balanced cart ready to move.\n\nYou ask after %foreign_company%. A fellow with a harness on his shoulder directs you to %foreign_captain%, then says to bring the harness along if you insist on stopping there.\n\n%company_change_opening%\n\nThe captain asks how old your news is. When you give the date, he sets the harness down between you. You remember a seat by a fire and a man taking a buckle apart. Here the talk is about what can travel on this cart and what must be carried.\n\n\"People bring the old account back to us as though we have lost it,\" %foreign_captain% says. \"We were here for this part.\"\n\nHe pulls one strap through its fitting, checks it and has to do it again. The man at the cart calls for it. The captain tells him to wait, with a sharpness neither of you mistakes for an answer to your visit.\n\nYou can hear what he means to tell you, offer something from your own company's experience, or leave them to finish loading. He has cleared a place beside the harness, but has not asked you to sit.",
+  "schedule": {
+    "key": "ne013_company_change",
+    "family": "adventuring",
+    "minimum_day": 10,
+    "cooldown_days": 30,
+    "maximum_occurrences": 1
+  },
+  "setting": {
+    "terrain": "any",
+    "time": "evening",
+    "minimum_roster": 1
+  },
+  "actors": [],
+  "choices": [
+    {
+      "id": "Hear",
+      "label": "Hear his account.",
+      "text": "You let %foreign_captain% finish before asking your questions. He answers the first. At the second he puts down the harness.\n\n\"And what would you have done?\"\n\nYou give him an answer. He objects to it, and to the next one. His man comes for the finished strap and has to ask twice before either captain hears him.\n\nAs you part, %foreign_captain% repeats your first answer with a change of his own. You leave him arguing for it."
+    },
+    {
+      "id": "Experience",
+      "label": "Share our experience.",
+      "when": "CompanyLivesExperience",
+      "text": "%company_experience%\n\n%foreign_captain% asks about a part you passed over. You answer it less neatly the second time. He rubs a thumb along the harness and leaves your account alone.\n\nA wheel begins to sink while the conversation is still going. The man at the cart orders both captains to take a side. You spend the next few moments obeying him. Once the load is straight, he gives the two of you back your own business."
+    },
+    {
+      "id": "Leave",
+      "label": "Leave it alone.",
+      "text": "You wish %foreign_captain% well and step clear of the harness. He lifts it at once; the man at the cart has apparently exhausted his patience.\n\nTheir packing resumes around the space you have left. A brother asks whether the meeting went badly. Before you answer, somebody behind you begins arguing about what belongs on which cart. You tell him they have work to do and keep walking."
+    }
+  ],
+  "when": "CompanyLivesWhen",
+  "on_enter": "CompanyLivesPrepare",
+  "on_preflight": "CompanyLivesPreflight",
+  "on_prompt": "CompanyLivesPrompt",
+  "on_choice": "CompanyLivesChoice",
+  "on_result": "CompanyLivesResult"
+}

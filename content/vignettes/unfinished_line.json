@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_unfinished_line",
+  "title": "The Unfinished Line",
+  "image": "gfx/ui/events/ne_081_unfinished_song.png",
+  "rarity": "common",
+  "family": "company_pastimes",
+  "tags": [
+    "camp",
+    "night",
+    "song"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 10,
+    "minimum_roster": 4,
+    "terrain": "any",
+    "time": "night",
+    "location": "wilderness"
+  },
+  "participants": [
+    {
+      "id": "singer",
+      "query": "any",
+      "backgrounds": [
+        "background.minstrel"
+      ]
+    },
+    {
+      "id": "monk",
+      "query": "any",
+      "backgrounds": [
+        "background.monk"
+      ]
+    }
+  ],
+  "text": [
+    "unfinished_line_opening",
+    "unfinished_line_decision"
+  ],
+  "choices": [
+    {
+      "id": "haul",
+      "label": "Take another song.",
+      "text": "{singer} changes to a hauling tune. The two men who were watching the monk join the chorus and have to pay attention to its rhythm.\n\n{monk} picks up his bowl. When the song ends, he asks the singer whether he knows the verse about the man who hauls the wrong end of a boat. This time he listens without putting his supper down.",
+      "effects": []
+    },
+    {
+      "id": "stop",
+      "label": "Finish it. Let the minstrel play the saint.",
+      "text": "{singer} sings the missing line and acts the fall himself, catching his lute before it reaches the ground. The laugh follows him around the fire.\n\n{monk} watches until the minstrel has climbed out of his imaginary pigsty, then takes up his spoon. When someone starts the prayer again, {singer} interrupts with the saint's next complaint and keeps the part.",
+      "effects": []
+    }
+  ],
+  "template": "unfinished_line",
+  "tone": "mundane",
+  "length": "short",
+  "review": {
+    "brief": "A monk objects to being made the target of a comic saint song, not an unexplained stool. Captain changes the tune or makes the performer carry the joke himself.",
+    "status": "sampled",
+    "reviewer": "Codex editorial revision; independent root review pending",
+    "notes": "Complete prompt and both outcomes rewritten from the implementation candidate. Native acceptance and human taste remain unclaimed."
+  }
+}

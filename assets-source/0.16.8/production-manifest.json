@@ -1,0 +1,99 @@
+{
+  "kind": "pending-review",
+  "version": "0.16.8",
+  "tool": "built-in image_gen",
+  "prompts_sha256": "94f788e8365858c3084cdd6761623d226f2fc2e462e5196fcd02a62c5910a759",
+  "assets": [
+    {
+      "file": "mod/gfx/ui/items/weapons/melee/ne_blacksmiths_hammer.png",
+      "sha256": "8d414a4a21c1cdd4620f88ff369abe71d5e8ec01880bc28f25d73163e3c335d4",
+      "size": [
+        70,
+        140
+      ],
+      "master": "assets-source/0.16.8/masters/hammer_item.png",
+      "master_sha256": "aee15469f53856446c7bf7feb7a33168f6daf50c1afc9226b778f83f83fe4943"
+    },
+    {
+      "file": "mod/gfx/ui/items/weapons/melee/ne_blacksmiths_hammer_70x70.png",
+      "sha256": "317c659a696047dcd3c09e29e83ad890fc5605183f22f0bc53cea85a62ad0be9",
+      "size": [
+        70,
+        70
+      ],
+      "master": "assets-source/0.16.8/masters/hammer_item.png",
+      "master_sha256": "aee15469f53856446c7bf7feb7a33168f6daf50c1afc9226b778f83f83fe4943"
+    },
+    {
+      "file": "assets-source/0.16.8/sprites/ne_blacksmiths_hammer_armament.png",
+      "sha256": "9d14f05d087bbeef376cfa1ad36c8c49e148ba0f213fd9795084985ad1485341",
+      "size": [
+        51,
+        70
+      ],
+      "master": "assets-source/0.16.8/masters/hammer_item.png",
+      "master_sha256": "aee15469f53856446c7bf7feb7a33168f6daf50c1afc9226b778f83f83fe4943"
+    },
+    {
+      "file": "mod/gfx/ui/items/weapons/melee/ne_coffin_knife.png",
+      "sha256": "b79e855c235547339ef152049249faccbb7cd5db10b502bbbb6b4fd3cd049339",
+      "size": [
+        70,
+        140
+      ],
+      "master": "assets-source/0.16.8/masters/knife_item.png",
+      "master_sha256": "f81c11c868ab344fd8a53912b39fbbffd1711c9fafb9ce6249b906e8a68e2ed8"
+    },
+    {
+      "file": "mod/gfx/ui/items/weapons/melee/ne_coffin_knife_70x70.png",
+      "sha256": "46cd78bb2555a29022131022a1eefe9f28a63fe51edcf5ead4c4f4f90762d931",
+      "size": [
+        70,
+        70
+      ],
+      "master": "assets-source/0.16.8/masters/knife_item.png",
+      "master_sha256": "f81c11c868ab344fd8a53912b39fbbffd1711c9fafb9ce6249b906e8a68e2ed8"
+    },
+    {
+      "file": "assets-source/0.16.8/sprites/ne_coffin_knife_armament.png",
+      "sha256": "6d2573cf561888ba77834403ce076605a4bdae75fe41730243f4cb1126581cbd",
+      "size": [
+        46,
+        52
+      ],
+      "master": "assets-source/0.16.8/masters/knife_item.png",
+      "master_sha256": "f81c11c868ab344fd8a53912b39fbbffd1711c9fafb9ce6249b906e8a68e2ed8"
+    },
+    {
+      "file": "mod/gfx/ui/events/ne_blacksmiths_hammer.png",
+      "sha256": "7366cf3938f9d476c522ff0466aef16ea9c5a8e89debc4d9f319e4780ffa9316",
+      "size": [
+        210,
+        210
+      ],
+      "master": "assets-source/0.16.8/masters/hammer_event.png",
+      "master_sha256": "e38730317899decfa6be17b8702f56bf05caaecb96cacf2c47b81374134e0293"
+    },
+    {
+      "file": "mod/gfx/ui/events/ne_coffin_knife.png",
+      "sha256": "afe34cdc3eb1fe4619e53a5e0df7914570ddf330e46075c04251d642086da28d",
+      "size": [
+        210,
+        210
+      ],
+      "master": "assets-source/0.16.8/masters/knife_event.png",
+      "master_sha256": "4254469489bae21545b56f35a46e011b877f93eb75fdacb2701a0c4f1037f1a1"
+    }
+  ],
+  "packed": {
+    "sources": {
+      "assets-source/0.16.8/sprites/metadata.xml": "9976b00ceeb2cb9ecec70de0c675af4a0d1502fdb0a194cbfa5fd943206e7d46",
+      "assets-source/0.16.8/sprites/ne_blacksmiths_hammer_armament.png": "9d14f05d087bbeef376cfa1ad36c8c49e148ba0f213fd9795084985ad1485341",
+      "assets-source/0.16.8/sprites/ne_coffin_knife_armament.png": "6d2573cf561888ba77834403ce076605a4bdae75fe41730243f4cb1126581cbd"
+    },
+    "outputs": {
+      "mod/brushes/ne_0168.brush": "17b0ed9cc36437bfe4c551e10a6db37b19c5b3e160a49b93153803e2b450c6cc",
+      "mod/gfx/ne_0168.png": "8743cfd02d718033eaff2041d71d6af74e077c64a157296b268d65a871eb7993"
+    }
+  }
+}

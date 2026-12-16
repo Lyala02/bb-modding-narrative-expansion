@@ -1,0 +1,65 @@
+{
+  "schema_version": 2,
+  "template": "road_company",
+  "id": "event.ne_081_watchman_dawn",
+  "state_prefix": "NE081.Scene.watchman_dawn",
+  "title": "Relieved at Dawn",
+  "image": "gfx/ui/events/ne_081_watchman_dawn.png",
+  "weight": 2,
+  "text": "%subject% is still standing beside the cold watch fire when %newcomer% comes to fetch water. The watchman has completed his turn. He has been told so twice. Nevertheless his hand remains on the lantern, and his eyes keep returning to the path.\n\nHis companion asks whether he is waiting to be relieved. Something in the ordinary words makes the watchman turn. He answers with a place name nobody here knows, then asks whether the bread has come. %newcomer% points toward the cook, who is waving a ladle with increasing impatience.\n\nFor once the watchman follows without another question. At breakfast %newcomer% says he has never heard the old place named before. The watchman says he must be mistaken. Neither seems inclined to argue.",
+  "schedule": {
+    "key": "watchman_dawn",
+    "minimum_day": 30,
+    "maximum_occurrences": 1,
+    "cooldown_days": 40
+  },
+  "setting": {
+    "terrain": "any",
+    "time": "day",
+    "minimum_roster": 2
+  },
+  "actors": [
+    {
+      "id": "subject",
+      "profile": "brother",
+      "background": "last_watchman",
+      "minimum_service": 30
+    },
+    {
+      "id": "newcomer",
+      "profile": "newest"
+    }
+  ],
+  "choices": [
+    {
+      "id": "Sleep",
+      "label": "Finally, some sleep.",
+      "text": "%subject% hangs the lantern on the baggage hook and lies down with his coat over his eyes. %newcomer% brings him bread before eating his own. The watchman reaches for it without getting up. When the cook sends for the empty bowl, his companion tells him to let the man sleep.",
+      "effects": [
+        {
+          "type": "Mood",
+          "actor": "subject",
+          "amount": 0.25,
+          "reason": "Was properly relieved from the old watch"
+        },
+        {
+          "type": "Mood",
+          "actor": "newcomer",
+          "amount": 0.15,
+          "reason": "Brought the watchman safely back to breakfast"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "subject",
+          "key": "remembered",
+          "memory": "A newer companion spoke the words that finally brought him away from the watch fire at dawn."
+        }
+      ]
+    }
+  ],
+  "when": "CompanyWhen",
+  "on_enter": "CompanyPrepare",
+  "on_choice": "CompanyChoice",
+  "on_preflight": "CompanyPreflight"
+}

@@ -1,0 +1,10 @@
+<brush name="gfx/ne_090.png" version="17">
+  <sprite id="ne_white_retort_world" ic="FFFFFFFF" width="112" height="90" img="ne_white_retort_world.png" />
+  <sprite id="ne_stillwater_world" ic="FFFFFFFF" width="112" height="90" img="ne_stillwater_world.png" />
+  <sprite id="ne_pearlshell_front" offsetY="35" ic="FFFFFFFF" width="140" height="248" img="ne_pearlshell_front.png" left="-47" right="-9" top="-39" bottom="3" />
+  <sprite id="ne_pearlshell_front_damaged" offsetY="35" ic="FFFFFFFF" width="140" height="248" img="ne_pearlshell_front_damaged.png" left="-47" right="-9" top="-39" bottom="3" />
+  <sprite id="ne_pearlshell_front_dead" offsetX="6" offsetY="10" f="64EF" ic="FFFFFFFF" width="191" height="185" img="ne_pearlshell_front_dead.png" left="2" right="44" top="-47" bottom="-5" />
+  <sprite id="ne_pearlshell_back" offsetY="35" ic="FFFFFFFF" width="140" height="248" img="ne_pearlshell_back.png" left="23" right="49" top="-31" bottom="3" />
+  <sprite id="ne_pearlshell_back_damaged" offsetY="35" ic="FFFFFFFF" width="140" height="248" img="ne_pearlshell_back_damaged.png" left="23" right="49" top="-31" bottom="3" />
+  <sprite id="ne_pearlshell_back_dead" offsetX="6" offsetY="10" f="64FD" ic="FFFFFFFF" width="191" height="185" img="ne_pearlshell_back_dead.png" left="-53" right="-31" top="-36" bottom="-2" />
+</brush>

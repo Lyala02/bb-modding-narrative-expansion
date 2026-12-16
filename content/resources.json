@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "traits": {
+    "grave_quiet": {
+      "id": "trait.ne_grave_quiet",
+      "script": "scripts/skills/traits/ne_grave_quiet_trait"
+    },
+    "unburdened": {
+      "id": "trait.ne_unburdened",
+      "script": "scripts/skills/traits/ne_unburdened_trait"
+    },
+    "bladebound": {
+      "id": "trait.ne_bladebound",
+      "script": "scripts/skills/traits/ne_bladebound_trait"
+    },
+    "oathscarred": {
+      "id": "trait.ne_oathscarred",
+      "script": "scripts/skills/traits/ne_oathscarred_trait"
+    },
+    "ruthless": {
+      "id": "trait.ne_stage1_ruthless",
+      "script": "scripts/skills/traits/ne_stage1_ruthless_trait"
+    }
+  },
+  "backgrounds": {
+    "siege_sapper": {
+      "id": "background.ne_siege_sapper",
+      "script": "scripts/skills/backgrounds/ne_siege_sapper_background"
+    },
+    "disgraced_bailiff": {
+      "id": "background.ne_disgraced_bailiff",
+      "script": "scripts/skills/backgrounds/ne_disgraced_bailiff_background"
+    },
+    "broken_banner_veteran": {
+      "id": "background.ne_broken_banner_veteran",
+      "script": "scripts/skills/backgrounds/ne_broken_banner_veteran_background"
+    },
+    "last_watchman": {
+      "id": "background.ne_last_watchman",
+      "script": "scripts/skills/backgrounds/ne_last_watchman_background"
+    },
+    "roadside_stranger": {
+      "id": "background.ne_stage1_roadside_stranger",
+      "script": "scripts/skills/backgrounds/ne_stage1_roadside_stranger_background"
+    },
+    "corpse_carter": {
+      "id": "background.ne_corpse_carter",
+      "script": "scripts/skills/backgrounds/ne_corpse_carter_background"
+    },
+    "tollboat_hand": {
+      "id": "background.ne_tollboat_hand",
+      "script": "scripts/skills/backgrounds/ne_tollboat_hand_background"
+    },
+    "disbanded_levy": {
+      "id": "background.ne_disbanded_levy",
+      "script": "scripts/skills/backgrounds/ne_disbanded_levy_background"
+    },
+    "company_cantor": {
+      "id": "background.ne_company_cantor",
+      "script": "scripts/skills/backgrounds/ne_company_cantor_background"
+    },
+    "caravan_ropewalker": {
+      "id": "background.ne_caravan_ropewalker",
+      "script": "scripts/skills/backgrounds/ne_caravan_ropewalker_background"
+    },
+    "ninth": {
+      "id": "background.ne_ninth",
+      "script": "scripts/skills/backgrounds/ne_ninth_background"
+    },
+    "uncounted": {
+      "id": "background.ne_uncounted",
+      "script": "scripts/skills/backgrounds/ne_uncounted_background"
+    }
+  },
+  "items": {
+    "road_warden_sword": {
+      "script": "scripts/items/weapons/ne_road_warden_sword"
+    },
+    "tollkeeper_coat": {
+      "script": "scripts/items/armor/ne_tollkeeper_coat"
+    },
+    "ashen_oath": {
+      "script": "scripts/items/weapons/ne_ashen_oath"
+    },
+    "last_due": {
+      "script": "scripts/items/weapons/ne_last_due"
+    },
+    "blacksmiths_hammer": {
+      "script": "scripts/items/weapons/ne_blacksmiths_hammer"
+    },
+    "coffin_knife": {
+      "script": "scripts/items/weapons/ne_coffin_knife"
+    },
+    "shortsword": {
+      "script": "scripts/items/weapons/shortsword"
+    }
+  },
+  "origins": {
+    "manhunters": {
+      "id": "scenario.manhunters",
+      "script": "scripts/scenarios/world/manhunters_scenario"
+    }
+  }
+}

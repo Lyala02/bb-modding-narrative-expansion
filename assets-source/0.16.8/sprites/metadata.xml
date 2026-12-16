@@ -1,0 +1,4 @@
+<brush name="gfx/ne_0168.png" version="17">
+  <sprite offsetY="35" ic="FFFFFFFF" width="104" height="142" left="5" top="-68" right="56" bottom="2" id="ne_blacksmiths_hammer_armament" img="ne_blacksmiths_hammer_armament.png" />
+  <sprite offsetY="35" ic="FFFFFFFF" width="130" height="142" left="-2" top="-53" right="44" bottom="-1" id="ne_coffin_knife_armament" img="ne_coffin_knife_armament.png" />
+</brush>

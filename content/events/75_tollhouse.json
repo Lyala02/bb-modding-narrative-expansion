@@ -1,0 +1,89 @@
+{
+  "schema_version": 2,
+  "id": "event.ne_road_tollhouse",
+  "state_prefix": "NE076.tollhouse",
+  "title": "The Seamstress at the Tollhouse",
+  "image": "gfx/ui/events/ne_road_tollhouse.png",
+  "weight": 2,
+  "text": "An old woman sits in the roofless tollhouse, sewing mail through a leather coat. There is no table, only a board laid across her knees. Each stitch draws a length of dark thread from a spool you cannot see.\n\nWhen %brother% passes, she says his order is finished. He says he has never seen her. She looks up, studies his face, and replies that he was younger when he placed it.\n\nThe coat is a practical thing: sound mail under worn leather, careful seams, a little more protection than an ordinary mail shirt without an extra burden of weight. She asks two hundred crowns. %witness% leans closer to see where the thread is coming from and asks to examine her hands. The old woman says that if he is buying hands, he has come to the wrong place.\n\nThere is a bowl beside her with a crust so dry it looks carved. Your men wait for you to decide whether this is a purchase, a kindness, or a story best left unfinished.",
+  "schedule": {
+    "key": "tollhouse"
+  },
+  "setting": {
+    "terrain": "road"
+  },
+  "actors": [
+    {
+      "id": "brother",
+      "profile": "brother"
+    },
+    {
+      "id": "witness",
+      "profile": "brother"
+    }
+  ],
+  "choices": [
+    {
+      "id": "Buy",
+      "label": "Two hundred crowns. We will take the coat.",
+      "text": "She bites the last thread and passes the coat to %brother%. It is warm from her knees. The stitching holds when he tests it; so does the mail beneath. The company receives the Tollkeeper's Coat, with 143 protection and the ordinary mail shirt's fatigue cost.\n\nThe woman puts the money in her sleeve. When asked where she will go now, she says there is another order to finish. You leave before she finds its owner among your men.",
+      "requires": {
+        "crowns": 200
+      },
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "crowns",
+          "amount": -200
+        },
+        {
+          "type": "AddItem",
+          "actor": "coat",
+          "item": "tollkeeper_coat"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "brother",
+          "key": "coat",
+          "memory": "Was recognised by a seamstress he did not remember. The captain bought the mail-lined coat she said he had ordered.",
+          "item": "armor.body.ne_tollkeeper_coat"
+        }
+      ]
+    },
+    {
+      "id": "Food",
+      "label": "Eight provisions. Keep the coat, and have a proper meal.",
+      "text": "The woman accepts the food after inspecting it as carefully as you inspected the coat. %brother% begins asking about the order again. She tells him to eat his own supper while it is still his.\n\nYou leave the garment with her. %witness% looks back at the empty bowl, now set beside a full one, and seems content with the exchange.",
+      "requires": {
+        "food": 8
+      },
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "food",
+          "amount": -8
+        },
+        {
+          "type": "Mood",
+          "actor": "witness",
+          "amount": 0.3,
+          "reason": "Gave food to the seamstress at the ruined tollhouse"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "brother",
+          "key": "refused_coat",
+          "memory": "Met a seamstress who claimed to remember his old order. The company gave her food and left the unexplained coat behind."
+        }
+      ]
+    },
+    {
+      "id": "Leave",
+      "label": "We have placed no order. Good day.",
+      "text": "She resumes stitching as though the coat has not yet been finished. %brother% starts to object, then decides he has spent enough of the day proving a stranger wrong.\n\nThe thread rasps through leather as you pass. At the road, %witness% finds a loose thread on his own sleeve. He winds it around a finger, then breaks it with his teeth."
+    }
+  ],
+  "template": "road_adventure"
+}

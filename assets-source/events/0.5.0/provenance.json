@@ -1,0 +1,59 @@
+{
+  "kind": "candidate-art-provenance",
+  "version": "0.5.0",
+  "created": "2026-10-07",
+  "generation_method": "built-in image_gen",
+  "approval_state": "pending human review",
+  "native_acceptance": "pending",
+  "cache_exception": "User authorized built-in image output cache; outputs copied into owning repository before consumption.",
+  "references": "Five official native game event paintings were inspected: event_16,event_05,event_33,event_143,event_105. Generations use16/05/33 as style references only; no native image is distributed as a new master.",
+  "normalization": "Mechanical full-canvas Lanczos downsampling of opaque generated square originals to210x2108-bit RGBA PNG. Exact generated RGB8 masters preserved byte-for-byte in masters/. No artwork painted or composited programmatically.",
+  "review": "review-sheet-native.png shows all9assets at210px native size. Inspected distinct subject, no readable text, rough muted-earth brushwork, hand anatomy, correct ordinary basin reflection and choices not pre-decided. Portrait faces remain outside paintings.",
+  "scenes": [
+    {
+      "id": "ne_stranger",
+      "master": "masters/ne_stranger.png",
+      "runtime": "mod/gfx/ui/events/ne_stranger.png"
+    },
+    {
+      "id": "ne_ferryman",
+      "master": "masters/ne_ferryman.png",
+      "runtime": "mod/gfx/ui/events/ne_ferryman.png"
+    },
+    {
+      "id": "ne_applause",
+      "master": "masters/ne_applause.png",
+      "runtime": "mod/gfx/ui/events/ne_applause.png"
+    },
+    {
+      "id": "ne_hundred_fires",
+      "master": "masters/ne_hundred_fires.png",
+      "runtime": "mod/gfx/ui/events/ne_hundred_fires.png"
+    },
+    {
+      "id": "ne_stitch_left_open",
+      "master": "masters/ne_stitch_left_open.png",
+      "runtime": "mod/gfx/ui/events/ne_stitch_left_open.png"
+    },
+    {
+      "id": "ne_count_the_packs",
+      "master": "masters/ne_count_the_packs.png",
+      "runtime": "mod/gfx/ui/events/ne_count_the_packs.png"
+    },
+    {
+      "id": "ne_name_behind_the_boast",
+      "master": "masters/ne_name_behind_the_boast.png",
+      "runtime": "mod/gfx/ui/events/ne_name_behind_the_boast.png"
+    },
+    {
+      "id": "ne_dry_blanket",
+      "master": "masters/ne_dry_blanket.png",
+      "runtime": "mod/gfx/ui/events/ne_dry_blanket.png"
+    },
+    {
+      "id": "ne_water_in_the_basin",
+      "master": "masters/ne_water_in_the_basin.png",
+      "runtime": "mod/gfx/ui/events/ne_water_in_the_basin.png"
+    }
+  ]
+}

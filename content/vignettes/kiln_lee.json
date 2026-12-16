@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_kiln_lee",
+  "title": "The Lee of the Kiln",
+  "image": "gfx/ui/events/ne_road_kiln.png",
+  "rarity": "uncommon",
+  "family": "terrain_shelter",
+  "tags": [
+    "mountains",
+    "camp",
+    "craft"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 14,
+    "minimum_roster": 2,
+    "terrain": "mountains",
+    "time": "day",
+    "location": "wilderness"
+  },
+  "participants": [
+    {
+      "id": "miner",
+      "query": "any",
+      "backgrounds": [
+        "background.miner"
+      ]
+    },
+    {
+      "id": "mason",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "kiln_lee_opening",
+    "kiln_lee_decision"
+  ],
+  "choices": [
+    {
+      "id": "path",
+      "label": "Rest clear of the kiln for now.",
+      "text": "{miner} lays his blanket on the colder ground and wraps the spare end around his legs. {mason} sits beside him with his back to the wind.\n\nNeither looks particularly comfortable. When {miner} reaches for his cup, {mason} offers to put it on the warm bricks. He refuses and keeps it between his hands.",
+      "effects": []
+    },
+    {
+      "id": "wait",
+      "label": "Let it cool. Take the sheltered spot afterward.",
+      "text": "{mason} sprinkles water on the stones and watches it dry. {miner} waits until it no longer vanishes at once, then tests the ground himself.\n\nHe lays out the blanket a good distance from the wall. When {mason} starts to warn him again, he pulls it back another hand's breadth without being asked.",
+      "effects": []
+    }
+  ],
+  "template": "kiln_lee",
+  "tone": "mundane",
+  "length": "short",
+  "review": {
+    "brief": "A brief halt beside stored kiln heat replaces a falsely delivered overnight sleep. The heat hazard differs from the old collapsed-kiln shelter scene; only the miner needs an occupational guard.",
+    "status": "sampled",
+    "reviewer": "Codex editorial revision; independent root review pending",
+    "notes": "Complete prompt and both outcomes rewritten from the implementation candidate. Native acceptance and human taste remain unclaimed."
+  }
+}

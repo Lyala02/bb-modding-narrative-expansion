@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_third_witness_enter",
+  "title": "House of the Third Witness",
+  "art": {
+    "approach": "gfx/ui/events/ne_mirror_approach.png",
+    "battle": "gfx/ui/events/ne_mirror_battle.png",
+    "victory": "gfx/ui/events/ne_mirror_victory.png",
+    "defeat": "gfx/ui/events/ne_mirror_defeat.png"
+  },
+  "screens": {
+    "Blocked": {
+      "text": "The roof has gone, but two walls remain polished beneath the dust. Footsteps travel farther through the court than they ought to.\n\nYou look at the men and the road behind you. This is a place to enter with a free company assembled for its own business. The company is not ready to do that today.",
+      "art": "approach",
+      "options": [
+        {
+          "id": "Leave",
+          "label": "Leave the court."
+        }
+      ]
+    },
+    "Approach": {
+      "text": "A broken wall encloses a court of dark stone. The roof has fallen outward, leaving two polished faces standing to the north and east. There are no offerings. The channels at their feet might have carried rainwater, blood or oil.\n\nOne brother wipes a plate with his sleeve. The company appears in it, bent slightly by the old surface. Another man raises his hand toward the eastern wall and finds his likeness already lowering its own.\n\nA third frame stands between the others. It is smaller, intact and turned away. A closed helm rests on a bench in front of it. You cannot see who is sitting behind it.\n\nYour men begin to arrange themselves without an order. The northern likenesses do the same. So do the eastern ones.",
+      "art": "approach",
+      "options": [
+        {
+          "id": "Prepare",
+          "label": "Set the line. We are going in."
+        },
+        {
+          "id": "Leave",
+          "label": "Leave it standing."
+        }
+      ]
+    },
+    "Confirm": {
+      "text": "In the northern wall stand your men. In the eastern wall stand your men again. Every ordinary buckle, repaired strap and notch in a shield is there. Neither force looks toward the other. Both watch the living company.\n\nThe plates are opening. Beyond them you can see enough space for a company to advance from each side.\n\nThese are two forces together, not one after the other. If your men die here, you have no reason to expect the walls to give them back.",
+      "art": "battle",
+      "options": [
+        {
+          "id": "Fight",
+          "label": "Hold together. Forward."
+        },
+        {
+          "id": "Back",
+          "label": "Outside. Now."
+        }
+      ]
+    },
+    "Victory": {
+      "text": "The last likeness drops its weapon. Before the iron reaches the ground there is a dark streak on the stone. The northern wall returns the surviving company's reflection. The eastern wall gives back an empty room.\n\nYou count your men.\n\nBehind the third frame a man is sitting on a low bench. He wears an old cloth coat and has the pale wrists of someone long kept from the sun. He says his name is Konrad. He was hired to keep count.\n\nYou ask by whom. He looks toward the walls and says the pay was not worth the work.\n\nHe stands after you have already turned to leave, yet reaches the gate beside you. On the bench is the closed helm you saw before the fight. Its face is cut by one narrow slit. The metal beneath the dust is sound.\n\nKonrad asks whether there is work outside. He does not ask which company has won.",
+      "art": "victory",
+      "options": [
+        {
+          "id": "Hire",
+          "label": "There is room at our fire. Come out."
+        },
+        {
+          "id": "HelmOnly",
+          "label": "Take the helm. Leave the stranger."
+        },
+        {
+          "id": "Later",
+          "label": "Wait outside. We need to make room."
+        }
+      ]
+    },
+    "Joined": {
+      "text": "He says he has no money for a weapon. A brother tells him the company has never been short of work for men who arrive empty-handed.\n\nKonrad carries the helm out rather than putting it on. He answers the roll the first time. Later, when you count the places by the fire, he waits until you have finished before sitting down.",
+      "art": "victory",
+      "options": [
+        {
+          "id": "Close",
+          "label": "Count the company. Move on."
+        }
+      ],
+      "pending_helm_text": "He says he has no money for a weapon. A brother tells him the company has never been short of work for men who arrive empty-handed.\n\nKonrad leaves the helm on the bench until there is space to carry it. He answers the roll the first time. Later, when you count the places by the fire, he waits until you have finished before sitting down."
+    },
+    "Declined": {
+      "text": "Konrad accepts the answer without bargaining. You ask where he will go. He says he will wait until someone needs a count kept.\n\nOne of your men takes the helm. At the gate he turns it over to make certain it is empty. Nobody offers to carry it for him.",
+      "art": "victory",
+      "options": [
+        {
+          "id": "Close",
+          "label": "Leave the house."
+        }
+      ],
+      "pending_helm_text": "Konrad accepts the answer without bargaining. You ask where he will go. He says he will wait until someone needs a count kept.\n\nThere is no room for the helm in the packs. It remains on the bench until you return with space to carry it."
+    },
+    "Pending": {
+      "text": "You bring the men into the daylight and begin the ordinary business of counting wounds, bandages and space in the packs. What you have not claimed remains at the cleared house. Neither wall offers another company.",
+      "art": "approach",
+      "options": [
+        {
+          "id": "Close",
+          "label": "Make room outside."
+        }
+      ]
+    },
+    "Rewards": {
+      "text": "The court is quiet. The northern wall reflects the men at the gate; the eastern one shows no company. You check the bench behind the third frame for what you left here.",
+      "art": "approach",
+      "options": [
+        {
+          "id": "Hire",
+          "label": "There is room at our fire. Come out."
+        },
+        {
+          "id": "HelmOnly",
+          "label": "Take the helm. Leave the stranger."
+        },
+        {
+          "id": "ClaimHelm",
+          "label": "Take the waiting helm."
+        },
+        {
+          "id": "Later",
+          "label": "Return outside."
+        }
+      ]
+    },
+    "Claimed": {
+      "text": "The empty bench is only a bench now. You take what is still yours to take and bring it into the daylight.",
+      "art": "victory",
+      "options": [
+        {
+          "id": "Close",
+          "label": "Leave the house."
+        }
+      ]
+    },
+    "Defeat": {
+      "text": "You find the road by following the men who can still walk without help. Behind you the two walls catch the light. You cannot tell whether anyone is watching from them.\n\nThe company stops where the ground hides the court. Names are called. The wounded answer when they can.\n\nSomeone asks whether the likenesses will follow. You wait long enough to discover that they have not. This is the only mercy the place offers you, and nobody mistakes it for a gift.",
+      "art": "defeat",
+      "options": [
+        {
+          "id": "Leave",
+          "label": "Keep walking."
+        }
+      ]
+    },
+    "Exhausted": {
+      "text": "The house stands empty. Dust lies across the bench, and the polished walls offer only an ordinary reflection. There is nothing more to claim here.",
+      "art": "approach",
+      "options": [
+        {
+          "id": "Leave",
+          "label": "Leave the house."
+        }
+      ]
+    }
+  }
+}

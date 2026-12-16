@@ -1,0 +1,312 @@
+{
+  "version": "0.12.0",
+  "kind": "pending-review",
+  "tool": "built-in image_gen",
+  "prompts_sha256": "33e4b030c82b22368223687381d84a8ea55a21c00ff7c4c4dd990051cdd34417",
+  "assets": [
+    {
+      "master": "assets-source/0.12.0/masters/item_mournmail.png",
+      "master_sha256": "8c5e032fe2cfd0424febb6fef90cbdb4d1549edf2bb473fab7a46578e10d03f0",
+      "file": "mod/gfx/ui/items/armor/ne_mournmail.png",
+      "sha256": "04cbf11579edb66882d12e8340a8bd3ea7feaeeeb534b2c9973e7ba9bc9ba383",
+      "size": [
+        70,
+        140
+      ]
+    },
+    {
+      "master": "assets-source/0.12.0/masters/item_mournmail.png",
+      "master_sha256": "8c5e032fe2cfd0424febb6fef90cbdb4d1549edf2bb473fab7a46578e10d03f0",
+      "file": "mod/gfx/ui/items/armor/ne_mournmail_70x70.png",
+      "sha256": "84dfb9e88cc6ada4c21cc16d8d48d6933f694a859a0bb81d6e1e6e60bb825ebe",
+      "size": [
+        70,
+        70
+      ]
+    },
+    {
+      "master": "assets-source/0.12.0/masters/item_nine_notches.png",
+      "master_sha256": "4acab9411f69f61a6d5aeb0b91189d9bd9260a297be302f1f13a738f6146864f",
+      "file": "mod/gfx/ui/items/weapons/melee/ne_nine_notches.png",
+      "sha256": "97c5a6118f846957c5602e584ccb6efc1bda56ffc24a54259ed4ba419056feb4",
+      "size": [
+        70,
+        140
+      ]
+    },
+    {
+      "master": "assets-source/0.12.0/masters/item_nine_notches.png",
+      "master_sha256": "4acab9411f69f61a6d5aeb0b91189d9bd9260a297be302f1f13a738f6146864f",
+      "file": "mod/gfx/ui/items/weapons/melee/ne_nine_notches_70x70.png",
+      "sha256": "8bfe43f8386ad905222386e74096685d965210f7eeb3f5bb4a3e85e94067f6da",
+      "size": [
+        70,
+        70
+      ]
+    },
+    {
+      "master": "assets-source/0.12.0/masters/item_last_man_falchion.png",
+      "master_sha256": "c7c427ac05625bb04e4bf642920f57ac9bdb2d95e7c30f65443497652e08f28c",
+      "file": "mod/gfx/ui/items/weapons/melee/ne_last_man_falchion.png",
+      "sha256": "126adbf598725f7a3e59acdd01384c61c976399954892aa0672b08ac4bc258e7",
+      "size": [
+        70,
+        140
+      ]
+    },
+    {
+      "master": "assets-source/0.12.0/masters/item_last_man_falchion.png",
+      "master_sha256": "c7c427ac05625bb04e4bf642920f57ac9bdb2d95e7c30f65443497652e08f28c",
+      "file": "mod/gfx/ui/items/weapons/melee/ne_last_man_falchion_70x70.png",
+      "sha256": "de6f001ada0f2065896b9636cd75fcaad65340df9a79adb8c8b570b6ac2a44f5",
+      "size": [
+        70,
+        70
+      ]
+    },
+    {
+      "master": "assets-source/0.12.0/masters/item_pilgrims_coat.png",
+      "master_sha256": "b29393ea6dddb83af56e2eedf98d2efe295d38a3d8fe1b2909dfd8d2bc0778ff",
+      "file": "mod/gfx/ui/items/armor/ne_pilgrims_coat.png",
+      "sha256": "bc3a3d42cc7492ed22cc0539c4f70ec9b65dfeb2882e8b0cfcaab9611ad228a7",
+      "size": [
+        70,
+        140
+      ]
+    },
+    {
+      "master": "assets-source/0.12.0/masters/item_pilgrims_coat.png",
+      "master_sha256": "b29393ea6dddb83af56e2eedf98d2efe295d38a3d8fe1b2909dfd8d2bc0778ff",
+      "file": "mod/gfx/ui/items/armor/ne_pilgrims_coat_70x70.png",
+      "sha256": "a90c1e162337bbf2b291efff797c96799902efdb33c5f819ff87aca3e25da305",
+      "size": [
+        70,
+        70
+      ]
+    },
+    {
+      "master": "assets-source/0.12.0/masters/item_bridgekeeper_spear.png",
+      "master_sha256": "2bbaee8109f2cbd57ac9b0e25fe8ae2322b3d6c630a43a786944187c38d95f5a",
+      "file": "mod/gfx/ui/items/weapons/melee/ne_bridgekeeper_spear.png",
+      "sha256": "cff623bfc1dc155280611bcdd612f2a222b271e46158616d4ee383be9d92aa0d",
+      "size": [
+        70,
+        140
+      ]
+    },
+    {
+      "master": "assets-source/0.12.0/masters/item_bridgekeeper_spear.png",
+      "master_sha256": "2bbaee8109f2cbd57ac9b0e25fe8ae2322b3d6c630a43a786944187c38d95f5a",
+      "file": "mod/gfx/ui/items/weapons/melee/ne_bridgekeeper_spear_70x70.png",
+      "sha256": "f940875ca5fbc66852e20b6bfcc803c3b82c3d0180542fd6a64c5fd4551dcca8",
+      "size": [
+        70,
+        70
+      ]
+    },
+    {
+      "master": "assets-source/0.12.0/masters/item_ashglass_crossbow.png",
+      "master_sha256": "62771b5e835cab9c952363a7045c417e1d76e026bdd8897ec50e3ee3f354c328",
+      "file": "mod/gfx/ui/items/weapons/ranged/ne_ashglass_crossbow.png",
+      "sha256": "a62fbc0f600b2777e450bdbe3da5f30dd4f53d7421131ea7d22803944cdb5e9a",
+      "size": [
+        70,
+        140
+      ]
+    },
+    {
+      "master": "assets-source/0.12.0/masters/item_ashglass_crossbow.png",
+      "master_sha256": "62771b5e835cab9c952363a7045c417e1d76e026bdd8897ec50e3ee3f354c328",
+      "file": "mod/gfx/ui/items/weapons/ranged/ne_ashglass_crossbow_70x70.png",
+      "sha256": "19b52664acd02d413c253f3f744110258096f649d88eb4c0a797d373ee68689c",
+      "size": [
+        70,
+        70
+      ]
+    },
+    {
+      "master": "assets-source/0.12.0/masters/item_hollow_kings_buckler.png",
+      "master_sha256": "d19721897643468ec93a550ddb330149de83c3c77be900954f8b98cb4342f390",
+      "file": "mod/gfx/ui/items/shields/ne_hollow_kings_buckler.png",
+      "sha256": "56cd8d084c12944584049f835c7d1d3777fa776b6b34a2ee376011b782b0811b",
+      "size": [
+        70,
+        140
+      ]
+    },
+    {
+      "master": "assets-source/0.12.0/masters/item_hollow_kings_buckler.png",
+      "master_sha256": "d19721897643468ec93a550ddb330149de83c3c77be900954f8b98cb4342f390",
+      "file": "mod/gfx/ui/items/shields/ne_hollow_kings_buckler_70x70.png",
+      "sha256": "7a742e458df6b0c7db7b1428ae8295df22a690330b9064d85320b936702b1ae1",
+      "size": [
+        70,
+        70
+      ]
+    },
+    {
+      "master": "assets-source/0.12.0/masters/item_late_bell.png",
+      "master_sha256": "fc30af5fa7699c25347cad4ca99864c399d0acf436a72843944c663d086ec620",
+      "file": "mod/gfx/ui/items/weapons/melee/ne_late_bell.png",
+      "sha256": "d7c22e6724cfc369901a4d1cc53b184ea65d2befa7bbf194633a23d62af8f3a8",
+      "size": [
+        70,
+        140
+      ]
+    },
+    {
+      "master": "assets-source/0.12.0/masters/item_late_bell.png",
+      "master_sha256": "fc30af5fa7699c25347cad4ca99864c399d0acf436a72843944c663d086ec620",
+      "file": "mod/gfx/ui/items/weapons/melee/ne_late_bell_70x70.png",
+      "sha256": "a9827b919856ded5d98f2087f73f5a87a54eb761da75eea12740a7bf17f178c1",
+      "size": [
+        70,
+        70
+      ]
+    },
+    {
+      "master": "assets-source/0.12.0/masters/item_watchmans_token.png",
+      "master_sha256": "cb54abbf4fff30014c778fd686c9f7b93d32852712fd24dc2b69888e54a49c82",
+      "file": "mod/gfx/ui/items/accessory/ne_watchmans_token.png",
+      "sha256": "8ad7834da5b5cf5aa402ea51e55fd3f251a0fb68f7382356ffd75e92a42b674f",
+      "size": [
+        70,
+        70
+      ]
+    },
+    {
+      "master": "assets-source/0.12.0/masters/item_watchmans_token.png",
+      "master_sha256": "cb54abbf4fff30014c778fd686c9f7b93d32852712fd24dc2b69888e54a49c82",
+      "file": "mod/gfx/ui/items/accessory/ne_watchmans_token_70x70.png",
+      "sha256": "8ad7834da5b5cf5aa402ea51e55fd3f251a0fb68f7382356ffd75e92a42b674f",
+      "size": [
+        70,
+        70
+      ]
+    },
+    {
+      "master": "assets-source/0.12.0/masters/item_saints_rib.png",
+      "master_sha256": "af43204a0daadb2673a9c7e0ab31f8225dcbb97c3c9c77adc6e9f6d946388b8e",
+      "file": "mod/gfx/ui/items/accessory/ne_saints_rib.png",
+      "sha256": "fb241b05499669128a036f54b6f3da097fc2f11f2545bd8c28149cecc759886d",
+      "size": [
+        70,
+        70
+      ]
+    },
+    {
+      "master": "assets-source/0.12.0/masters/item_saints_rib.png",
+      "master_sha256": "af43204a0daadb2673a9c7e0ab31f8225dcbb97c3c9c77adc6e9f6d946388b8e",
+      "file": "mod/gfx/ui/items/accessory/ne_saints_rib_70x70.png",
+      "sha256": "fb241b05499669128a036f54b6f3da097fc2f11f2545bd8c28149cecc759886d",
+      "size": [
+        70,
+        70
+      ]
+    },
+    {
+      "master": "assets-source/0.12.0/masters/ne_artifact_mournmail.png",
+      "master_sha256": "a6fc58c3140590d029744eb67046a5391e8d18b5b17dbf7b296cfb4e77593ded",
+      "file": "mod/gfx/ui/events/ne_artifact_mournmail.png",
+      "sha256": "5ec277a4652bb5af3814a40ea63c68a04cc1b7fd156647e8ed0ffe531f99db56",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.12.0/masters/ne_artifact_nine_notches.png",
+      "master_sha256": "516099d160bc08f44a4c98d9e52fdeb88c0cb5c4a6df70e95afb998432bdf73f",
+      "file": "mod/gfx/ui/events/ne_artifact_nine_notches.png",
+      "sha256": "562df6d7e8ac83d4029a0abf776cd1ee30bb71e4f70ef87e6679efc9604bced7",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.12.0/masters/ne_artifact_last_man_falchion.png",
+      "master_sha256": "ff276beff386c1e9800111f03317c6708440b27f61e74c9183b82f7b6679071e",
+      "file": "mod/gfx/ui/events/ne_artifact_last_man_falchion.png",
+      "sha256": "a75af3c28114b1ecb303d5d7cc9f6eb9d26680ae7b19fa6e3a7604b6e16572d7",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.12.0/masters/ne_artifact_pilgrims_coat.png",
+      "master_sha256": "a1a0fa73fb557b0b47b4f486e7b830ac32b016e3d86a0ad656a047ab3371d2ed",
+      "file": "mod/gfx/ui/events/ne_artifact_pilgrims_coat.png",
+      "sha256": "8448e146ba47e155d5ddd119c2797881cfa983bbb71627b8bbe2ef40753abecc",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.12.0/masters/ne_artifact_bridgekeeper_spear.png",
+      "master_sha256": "288e8aef46263e3530fcd124169775980270367a23eb36497bdb47354028cd4b",
+      "file": "mod/gfx/ui/events/ne_artifact_bridgekeeper_spear.png",
+      "sha256": "5d3f984b6d03661d3111fdb1e28b7fed2f1dc227009335dd36d402263260a05f",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.12.0/masters/ne_artifact_ashglass_crossbow.png",
+      "master_sha256": "a6d7d7dae66047cf8d95a9f908723489f62aad2cb14e3b7b1d69ccbd0abcdfa2",
+      "file": "mod/gfx/ui/events/ne_artifact_ashglass_crossbow.png",
+      "sha256": "ce4f2195ed3fd76c1917b756c09322d3e5f9b1e5c31b9bbe1202ddd9b37081ed",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.12.0/masters/ne_artifact_hollow_kings_buckler.png",
+      "master_sha256": "d3a5e76ba9b34547f816b15cb999192625b1d1fb47fcc87dec75c039b907c44b",
+      "file": "mod/gfx/ui/events/ne_artifact_hollow_kings_buckler.png",
+      "sha256": "1efec89ffd108ec6d8f913975f03657d78e96a4409d3bf4b1fa835b35144531d",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.12.0/masters/ne_artifact_late_bell.png",
+      "master_sha256": "285971dcafc89eff7409f8a3544560bc42505b3bf080db3406094b314f09b260",
+      "file": "mod/gfx/ui/events/ne_artifact_late_bell.png",
+      "sha256": "6fec35fee4dbb8a69478788e00e109816a4a7d96f3f5e0df16100c602341f03b",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.12.0/masters/ne_artifact_watchmans_token.png",
+      "master_sha256": "24a36829d279ba5dd056690d23a62e5f6bda12dbed7e0c9095396eb9567a04a5",
+      "file": "mod/gfx/ui/events/ne_artifact_watchmans_token.png",
+      "sha256": "6bb8f11690516cd88fc5c225221166fb37348335172a236bcf54e4cf840ceb69",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.12.0/masters/ne_artifact_saints_rib_v2.png",
+      "master_sha256": "4061c2a4524f04ac4d75819695db465365c3b8dc5190f80a4c4eb29e94fcac5a",
+      "file": "mod/gfx/ui/events/ne_artifact_saints_rib.png",
+      "sha256": "a1e46a04867819e51cd44ab93b710a24f80700774617891b5d3434f9ccdb80ac",
+      "size": [
+        210,
+        210
+      ]
+    }
+  ],
+  "packed": {
+    "sources": {},
+    "outputs": {}
+  }
+}

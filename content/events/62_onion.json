@@ -1,0 +1,97 @@
+{
+  "schema_version": 2,
+  "id": "event.ne_road_onion",
+  "state_prefix": "NE076.onion",
+  "title": "The Last Onion",
+  "image": "gfx/ui/events/ne_road_onion.png",
+  "weight": 5,
+  "text": "%first% holds an onion between finger and thumb as though examining a pearl. It is apparently the last one. A man claims he was promised it with his meat. Another claims he paid for it. A third has produced a knife before the matter has even been put to you.\n\nThe pot is mostly grain and water. The onion will not change that, but the smell has made the men remember meals served at tables rather than eaten standing beside a cart. %second% suggests that your own bowl should receive the best of it. He says this while studying the knife, leaving you uncertain whether he is being loyal or practical.\n\nOne onion is a small thing. You have led enough hungry men to know that this does not make it an unimportant thing.",
+  "schedule": {
+    "key": "onion",
+    "cooldown_days": 25
+  },
+  "setting": {
+    "resources": {
+      "food": 8
+    }
+  },
+  "actors": [
+    {
+      "id": "wounded",
+      "profile": "wounded",
+      "optional": true
+    },
+    {
+      "id": "first",
+      "profile": "brother"
+    },
+    {
+      "id": "second",
+      "profile": "brother"
+    }
+  ],
+  "choices": [
+    {
+      "id": "Pot",
+      "label": "Use eight provisions. Chop the onion into the common pot.",
+      "text": "The knife changes hands several times before you assign one man to the work. He cuts the onion so finely that its owners can no longer identify their shares. More food goes into the pot. For once, seconds mean another helping rather than the length of time a portion lasts.\n\nThe men eat slowly. Somebody says the broth reminds him of home; somebody else asks whether his home was also mostly water. The argument is friendly enough to leave alone.",
+      "requires": {
+        "food": 8
+      },
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "food",
+          "amount": -8
+        },
+        {
+          "type": "MoodAll",
+          "amount": 0.2,
+          "reason": "Shared a better supper from the common pot"
+        }
+      ]
+    },
+    {
+      "id": "Wounded",
+      "label": "Use four provisions for a good bowl for %wounded%.",
+      "text": "The onion goes into a small pot with the best of the ration. %wounded% begins a protest and abandons it when the bowl reaches his hands. The men nearest him pretend to inspect the fire while he eats.\n\n%first% says a wound is an expensive way to earn a good supper. You agree. He returns to his own bowl without pressing the point. The knife is put away.",
+      "needs": [
+        "wounded"
+      ],
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "food",
+          "amount": -4
+        },
+        {
+          "type": "Mood",
+          "actor": "wounded",
+          "amount": 0.4,
+          "reason": "Received a proper supper while recovering from wounds"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "wounded",
+          "key": "supper",
+          "memory": "While recovering from wounds, received the best supper after the captain settled a small dispute over the company's food."
+        }
+      ]
+    },
+    {
+      "id": "Ration",
+      "label": "Store it. We have a longer road than we have food.",
+      "text": "The onion returns to the baggage under more careful guard than several valuable weapons. The men receive their ordinary bowls. %first% turns his spoon over and asks whether the smell can be rationed as well.\n\nYou let the remark pass. If tomorrow's meal is better, they will forget the onion. If it is worse, they will remember exactly whose decision preserved it.",
+      "effects": [
+        {
+          "type": "Mood",
+          "actor": "first",
+          "amount": -0.15,
+          "reason": "The captain kept the last onion in reserve"
+        }
+      ]
+    }
+  ],
+  "template": "road_company"
+}

@@ -1,0 +1,89 @@
+{
+  "schema_version": 2,
+  "id": "event.ne_road_dead_pay",
+  "state_prefix": "NE076.dead_pay",
+  "title": "No Pay for the Dead",
+  "image": "gfx/ui/events/ne_road_dead_pay.png",
+  "weight": 2,
+  "text": "The dead company lies around an extinguished fire. Their paymaster still holds his ledger open. There are no purses on the bodies, only a small locked coffer beneath the baggage and the practical remnants of men who expected to wake up.\n\n%brother% reads over %witness%'s shoulder. Among debts for boots and beer is a nickname he says nobody here should know. The amount beside it is a sum he remembers owing another man, in another place. He insists he has never served with these dead.\n\nThe ledger offers no explanation. A page at the back lists households and the wages to be sent to them. The names are ordinary. The dead have not made them less so.\n\nYou can bury the men and entrust a purse to a reliable carrier, take the money and useful scraps, or close the ledger and keep your own company moving.",
+  "schedule": {
+    "key": "dead_pay"
+  },
+  "setting": {},
+  "actors": [
+    {
+      "id": "brother",
+      "profile": "brother"
+    },
+    {
+      "id": "witness",
+      "profile": "writer"
+    }
+  ],
+  "choices": [
+    {
+      "id": "Bury",
+      "label": "Bury them. Ninety crowns for their households.",
+      "text": "The graves are shallow enough to finish before dark and deep enough to keep the scavengers waiting. You arrange ninety crowns for the listed households through a reliable carrier. %brother% checks the names himself.\n\nWhen the last body is covered, he shuts the ledger. Whatever coincidence brought him to its page, the work has given him a firmer answer to it. He gains two Resolve permanently. You leave no man sitting at the dead fire.",
+      "requires": {
+        "crowns": 90
+      },
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "crowns",
+          "amount": -90
+        },
+        {
+          "type": "Stat",
+          "actor": "brother",
+          "stat": "Bravery",
+          "amount": 2
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "brother",
+          "key": "burial",
+          "memory": "Found a familiar nickname in a dead company's ledger and helped bury its men. The captain sent money to their households; his Resolve grew by two."
+        }
+      ]
+    },
+    {
+      "id": "Loot",
+      "label": "Take the coffer. We have living men to pay.",
+      "text": "The coffer contains two hundred and twenty crowns. The useful scrap amounts to an ordinary shortsword which somebody maintained more carefully than his accounts. Both enter your baggage.\n\n%brother% tears out the page bearing the nickname and then thinks better of it, folding it back into the ledger. %witness% watches the graves you have not dug. Neither asks to share the discovery with the rest of the company.",
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "crowns",
+          "amount": 220
+        },
+        {
+          "type": "AddItem",
+          "actor": "salvage",
+          "item": "shortsword"
+        },
+        {
+          "type": "Mood",
+          "actor": "witness",
+          "amount": -0.2,
+          "reason": "Left a dead company unburied while taking its pay"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "brother",
+          "key": "looted",
+          "memory": "Found a familiar nickname in a dead company's ledger. The captain took its remaining pay and usable steel, leaving the bodies."
+        }
+      ]
+    },
+    {
+      "id": "Leave",
+      "label": "Close it. We will not make this our account.",
+      "text": "%witness% shuts the ledger and rests it on the paymaster's knee. The company leaves the fire as it found it.\n\nFor the rest of the march, %brother% speaks only when spoken to. Once he asks whether you remember a man with a particular nickname. You tell him there are too many men and too few names."
+    }
+  ],
+  "template": "road_adventure"
+}

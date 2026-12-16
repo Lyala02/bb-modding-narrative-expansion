@@ -1,0 +1,8 @@
+<brush name="gfx/ne_076.png" version="17">
+  <sprite id="ne_road_warden_armament" offsetY="35" ic="FFFFFFFF" width="104" height="142" img="ne_road_warden_armament.png" left="-1" right="45" top="-58" bottom="10" />
+  <sprite id="ne_tollkeeper_body" offsetY="35" ic="FFFFFFFF" width="104" height="142" img="ne_tollkeeper_body.png" left="-44" right="46" top="-52" bottom="10" />
+  <sprite id="ne_tollkeeper_body_damaged" offsetY="35" ic="FFFFFFFF" width="104" height="142" img="ne_tollkeeper_body_damaged.png" left="-44" right="46" top="-52" bottom="10" />
+  <sprite id="ne_tollkeeper_body_dead" offsetX="6" offsetY="10" f="64FE" ic="FFFFFFFF" width="131" height="125" img="ne_tollkeeper_body_dead.png" left="-56" right="58" />
+  <sprite id="ne_tollkeeper_body_dead_arrows" offsetX="6" offsetY="10" f="64FB" ic="FFFFFFFF" width="131" height="124" img="ne_tollkeeper_body_dead_arrows.png" left="-3" right="23" top="-1" bottom="45" />
+  <sprite id="ne_tollkeeper_body_dead_javelin" offsetX="6" offsetY="10" f="64FB" ic="FFFFFFFF" width="131" height="124" img="ne_tollkeeper_body_dead_javelin.png" left="-23" right="15" top="-35" bottom="59" />
+</brush>

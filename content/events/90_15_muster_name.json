@@ -1,0 +1,105 @@
+{
+  "schema_version": 2,
+  "template": "road_company",
+  "id": "event.ne_081_muster_name",
+  "state_prefix": "NE081.Scene.muster_name",
+  "title": "The Name at Muster",
+  "image": "gfx/ui/events/ne_081_muster_name.png",
+  "weight": 2,
+  "text": "%subject% comes to the roll before anyone calls him. He stands where the levy used to stand, a little apart from men whose places were certain. When you ask what he is waiting for, he says there was once a clerk who could count a hundred men and somehow miss him whenever pay was due.\n\nThere is food in the bowls and money in the chest. Neither quite answers the old expectation. %newcomer% asks whether he should stand beside the levy man. A few companions make room without being told. The roll still needs calling, and a name can be supplied in more than one voice.",
+  "schedule": {
+    "key": "muster_name",
+    "minimum_day": 20,
+    "maximum_occurrences": 1,
+    "cooldown_days": 40
+  },
+  "setting": {
+    "terrain": "any",
+    "time": "night",
+    "minimum_roster": 3
+  },
+  "actors": [
+    {
+      "id": "subject",
+      "profile": "brother",
+      "background": "disbanded_levy",
+      "minimum_service": 20
+    },
+    {
+      "id": "newcomer",
+      "profile": "newest"
+    }
+  ],
+  "choices": [
+    {
+      "id": "Call",
+      "label": "Have him call the roll.",
+      "text": "He starts too formally, then finds the rhythm of names he knows. The newest man answers with unnecessary volume and gets a laugh for it. This time no entry is omitted. %subject% folds the list as though it were a useful tool he has finally been trusted to hold.",
+      "effects": [
+        {
+          "type": "Mood",
+          "actor": "subject",
+          "amount": 0.3,
+          "reason": "Called a muster in which every man was counted"
+        },
+        {
+          "type": "Mood",
+          "actor": "newcomer",
+          "amount": 0.15,
+          "reason": "Answered the company muster called by the former levy man"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "subject",
+          "key": "remembered",
+          "memory": "Was trusted to call the company roll after remembering how his old levy clerk omitted him."
+        }
+      ]
+    },
+    {
+      "id": "Name",
+      "label": "Say his name yourself.",
+      "text": "You call it plainly. He answers at once, without the hesitation you have come to expect. There is no speech to follow. He takes his place among the others, and the roll continues.",
+      "effects": [
+        {
+          "type": "Mood",
+          "actor": "subject",
+          "amount": 0.35,
+          "reason": "Heard the captain count him plainly among the company"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "subject",
+          "key": "remembered",
+          "memory": "The captain called him by name at muster and put an old levy humiliation to rest."
+        }
+      ]
+    },
+    {
+      "id": "Numbers",
+      "label": "Numbers are enough. Let us get on with it.",
+      "text": "He answers with the others. Nothing in the count is wrong. Yet he remains apart a little longer than the rest, as though waiting to discover which figure was meant to include him.",
+      "effects": [
+        {
+          "type": "Mood",
+          "actor": "subject",
+          "amount": -0.2,
+          "reason": "Was told his name did not matter at muster"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "subject",
+          "key": "remembered",
+          "memory": "The captain dismissed his wish to hear his own name at company muster."
+        }
+      ]
+    }
+  ],
+  "when": "CompanyWhen",
+  "on_enter": "CompanyPrepare",
+  "on_choice": "CompanyChoice",
+  "on_preflight": "CompanyPreflight"
+}

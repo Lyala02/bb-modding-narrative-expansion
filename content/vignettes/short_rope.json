@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_short_rope",
+  "title": "The Short Rope",
+  "image": "gfx/ui/events/ne_road_mire.png",
+  "rarity": "common",
+  "family": "terrain_obstacle",
+  "tags": [
+    "marsh",
+    "wagon"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 9,
+    "minimum_roster": 2,
+    "terrain": "marsh",
+    "time": "day"
+  },
+  "participants": [
+    {
+      "id": "hauler",
+      "query": "any",
+      "backgrounds": [
+        "background.farmhand"
+      ]
+    },
+    {
+      "id": "driver",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "short_rope_opening",
+    "short_rope_decision"
+  ],
+  "choices": [
+    {
+      "id": "splice",
+      "label": "Use the tent line before pulling.",
+      "text": "{hauler} cuts off the damaged end and works the tent line into the sound rope. You hold the wheel while he tightens the splice.\n\nOn {driver}'s count, the team pulls. The wheel climbs out of the rut. {hauler} walks beside it until the wagon is clear, then tells {driver} which tent will be sharing a ridge line tonight.",
+      "effects": []
+    },
+    {
+      "id": "haul",
+      "label": "Pull on what we have.",
+      "text": "You take the rope with {hauler}. {driver} starts the animals on his count. The wheel rises; the rope parts as it rolls onto firm ground.\n\n{hauler} sits down hard in the mud. He raises the broken end, checks that you are still standing and begins to laugh.\n\nThe tent line is needed to replace the rope after all. {driver} uncoils it while {hauler} scrapes mud off his backside.",
+      "effects": []
+    }
+  ],
+  "template": "short_rope",
+  "tone": "tense",
+  "length": "short",
+  "review": {
+    "brief": "A damaged towing rope forces a choice between sacrificing a tent line safely or risking a hard pull. Captain supplies the extra hands; no unstated four-brother minimum is needed.",
+    "status": "sampled",
+    "reviewer": "Codex editorial revision; independent root review pending",
+    "notes": "Complete prompt and both outcomes rewritten from the implementation candidate. Native acceptance and human taste remain unclaimed."
+  }
+}

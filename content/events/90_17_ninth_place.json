@@ -1,0 +1,128 @@
+{
+  "schema_version": 2,
+  "template": "road_company",
+  "id": "event.ne_081_ninth_place",
+  "state_prefix": "NE081.Scene.ninth_place",
+  "title": "The Ninth Place",
+  "image": "gfx/ui/events/ne_081_ninth_place.png",
+  "weight": 2,
+  "text": "Someone has laid eight bowls beside %subject%. They are ordinary bowls from the baggage, worn smooth by men who still need them. No one admits to putting them there. No one has moved them away.\n\nThe Ninth sits with his own supper cooling in his hands. He looks from place to place as though measuring the distance between voices. The surviving company has learned that asking what he hears is not the same as wanting an answer. Tonight the empty places say enough.\n\nThere is room beside him for a living man to sit. The cook waits with the kettle, uncertain how many portions he is being asked to serve.",
+  "schedule": {
+    "key": "ninth_place",
+    "minimum_day": 100,
+    "maximum_occurrences": 1,
+    "cooldown_days": 40
+  },
+  "setting": {
+    "terrain": "any",
+    "time": "night",
+    "minimum_roster": 3
+  },
+  "actors": [
+    {
+      "id": "subject",
+      "profile": "brother",
+      "background": "ninth"
+    },
+    {
+      "id": "witness",
+      "profile": "brother",
+      "filter": "CourtSurvivor",
+      "optional": true
+    },
+    {
+      "id": "other",
+      "profile": "brother",
+      "filter": "CourtSurvivor",
+      "optional": true
+    }
+  ],
+  "choices": [
+    {
+      "id": "Leave",
+      "label": "Leave the places as they are.",
+      "text": "The meal goes on. Some of the men eat elsewhere, some remain. %subject% finishes his own bowl and sets it down among the empty ones. When the fire is low he gathers them without asking for help.",
+      "effects": [
+        {
+          "type": "Mood",
+          "actor": "subject",
+          "amount": 0.15,
+          "reason": "Was allowed a quiet supper with the empty places"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "subject",
+          "key": "remembered",
+          "memory": "Sat beside eight empty bowls after the Court; the captain let the places remain."
+        }
+      ]
+    },
+    {
+      "id": "Share",
+      "label": "Five provisions. Sit beside him and share an ordinary meal.",
+      "text": "You sit beside him and break the loaf between you. He passes a piece back without looking up. The cook serves the living, then sets the kettle down where either of you can reach it. When %subject% asks for salt, you pass that too.",
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "food",
+          "amount": -5
+        },
+        {
+          "type": "Mood",
+          "actor": "subject",
+          "amount": 0.25,
+          "reason": "Shared an ordinary meal after the Court"
+        },
+        {
+          "type": "Mood",
+          "actor": "witness",
+          "amount": 0.1,
+          "reason": "Shared a quiet meal with a fellow survivor of the Court",
+          "optional": true
+        },
+        {
+          "type": "Mood",
+          "actor": "other",
+          "amount": 0.1,
+          "reason": "Shared a quiet meal with a fellow survivor of the Court",
+          "optional": true
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "subject",
+          "key": "remembered",
+          "memory": "The captain sat beside him for a quiet meal among the eight empty places left by the Court."
+        }
+      ],
+      "requires": {
+        "food": 5
+      }
+    },
+    {
+      "id": "Clear",
+      "label": "Put the empty bowls away.",
+      "text": "The men obey too quickly. %subject% watches the places disappear, then eats what remains in his own bowl. Nobody asks whether he is satisfied.",
+      "effects": [
+        {
+          "type": "Mood",
+          "actor": "subject",
+          "amount": -0.25,
+          "reason": "Had the eight empty places cleared away"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "subject",
+          "key": "remembered",
+          "memory": "The captain ordered the eight empty supper places cleared away."
+        }
+      ]
+    }
+  ],
+  "when": "CompanyWhen",
+  "on_enter": "CompanyPrepare",
+  "on_choice": "CompanyChoice",
+  "on_preflight": "CompanyPreflight"
+}

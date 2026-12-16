@@ -1,0 +1,146 @@
+{
+  "ne_stranger": {
+    "master": {
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bit_depth": 8,
+      "sha256": "4f2731be7d9915c5ff31da5ab3a89f489b451726fd9e9627158cff4281b8d640"
+    },
+    "runtime": {
+      "width": 210,
+      "height": 210,
+      "mode": "RGBA",
+      "bit_depth": 8,
+      "sha256": "75ba2dba14037826196b983bdcdc1b96f32b61735b9cd8471e45ca45954be4ef"
+    }
+  },
+  "ne_ferryman": {
+    "master": {
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bit_depth": 8,
+      "sha256": "2fb14dd8ad4566a472eef8730a189d4f0b16542d2929a6a26ba08a7dbcfbb3e5"
+    },
+    "runtime": {
+      "width": 210,
+      "height": 210,
+      "mode": "RGBA",
+      "bit_depth": 8,
+      "sha256": "ff229854019956bf4690813f3aa7ebd6eb1b2dab8cc8deb31945ce754c2a8a86"
+    }
+  },
+  "ne_applause": {
+    "master": {
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bit_depth": 8,
+      "sha256": "0668f223214b149c0832706a404b12719dc08c532249f40463da73c63ce4e225"
+    },
+    "runtime": {
+      "width": 210,
+      "height": 210,
+      "mode": "RGBA",
+      "bit_depth": 8,
+      "sha256": "f84add54aff677892ef5b4f741fbb57e72bfb42a8339e1f7c1015e6bec993d69"
+    }
+  },
+  "ne_hundred_fires": {
+    "master": {
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bit_depth": 8,
+      "sha256": "67dd5f57115b0c1ba829ebec9dbf879bdb6b6cb44bdd2e226683bf868ab809fa"
+    },
+    "runtime": {
+      "width": 210,
+      "height": 210,
+      "mode": "RGBA",
+      "bit_depth": 8,
+      "sha256": "9cd508976e5fba0c086efaf6bbba4a7d530c0f300097e1967decb05e3aa68176"
+    }
+  },
+  "ne_stitch_left_open": {
+    "master": {
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bit_depth": 8,
+      "sha256": "c2ffa7f1b6cfaf5f47abfe52d657634b99c55ba01c283ca8e895960829c47960"
+    },
+    "runtime": {
+      "width": 210,
+      "height": 210,
+      "mode": "RGBA",
+      "bit_depth": 8,
+      "sha256": "7c51a0a97b75764bf264b7dad5a1269131e43c1ea689803eb1a9c4719f92a553"
+    }
+  },
+  "ne_count_the_packs": {
+    "master": {
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bit_depth": 8,
+      "sha256": "6969c9f6ef38d00c297b77de58d06b19545a898b18b76441de4e0134021a7680"
+    },
+    "runtime": {
+      "width": 210,
+      "height": 210,
+      "mode": "RGBA",
+      "bit_depth": 8,
+      "sha256": "cc39bc91482911e9c8e4d42212eba3c24184e2832f48102ed02b66a6eff073d2"
+    }
+  },
+  "ne_name_behind_the_boast": {
+    "master": {
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bit_depth": 8,
+      "sha256": "06d1c111d900761c22a43cfe67d476c3e1ee32174401270b02a5f055b8143cdf"
+    },
+    "runtime": {
+      "width": 210,
+      "height": 210,
+      "mode": "RGBA",
+      "bit_depth": 8,
+      "sha256": "edd3106ef8b49480957d116894e2a41405ae3d6e4a458432b760d6f89bc4fc42"
+    }
+  },
+  "ne_dry_blanket": {
+    "master": {
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bit_depth": 8,
+      "sha256": "009242fc5bf9943789f27730c71fd078992537218c96ccf25363bdb9a76f5efe"
+    },
+    "runtime": {
+      "width": 210,
+      "height": 210,
+      "mode": "RGBA",
+      "bit_depth": 8,
+      "sha256": "94358d88afe2782535cd9043b71104ec5f217f1c157cb78dd5f28fbdd13c1021"
+    }
+  },
+  "ne_water_in_the_basin": {
+    "master": {
+      "width": 1254,
+      "height": 1254,
+      "mode": "RGB",
+      "bit_depth": 8,
+      "sha256": "d66771a8f7cbbbb5e04ea57b5f96cd68844f3f64e5ed92da7561150f809c372d"
+    },
+    "runtime": {
+      "width": 210,
+      "height": 210,
+      "mode": "RGBA",
+      "bit_depth": 8,
+      "sha256": "a7f7857d5dac5c9e64a29628ff7d8cd65514c184ad6c97544b195126c9832f69"
+    }
+  }
+}

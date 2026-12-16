@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_withdrawal_orders",
+  "title": "The Word Along the File",
+  "image": "gfx/ui/events/ne_count_the_packs.png",
+  "rarity": "uncommon",
+  "family": "orders",
+  "tags": [
+    "camp",
+    "orders",
+    "history"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 5,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "night"
+  },
+  "participants": [
+    {
+      "id": "speaker",
+      "query": "any",
+      "recent_fact": {
+        "id": "company_retreats",
+        "within_days": 7
+      }
+    },
+    {
+      "id": "listener",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "withdrawal_orders_opening",
+    "withdrawal_orders_decision"
+  ],
+  "choices": [
+    {
+      "id": "short",
+      "label": "Listen for my call: 'Company, back to me.'",
+      "text": "\"Company, back to me.\" You call it with {speaker} facing away. He turns at \"Company,\" then repeats the whole phrase. {listener} moves farther down the loads to listen. On the next call both turn together. The speaker says it is easier when nobody is trying to kill the answer.",
+      "effects": []
+    },
+    {
+      "id": "file",
+      "label": "Pass the whole order along the file.",
+      "text": "You give the fixed words: \"Captain's order. Back to the captain. Everyone.\" {speaker} passes them to {listener}, who starts \"Back to me\" and catches himself. They try again, then once facing away. When the order reaches you unchanged, {listener} asks you to start again from farther away. This time {speaker} goes to the end of the file.",
+      "effects": []
+    }
+  ],
+  "template": "withdrawal_orders",
+  "tone": "reflective",
+  "length": "short",
+  "review": {
+    "brief": "The Word Along the File",
+    "status": "sampled",
+    "reviewer": "Codex targeted follow-up, 3 November 2026",
+    "notes": "Targeted response to docs/PROSE_REVIEW_0_15_6.md. Complete branches and conditional compositions checked; only prose and this editorial metadata are revised. Existing selectors, freshness, tokens and effects are preserved. Source/rendered qualification is recorded in the 0.15.7 receipt; human prose acceptance remains open."
+  }
+}

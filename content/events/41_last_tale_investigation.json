@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "template": "persistent_story",
+  "id": "event.ne_tale_investigation",
+  "state_prefix": "NE070.Event.last_tale.investigation",
+  "title": "Beyond the Last Tale",
+  "weight": 15,
+  "text": "The mark on the back of the page brings you to a ruined counting house. Its shelves have collapsed into the cellar. Most of the books have gone soft with damp, but one lies open on a dry stone beneath the broken stair.\n\nThe last line is the same. You check it against the sheet inside your coat. The hand is different, the ink brown with age. A brother turns back three leaves and finds a note about a road which was washed away before his grandfather was born.\n\nBeyond the shelves is a doorway. There is daylight through it, though the far side of the wall faces the cellar. The men have finished offering explanations. You can follow the account or leave before any one of them is bound to it.",
+  "chain": {
+    "id": "last_tale",
+    "stage": "investigation",
+    "delay_days": 1
+  },
+  "actors": [],
+  "choices": [
+    {
+      "id": "Follow",
+      "outcome": "NE070.Follow",
+      "label": "Follow the impossible ink.",
+      "text": "You hold the old book open while a brother checks the doorway. His shadow falls toward the light instead of away from it. He comes back promptly.\n\nThere is a table beyond it, he says, and a chair. Somebody has laid out a clean sheet. You leave the damp books where they lie and call the men together.",
+      "close": "Continue",
+      "requires": [],
+      "effects": [],
+      "transition": {
+        "stage": "commitment",
+        "status": "waiting",
+        "postpone": false
+      }
+    },
+    {
+      "id": "Leave",
+      "outcome": "NE070.Leave",
+      "label": "Leave the account unanswered.",
+      "text": "You close the book and put the loose page inside it. The doorway darkens while your back is turned. By the time the men have gathered their things, it shows only the cellar wall.\n\nNobody has sat at the table or given the writer a name to keep. You lead the company out before anyone decides to test that comfort.",
+      "close": "Continue",
+      "requires": [],
+      "effects": [],
+      "transition": {
+        "stage": "aftermath",
+        "status": "abandoned",
+        "postpone": false
+      }
+    }
+  ]
+}

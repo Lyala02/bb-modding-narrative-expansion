@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_two_cloths",
+  "title": "Two Cloths",
+  "image": "gfx/ui/events/ne_wrong_colours.png",
+  "rarity": "common",
+  "family": "orders",
+  "tags": [
+    "camp",
+    "day",
+    "mark"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 6,
+    "minimum_roster": 3,
+    "terrain": "any",
+    "time": "day",
+    "location": "wilderness"
+  },
+  "participants": [
+    {
+      "id": "picker",
+      "query": "any"
+    },
+    {
+      "id": "mate",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "two_cloths_opening",
+    "two_cloths_decision"
+  ],
+  "choices": [
+    {
+      "id": "blue",
+      "label": "Use the blue. Stand clear of the tree trunks.",
+      "text": "The blue strip goes on. Against the grass it shows plainly. At the trees {mate} has to squint, then points the lookout towards a lighter gap. {picker} says that was where he ought to stand anyway. The lookout waits until both men have gone before choosing somewhere comfortable.",
+      "effects": []
+    },
+    {
+      "id": "red",
+      "label": "Use the red. Keep to the edge of the trees.",
+      "text": "{mate} tucks the red strip under the rim. It shows at the treeline. {picker} follows it with his eyes until asked whether he intends to relieve the man. He returns the blue to the chest. The next watch asks for red before either adviser can start again.",
+      "effects": []
+    }
+  ],
+  "template": "two_cloths",
+  "tone": "mundane",
+  "length": "short",
+  "review": {
+    "brief": "A camp identifies its lookout against changing backgrounds. Observer/wearer positions and color visibility now agree; no invented new company banner is implied.",
+    "status": "sampled",
+    "reviewer": "Codex editorial rewrite, 2 November 2026",
+    "notes": "Revised from the 2 November full-library assessment. Source and rendered checks are recorded in the new delivery receipt; historical R6 reviews do not certify these words. Human taste remains separate."
+  }
+}

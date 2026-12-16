@@ -1,0 +1,32 @@
+{
+  "schema_version": 2,
+  "template": "road_adventure",
+  "id": "event.ne_rumor_ninth_bowl",
+  "state_prefix": "NE080.Rumor.ninth_bowl",
+  "title": "One More Bowl",
+  "image": "gfx/ui/events/ne_ninth_bowl.png",
+  "weight": 1,
+  "text": "There is one more bowl by the fire than there are men sitting around it. Nobody claims to have put it there. A brother moves it away from the kettle and someone tells him to leave a place for the late arrivals.\n\nThe joke finds no owner either. An older hand remembers a burial song in which eight mourners laid nine places. Another remembers nine mourners and eight graves. They argue over whether the last verse was a promise or a warning.\n\nA man who has dug graves for pay says the Keeper Under the Hill was once called the Good Sexton. He kept every name and turned nobody out into the cold. A second man asks what kept him fed.\n\nThe kettle begins to boil over while everyone looks at the empty bowl.",
+  "schedule": {
+    "key": "ninth_bowl",
+    "minimum_day": 40
+  },
+  "setting": {
+    "terrain": "remote",
+    "time": "night",
+    "minimum_roster": 3
+  },
+  "actors": [],
+  "choices": [
+    {
+      "id": "Listen",
+      "label": "Let him finish the verse.",
+      "text": "The old hand sings badly and quietly. Eight voices teach the ninth to answer; one mouth carries all their names. He stops before the last line.\n\nSomeone supplies a different ending about a house that never opens its doors again. Someone else tells him to shut up and pass the bread. You eat while the kettle settles. In the morning the extra bowl is packed with the others."
+    },
+    {
+      "id": "Leave",
+      "label": "Put that away. There are living men to feed.",
+      "text": "A brother takes the bowl, wipes it with his sleeve and begins serving. The conversation turns to the next town's beer, which several men have already decided will be poor.\n\nMuch later you hear two of them trying to remember the song. They disagree more softly this time."
+    }
+  ]
+}

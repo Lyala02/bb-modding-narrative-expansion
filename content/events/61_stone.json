@@ -1,0 +1,275 @@
+{
+  "schema_version": 2,
+  "id": "event.ne_road_stone",
+  "state_prefix": "NE076.stone",
+  "title": "King of the Stone",
+  "image": "gfx/ui/events/ne_road_stone.png",
+  "weight": 5,
+  "text": "A boulder beside the mountain track has become the subject of considerable military discussion. Moving it, the men say, would demonstrate strength, courage, and suitability for command. Judging by the scuffed earth around it, nobody has yet demonstrated any of these things.\n\n%first% rolls his sleeves above the elbow. %second% says the trick is in the legs. %third% says the trick is choosing a smaller stone. This last contribution is dismissed as cowardice until he points to the size of the one lodged beneath the wheel of the baggage cart. Now there is some disagreement about whether the contest has already begun.\n\nThere is no enemy in sight, the footing is dry, and the men could use a foolish argument whose conclusion leaves everyone alive. You decide how far to indulge it.",
+  "schedule": {
+    "key": "stone",
+    "cooldown_days": 35,
+    "competition": true
+  },
+  "setting": {
+    "terrain": "mountains"
+  },
+  "actors": [
+    {
+      "id": "first",
+      "profile": "healthy",
+      "stat": "Hitpoints"
+    },
+    {
+      "id": "second",
+      "profile": "healthy",
+      "stat": "Hitpoints"
+    },
+    {
+      "id": "third",
+      "profile": "healthy",
+      "stat": "Hitpoints"
+    }
+  ],
+  "choices": [
+    {
+      "id": "Prize",
+      "label": "Twenty crowns for a clean lift. No rolling it downhill.",
+      "text": "A flat patch is cleared. The men inspect each other's hands with the gravity usually reserved for inspecting horses. The stone has no preference, which has already made it the most impartial judge in the company. Choose whose attempt you will encourage.",
+      "next": true,
+      "requires": {
+        "crowns": 20
+      }
+    },
+    {
+      "id": "Together",
+      "label": "Put your backs into it together.",
+      "text": "Three pairs of hands find purchase while the rest of the company supply advice. The stone moves barely a pace. The men cheer anyway; it is sufficiently far to prove that the feat was possible and insufficiently far to require doing it again.\n\nNobody wins a purse. Several men share the credit, and an obstacle becomes a story instead of an injury. As you leave, someone quietly puts a smaller stone on top of it.",
+      "effects": [
+        {
+          "type": "MoodAll",
+          "amount": 0.15,
+          "reason": "Shifted a mountain boulder together"
+        }
+      ]
+    },
+    {
+      "id": "Stop",
+      "label": "Leave it where the gods put it.",
+      "text": "Your judgement is received with great disappointment and immediate relief. %first% lowers his sleeves. %second% explains that the stone was not worth lifting anyway. %third% pockets a little pebble and says he intends to train privately."
+    },
+    {
+      "id": "Lift_first",
+      "label": "%first%, show us a clean lift.",
+      "text": "He takes his place.",
+      "from": "Prize",
+      "requires": {
+        "crowns": 20
+      },
+      "check": {
+        "actor": "first",
+        "contest": true
+      },
+      "success": {
+        "text": "For a breath nothing moves but the veins in his neck. Then daylight appears beneath the boulder. It is only a hand's breadth, but enough. Your chosen man lets it fall with a thud which settles every wager at once.\n\n%winner% receives twenty crowns and a title which will last until somebody finds a larger stone. You make him sit down before he attempts a second demonstration. He spends the rest of the halt giving advice to men who did not ask for it.",
+        "effects": [
+          {
+            "type": "Resource",
+            "resource": "crowns",
+            "amount": -20
+          },
+          {
+            "type": "Mood",
+            "actor": "first",
+            "amount": 0.5,
+            "reason": "Won the mountain strongman contest"
+          }
+        ],
+        "dcd": [
+          {
+            "actor": "winner",
+            "key": "first_win",
+            "memory": "Won the company's mountain strongman contest by lifting the heaviest boulder."
+          }
+        ]
+      },
+      "failure": {
+        "text": "He gets his hands beneath the stone and discovers that its weight was not exaggerated. There is a short, undignified struggle. %winner% eventually supplies the winning lift while your chosen man examines his fingers and offers a detailed explanation of the footing.\n\nThe purse goes to the stronger attempt. Nobody is asked to settle the matter twice. The company resumes its march with one king of the stone and several men who claim to be saving their strength for useful work.",
+        "effects": [
+          {
+            "type": "Resource",
+            "resource": "crowns",
+            "amount": -20
+          },
+          {
+            "type": "Mood",
+            "actor": "winner",
+            "amount": 0.4,
+            "reason": "Won the mountain strongman contest"
+          },
+          {
+            "type": "Mood",
+            "actor": "first",
+            "amount": -0.1,
+            "reason": "Lost the strongman contest after the captain backed him"
+          }
+        ],
+        "dcd": [
+          {
+            "actor": "winner",
+            "key": "first_win",
+            "memory": "Won the company's mountain strongman contest by lifting the heaviest boulder."
+          }
+        ]
+      }
+    },
+    {
+      "id": "Lift_second",
+      "label": "%second%, show us a clean lift.",
+      "text": "He takes his place.",
+      "from": "Prize",
+      "requires": {
+        "crowns": 20
+      },
+      "check": {
+        "actor": "second",
+        "contest": true
+      },
+      "success": {
+        "text": "For a breath nothing moves but the veins in his neck. Then daylight appears beneath the boulder. It is only a hand's breadth, but enough. Your chosen man lets it fall with a thud which settles every wager at once.\n\n%winner% receives twenty crowns and a title which will last until somebody finds a larger stone. You make him sit down before he attempts a second demonstration. He spends the rest of the halt giving advice to men who did not ask for it.",
+        "effects": [
+          {
+            "type": "Resource",
+            "resource": "crowns",
+            "amount": -20
+          },
+          {
+            "type": "Mood",
+            "actor": "second",
+            "amount": 0.5,
+            "reason": "Won the mountain strongman contest"
+          }
+        ],
+        "dcd": [
+          {
+            "actor": "winner",
+            "key": "first_win",
+            "memory": "Won the company's mountain strongman contest by lifting the heaviest boulder."
+          }
+        ]
+      },
+      "failure": {
+        "text": "He gets his hands beneath the stone and discovers that its weight was not exaggerated. There is a short, undignified struggle. %winner% eventually supplies the winning lift while your chosen man examines his fingers and offers a detailed explanation of the footing.\n\nThe purse goes to the stronger attempt. Nobody is asked to settle the matter twice. The company resumes its march with one king of the stone and several men who claim to be saving their strength for useful work.",
+        "effects": [
+          {
+            "type": "Resource",
+            "resource": "crowns",
+            "amount": -20
+          },
+          {
+            "type": "Mood",
+            "actor": "winner",
+            "amount": 0.4,
+            "reason": "Won the mountain strongman contest"
+          },
+          {
+            "type": "Mood",
+            "actor": "second",
+            "amount": -0.1,
+            "reason": "Lost the strongman contest after the captain backed him"
+          }
+        ],
+        "dcd": [
+          {
+            "actor": "winner",
+            "key": "first_win",
+            "memory": "Won the company's mountain strongman contest by lifting the heaviest boulder."
+          }
+        ]
+      }
+    },
+    {
+      "id": "Lift_third",
+      "label": "%third%, show us a clean lift.",
+      "text": "He takes his place.",
+      "from": "Prize",
+      "requires": {
+        "crowns": 20
+      },
+      "check": {
+        "actor": "third",
+        "contest": true
+      },
+      "success": {
+        "text": "For a breath nothing moves but the veins in his neck. Then daylight appears beneath the boulder. It is only a hand's breadth, but enough. Your chosen man lets it fall with a thud which settles every wager at once.\n\n%winner% receives twenty crowns and a title which will last until somebody finds a larger stone. You make him sit down before he attempts a second demonstration. He spends the rest of the halt giving advice to men who did not ask for it.",
+        "effects": [
+          {
+            "type": "Resource",
+            "resource": "crowns",
+            "amount": -20
+          },
+          {
+            "type": "Mood",
+            "actor": "third",
+            "amount": 0.5,
+            "reason": "Won the mountain strongman contest"
+          }
+        ],
+        "dcd": [
+          {
+            "actor": "winner",
+            "key": "first_win",
+            "memory": "Won the company's mountain strongman contest by lifting the heaviest boulder."
+          }
+        ]
+      },
+      "failure": {
+        "text": "He gets his hands beneath the stone and discovers that its weight was not exaggerated. There is a short, undignified struggle. %winner% eventually supplies the winning lift while your chosen man examines his fingers and offers a detailed explanation of the footing.\n\nThe purse goes to the stronger attempt. Nobody is asked to settle the matter twice. The company resumes its march with one king of the stone and several men who claim to be saving their strength for useful work.",
+        "effects": [
+          {
+            "type": "Resource",
+            "resource": "crowns",
+            "amount": -20
+          },
+          {
+            "type": "Mood",
+            "actor": "winner",
+            "amount": 0.4,
+            "reason": "Won the mountain strongman contest"
+          },
+          {
+            "type": "Mood",
+            "actor": "third",
+            "amount": -0.1,
+            "reason": "Lost the strongman contest after the captain backed him"
+          }
+        ],
+        "dcd": [
+          {
+            "actor": "winner",
+            "key": "first_win",
+            "memory": "Won the company's mountain strongman contest by lifting the heaviest boulder."
+          }
+        ]
+      }
+    },
+    {
+      "id": "End",
+      "label": "Enough. Save your hands for weapons.",
+      "text": "The prize is withdrawn before anyone lifts. Grumbling serves the men as a warm-up for carrying their own equipment uphill. The boulder retains its title.",
+      "from": "Prize"
+    }
+  ],
+  "contest": {
+    "actors": [
+      "first",
+      "second",
+      "third"
+    ],
+    "weights": {
+      "Hitpoints": 70,
+      "Stamina": 30
+    }
+  },
+  "template": "road_company"
+}

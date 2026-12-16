@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_clean_basin",
+  "title": "Before the Bread",
+  "image": "gfx/ui/events/ne_water_in_the_basin.png",
+  "rarity": "common",
+  "family": "camp_hygiene",
+  "tags": [
+    "camp",
+    "washing",
+    "background_work"
+  ],
+  "cooldown_days": 100,
+  "maximum_occurrences": 3,
+  "requirements": {
+    "minimum_day": 5,
+    "minimum_roster": 3,
+    "terrain": "any",
+    "time": "any"
+  },
+  "participants": [
+    {
+      "id": "worker",
+      "query": "any"
+    },
+    {
+      "id": "butcher",
+      "query": "any",
+      "backgrounds": [
+        "background.butcher"
+      ]
+    }
+  ],
+  "text": [
+    "clean_basin_opening",
+    "clean_basin_decision"
+  ],
+  "choices": [
+    {
+      "id": "separate",
+      "label": "Keep this basin for hands. Put the cloths by the bucket.",
+      "text": "{worker} takes his cloth to the bucket. {butcher} throws out the gritty water and refills the basin. The next man approaches with his sleeves rolled up and immediately receives a warning. He shows both empty hands. The butcher grudgingly lets him wash them.",
+      "effects": []
+    },
+    {
+      "id": "refill",
+      "label": "Move the basin away. Finish the cloths, then refill it.",
+      "text": "You move the basin away and let the cloths be finished. {butcher} supervises the scouring so closely that {worker} offers him the brush. He takes it. When the clean bowl returns, the worker sets the bread beside it and asks whether the signs are clear enough now.",
+      "effects": []
+    }
+  ],
+  "template": "clean_basin",
+  "tone": "mundane",
+  "length": "short",
+  "review": {
+    "brief": "A butcher objects to washing dirty work cloths in the hand basin; separate the washing or replace the water.",
+    "status": "sampled",
+    "reviewer": "Codex editorial rewrite, 2 November 2026",
+    "notes": "Revised from the 2 November full-library assessment. Source and rendered checks are recorded in the new delivery receipt; historical R6 reviews do not certify these words. Human taste remains separate."
+  }
+}

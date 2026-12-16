@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_morning_word",
+  "title": "The Morning Word",
+  "image": "gfx/ui/events/ne_road_password.png",
+  "rarity": "common",
+  "family": "watch_routine",
+  "tags": [
+    "camp",
+    "night",
+    "watch"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 7,
+    "minimum_roster": 4,
+    "terrain": "any",
+    "time": "night"
+  },
+  "participants": [
+    {
+      "id": "sentry",
+      "query": "any",
+      "maximum_service": 10
+    },
+    {
+      "id": "older",
+      "query": "any",
+      "minimum_service": 30
+    }
+  ],
+  "text": [
+    "morning_word_opening",
+    "morning_word_decision"
+  ],
+  "choices": [
+    {
+      "id": "morning",
+      "label": "Keep the old word until the watch changes.",
+      "text": "{older} gives the old reply. {sentry} lowers the spear and lets him through.\n\nYou send {older} around the posts with the order. At the next watch change, he comes back and stays while the sentry teaches the relief. He makes certain both men use the same word before leaving.",
+      "effects": []
+    },
+    {
+      "id": "dusk",
+      "label": "Teach him the new word. Tell every post.",
+      "text": "{older} whispers the new exchange and has {sentry} repeat it. You tell the sentry that this is his new order, not a stranger's correction.\n\n{older} makes the round. When he returns, {sentry} challenges him again. This time he answers without looking at you, and the spear stays out of his way.",
+      "effects": []
+    }
+  ],
+  "template": "morning_word",
+  "tone": "tense",
+  "length": "short",
+  "review": {
+    "brief": "A properly followed but superseded order collides with a changed password; the issue is distribution of authority, distinct from forgetting an overlong password.",
+    "status": "sampled",
+    "reviewer": "Codex editorial revision; independent root review pending",
+    "notes": "Complete prompt and both outcomes rewritten from the implementation candidate. Native acceptance and human taste remain unclaimed."
+  }
+}

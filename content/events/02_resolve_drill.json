@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_stage2a_resolve_drill",
+  "state_prefix": "NEStage2A.ResolveDrill",
+  "test_only": true,
+  "title": "A Hard Lesson",
+  "image": "gfx/ui/events/event_16.png",
+  "weight": 10,
+  "text": "One brother volunteers for a hard lesson in keeping his nerve.",
+  "conditions": [
+    {
+      "type": "Once"
+    },
+    {
+      "type": "MinimumDay",
+      "day": 2
+    },
+    {
+      "type": "Unpaused"
+    },
+    {
+      "type": "Travelling"
+    },
+    {
+      "type": "CompanyPresent"
+    },
+    {
+      "type": "HasActor",
+      "actor": "learner"
+    }
+  ],
+  "actors": [
+    {
+      "id": "learner",
+      "select": {
+        "type": "FirstWithoutTrait",
+        "trait": "ruthless"
+      }
+    }
+  ],
+  "on_enter": "LogLearner",
+  "choices": [
+    {
+      "id": "Train",
+      "outcome": "trained",
+      "label": "Train him. Give him Ruthless (+5 [img]gfx/ui/icons/bravery.png[/img]).",
+      "text": "The brother learns to stand firm. Check his permanent Ruthless trait.",
+      "close": "Lesson learned.",
+      "requires": [
+        {
+          "type": "HasActor",
+          "actor": "learner"
+        }
+      ],
+      "effects": [
+        {
+          "type": "AddTrait",
+          "actor": "learner",
+          "trait": "ruthless"
+        },
+        {
+          "type": "CharacterFlag",
+          "actor": "learner",
+          "key": "NEStage2A.Drilled",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "Skip",
+      "outcome": "skipped",
+      "label": "Skip the lesson.",
+      "text": "The company moves on without training.",
+      "close": "Onward.",
+      "requires": [],
+      "effects": []
+    }
+  ],
+  "pack": "Stories"
+}

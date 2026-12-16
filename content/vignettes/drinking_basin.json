@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_drinking_basin",
+  "title": "The Drinking Basin",
+  "image": "gfx/ui/events/ne_water_in_the_basin.png",
+  "rarity": "uncommon",
+  "family": "camp_care",
+  "tags": [
+    "camp",
+    "water",
+    "care"
+  ],
+  "cooldown_days": 40,
+  "maximum_occurrences": 2,
+  "requirements": {
+    "minimum_day": 8,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "day"
+  },
+  "participants": [
+    {
+      "id": "hurt",
+      "query": "injured"
+    },
+    {
+      "id": "keeper",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "drinking_basin_opening",
+    "drinking_basin_decision"
+  ],
+  "choices": [
+    {
+      "id": "soak",
+      "label": "Pour a little into the cup. Wash the cover separately.",
+      "text": "{keeper} pours water into his cup. {hurt} rinses the cover away from the table and hangs it to dry. Returning the cup, he says it came out cleaner than it went in. The owner washes it twice before answering that this is a remarkably poor recommendation.",
+      "effects": []
+    },
+    {
+      "id": "cloth",
+      "label": "Use the clean rag to wipe it. Keep the cup.",
+      "text": "{keeper} wets the clean rag. {hurt} works the dirt from the cover and leaves the dressing underneath alone. By the time he is done, the basin has moved again. He looks round for it. Its keeper drinks from his cup and points with his free hand.",
+      "effects": []
+    }
+  ],
+  "template": "drinking_basin",
+  "tone": "bleak",
+  "length": "short",
+  "review": {
+    "brief": "Generic HP recovery supports a dirty dressing-cover scene, without claiming current bleeding, a particular wound location or healing effects. This concerns sharing a drinking vessel, distinct from the old bread-basin hygiene dispute.",
+    "status": "sampled",
+    "reviewer": "Codex editorial rewrite, 2 November 2026",
+    "notes": "Revised from the 2 November full-library assessment. Source and rendered checks are recorded in the new delivery receipt; historical R6 reviews do not certify these words. Human taste remains separate."
+  }
+}

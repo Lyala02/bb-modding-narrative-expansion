@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_shield_at_door",
+  "title": "Sideways Through",
+  "image": "gfx/ui/events/ne_shield_and_door.png",
+  "rarity": "common",
+  "family": "camp_stores",
+  "tags": [
+    "settlement",
+    "equipment",
+    "baggage"
+  ],
+  "cooldown_days": 100,
+  "maximum_occurrences": 3,
+  "requirements": {
+    "minimum_day": 5,
+    "minimum_roster": 3,
+    "terrain": "any",
+    "time": "any",
+    "location": "settlement"
+  },
+  "participants": [
+    {
+      "id": "carrier",
+      "query": "any",
+      "equipment": "shield"
+    },
+    {
+      "id": "helper",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "shield_at_door_opening",
+    "shield_at_door_decision"
+  ],
+  "choices": [
+    {
+      "id": "shield",
+      "label": "Shield first, then the baggage. One man at a time.",
+      "text": "{helper} takes the bundle back. The shield goes through on edge. {carrier} receives the load from inside and discovers that everyone now considers him the storekeeper. His request to be relieved is answered with another bundle.",
+      "effects": []
+    },
+    {
+      "id": "yard",
+      "label": "Set the bundles down in the yard. Sort them there.",
+      "text": "You clear a patch in the yard. The bundles pile there in order. The next man walks into the empty store, looks round for somewhere to put his load, and comes back out. {carrier} offers him advice about using the door. He declines it with feeling.",
+      "effects": []
+    }
+  ],
+  "template": "shield_at_door",
+  "tone": "wry",
+  "length": "short",
+  "review": {
+    "brief": "A shield catches a store doorway while unloading; change the passing method or use the outer yard.",
+    "status": "sampled",
+    "reviewer": "Codex editorial rewrite, 2 November 2026",
+    "notes": "Revised from the 2 November full-library assessment. Source and rendered checks are recorded in the new delivery receipt; historical R6 reviews do not certify these words. Human taste remains separate."
+  }
+}

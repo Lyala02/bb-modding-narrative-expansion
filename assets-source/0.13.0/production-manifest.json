@@ -1,0 +1,72 @@
+{
+  "version": "0.13.0",
+  "kind": "pending-review",
+  "tool": "built-in image_gen",
+  "prompts_sha256": "d54e9f4ae037ae6cb1116699fbb659720b7d1fd6896469f525223e852212fb0d",
+  "assets": [
+    {
+      "master": "assets-source/0.13.0/masters/ne_013_sapper.png",
+      "master_sha256": "9f9f996e2cceeb2a43688ca8eeef995c16cbbaa04c2f77976a3e24052447e5d1",
+      "file": "mod/gfx/ui/events/ne_013_sapper.png",
+      "sha256": "0dc236ef790ebb3b3b78dab4f9e435ac16fe348b5a5c741c364501ac3964ce5c",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.13.0/masters/ne_013_bailiff.png",
+      "master_sha256": "292c4a0d1d94bcc7b73c2289dd5572e077e4fc894bcbe5304292803a3f0b565a",
+      "file": "mod/gfx/ui/events/ne_013_bailiff.png",
+      "sha256": "95014ac3e999602980ce0244544cd1ac4140f43c785eecedb9f6dea7955dc336",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.13.0/masters/ne_013_veteran.png",
+      "master_sha256": "77d871a26a953c45c987e611ef8d65f59ff0428c54c8e50768b78bf12e1ffc9f",
+      "file": "mod/gfx/ui/events/ne_013_veteran.png",
+      "sha256": "f61469195a91618fcf583a7a242d785b5bcc96b5b72c0287c1599cf974a02a65",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.13.0/masters/ne_siege_sapper.png",
+      "master_sha256": "433f629e858bac69f9c4a3d52eee18315d42538adf35dcf6a06164a1a6b6c79a",
+      "file": "mod/gfx/ui/backgrounds/ne_siege_sapper.png",
+      "sha256": "fc84934c88062f04ab2e58cd4526eae4246e4f8e6ba28f06e41a73b6bf9af131",
+      "size": [
+        56,
+        56
+      ]
+    },
+    {
+      "master": "assets-source/0.13.0/masters/ne_disgraced_bailiff.png",
+      "master_sha256": "a5dd157c2dd94b6573ebec710905ed30319582d85004b8f678998e90f1921a04",
+      "file": "mod/gfx/ui/backgrounds/ne_disgraced_bailiff.png",
+      "sha256": "85bc2a4a3b5a29eb9851e26f571f57c5051e8674b712a40954f03e3d2b8aa7b3",
+      "size": [
+        56,
+        56
+      ]
+    },
+    {
+      "master": "assets-source/0.13.0/masters/ne_broken_banner_veteran.png",
+      "master_sha256": "17ed3d3994c5d00f122c9fffd548a263cc6282bc3747ef203cb68c8b0cab2268",
+      "file": "mod/gfx/ui/backgrounds/ne_broken_banner_veteran.png",
+      "sha256": "fe4049d746267fa6df27c822c03c95fd79b69ea8290577fc19547b0108d6790e",
+      "size": [
+        56,
+        56
+      ]
+    }
+  ],
+  "packed": {
+    "sources": {},
+    "outputs": {}
+  }
+}

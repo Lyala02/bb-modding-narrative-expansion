@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_helmet_hair",
+  "title": "Under the Rim",
+  "image": "gfx/ui/events/ne_barber_faces.png",
+  "rarity": "common",
+  "family": "personal_upkeep",
+  "tags": [
+    "camp",
+    "grooming",
+    "comfort"
+  ],
+  "cooldown_days": 100,
+  "maximum_occurrences": 3,
+  "requirements": {
+    "minimum_day": 5,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "any",
+    "location": "settlement"
+  },
+  "participants": [
+    {
+      "id": "customer",
+      "query": "any"
+    },
+    {
+      "id": "cutter",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "helmet_hair_opening",
+    "helmet_hair_decision"
+  ],
+  "choices": [
+    {
+      "id": "trim",
+      "label": "A narrow trim at the neck. Show him each cut.",
+      "text": "{cutter} shows him the first lock. {customer} tests the helmet, then demands to see the other side. You end the inspection once it stops pulling. As the cloth comes away he checks the pan again. The cutter moves it before a second haircut can be commissioned.",
+      "effects": []
+    },
+    {
+      "id": "tie",
+      "label": "Keep the hair. Tie it clear with a cloth strip.",
+      "text": "It takes two attempts to put the knot clear of the rim. {customer} tests the helmet and allows himself a cautious smile. {cutter} shuts the shears with a sharp click. The little tail sticks out at the back. Nobody tells its owner until he has left the pan behind.",
+      "effects": []
+    }
+  ],
+  "template": "helmet_hair",
+  "tone": "wry",
+  "length": "short",
+  "review": {
+    "brief": "Hair catches under a helmet rim; choose a short trim or a tied cloth strip.",
+    "status": "sampled",
+    "reviewer": "Codex editorial rewrite, 2 November 2026",
+    "notes": "Revised from the 2 November full-library assessment. Source and rendered checks are recorded in the new delivery receipt; historical R6 reviews do not certify these words. Human taste remains separate."
+  }
+}

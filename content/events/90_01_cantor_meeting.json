@@ -1,0 +1,227 @@
+{
+  "schema_version": 2,
+  "template": "road_company",
+  "id": "event.ne_081_cantor_meeting",
+  "state_prefix": "NE081.Scene.cantor_meeting",
+  "title": "A Chorus Without a Patron",
+  "image": "gfx/ui/events/ne_081_cantor_meeting.png",
+  "weight": 2,
+  "text": "The song reaches you before the wagons do. It is about a lord whose courage grows with every verse, although his name has been scratched off the little board beside the singers. The man holding the board asks whether your company has won any battles worth putting to a better tune.\n\nBehind him, a toothless fiddler says that even a lost battle will do, provided somebody lived to pay for the chorus. Your men have slowed to listen. One has already discovered that his shield makes an adequate seat.\n\nThe cantor wears a patched cloak and carries his lute with more care than his purse. He watches the company with the interest of a tradesman examining unfamiliar tools. There is room in the road for two companies, he says, if one of them has the sense to stop for an afternoon.",
+  "schedule": {
+    "key": "cantor_meeting",
+    "minimum_day": 20,
+    "maximum_occurrences": 1,
+    "cooldown_days": 40
+  },
+  "setting": {
+    "terrain": "road",
+    "time": "day",
+    "minimum_roster": 4,
+    "near_settlement": 4,
+    "background": "company_cantor"
+  },
+  "actors": [],
+  "choices": [
+    {
+      "id": "Pay",
+      "label": "Eighty crowns. Give the men a proper performance.",
+      "text": "The fiddler tests a string with the solemnity of a priest. What follows concerns a lord, a miller and a donkey whose part in the affair changes every verse. The men are still laughing when the cantor sits beside you.\n\nHis name is Eckart. He says he can carry a bow and keep a wet camp listening. The choir has a patron waiting three towns away, and he would rather have a captain who occasionally earns the praise. He asks 450 crowns to settle his place in the troupe, then ordinary wages.",
+      "next": true,
+      "requires": {
+        "crowns": 80
+      }
+    },
+    {
+      "id": "Meal",
+      "label": "Share ten provisions. Let them sing for their supper.",
+      "text": "Food changes hands without ceremony. The choir sings a song about roads that have no end and inns that always close before you arrive. Eckart finishes his bowl before asking whether you need another man.\n\nHe wants six hundred crowns to clear his obligations to the troupe. After that he asks only his daily wage and permission to write a better song when the company gives him one.",
+      "next": true,
+      "requires": {
+        "food": 10
+      }
+    },
+    {
+      "id": "Talk",
+      "label": "Whose name did you scratch off the board?",
+      "text": "Eckart turns the board over. 'A patron's. He bought seven verses about a battle he watched from a window. By the eighth he was in the front rank.' The fiddler says the window was a fine one.\n\nThe cantor would like to see a little more of the world before putting it to music. Six hundred crowns would settle his debts here. He knows a bow well enough to practise with it, and claims he has never yet failed to find a song for a bad evening.",
+      "next": true
+    },
+    {
+      "id": "Leave",
+      "label": "Keep singing. We have miles to cover.",
+      "text": "The fiddler begins before you finish speaking. He has been doing this long enough to know when an audience is moving on. The tune follows the company for a little way. By the next bend, two of your men are arguing over its words."
+    },
+    {
+      "id": "HirePay",
+      "label": "Hire Eckart: 450 crowns, plus 80 for the performance.",
+      "text": "Eckart takes the offered coins and counts them once, without making a performance of it. He fetches a bundle from the wagon: a spare shirt, a little food and the tools of his old trade. The troupe gives him advice that grows less useful the longer it continues.\n\nBefore leaving he shakes hands with a man he has spent half the morning insulting. Then he asks where you want him in the marching order. He is no seasoned soldier yet. There is room for him to become one.",
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "crowns",
+          "amount": -80
+        },
+        {
+          "type": "MoodAll",
+          "amount": 0.25,
+          "reason": "Enjoyed the traveling choir"
+        },
+        {
+          "type": "Resource",
+          "resource": "crowns",
+          "amount": -450
+        },
+        {
+          "type": "Recruit",
+          "actor": "recruit",
+          "background": "company_cantor",
+          "name": "Eckart",
+          "title": "Company Cantor"
+        },
+        {
+          "type": "Specialist",
+          "actor": "recruit",
+          "profession": "cantor"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "recruit",
+          "key": "joined",
+          "memory": "Left a traveling troupe and joined the company as its company cantor."
+        }
+      ],
+      "from": "Pay",
+      "requires": {
+        "crowns": 530
+      }
+    },
+    {
+      "id": "FarewellPay",
+      "label": "Keep your road. We have our own.",
+      "text": "The cantor goes back to the singers. The fiddler has already changed the tune, and the wagons begin moving before their master has finished giving orders. Your men retrieve their packs. One asks the name of the song; three performers give him different answers. He tries the chorus on the next hill anyway.",
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "crowns",
+          "amount": -80
+        },
+        {
+          "type": "MoodAll",
+          "amount": 0.25,
+          "reason": "Enjoyed the traveling choir"
+        }
+      ],
+      "from": "Pay"
+    },
+    {
+      "id": "HireMeal",
+      "label": "Hire Eckart: 600 crowns and the ten provisions.",
+      "text": "Eckart takes the offered coins and counts them once, without making a performance of it. He fetches a bundle from the wagon: a spare shirt, a little food and the tools of his old trade. The troupe gives him advice that grows less useful the longer it continues.\n\nBefore leaving he shakes hands with a man he has spent half the morning insulting. Then he asks where you want him in the marching order. He is no seasoned soldier yet. There is room for him to become one.",
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "food",
+          "amount": -10
+        },
+        {
+          "type": "MoodAll",
+          "amount": 0.1,
+          "reason": "Shared supper and a road song"
+        },
+        {
+          "type": "Resource",
+          "resource": "crowns",
+          "amount": -600
+        },
+        {
+          "type": "Recruit",
+          "actor": "recruit",
+          "background": "company_cantor",
+          "name": "Eckart",
+          "title": "Company Cantor"
+        },
+        {
+          "type": "Specialist",
+          "actor": "recruit",
+          "profession": "cantor"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "recruit",
+          "key": "joined",
+          "memory": "Left a traveling troupe and joined the company as its company cantor."
+        }
+      ],
+      "from": "Meal",
+      "requires": {
+        "crowns": 600
+      }
+    },
+    {
+      "id": "FarewellMeal",
+      "label": "Keep your road. We have our own.",
+      "text": "The cantor goes back to the singers. The fiddler has already changed the tune, and the wagons begin moving before their master has finished giving orders. Your men retrieve their packs. One asks the name of the song; three performers give him different answers. He tries the chorus on the next hill anyway.",
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "food",
+          "amount": -10
+        },
+        {
+          "type": "MoodAll",
+          "amount": 0.1,
+          "reason": "Shared supper and a road song"
+        }
+      ],
+      "from": "Meal"
+    },
+    {
+      "id": "HireTalk",
+      "label": "600 crowns. Eckart, take a place under our banner.",
+      "text": "Eckart takes the offered coins and counts them once, without making a performance of it. He fetches a bundle from the wagon: a spare shirt, a little food and the tools of his old trade. The troupe gives him advice that grows less useful the longer it continues.\n\nBefore leaving he shakes hands with a man he has spent half the morning insulting. Then he asks where you want him in the marching order. He is no seasoned soldier yet. There is room for him to become one.",
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "crowns",
+          "amount": -600
+        },
+        {
+          "type": "Recruit",
+          "actor": "recruit",
+          "background": "company_cantor",
+          "name": "Eckart",
+          "title": "Company Cantor"
+        },
+        {
+          "type": "Specialist",
+          "actor": "recruit",
+          "profession": "cantor"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "recruit",
+          "key": "joined",
+          "memory": "Left a traveling troupe and joined the company as its company cantor."
+        }
+      ],
+      "from": "Talk",
+      "requires": {
+        "crowns": 600
+      }
+    },
+    {
+      "id": "FarewellTalk",
+      "label": "Keep your road. We have our own.",
+      "text": "The cantor goes back to the singers. The fiddler has already changed the tune, and the wagons begin moving before their master has finished giving orders. Your men retrieve their packs. One asks the name of the song; three performers give him different answers. He tries the chorus on the next hill anyway.",
+      "from": "Talk"
+    }
+  ],
+  "when": "CompanyWhen",
+  "on_enter": "CompanyPrepare",
+  "on_choice": "CompanyChoice",
+  "on_preflight": "CompanyPreflight",
+  "pack": "Backgrounds"
+}

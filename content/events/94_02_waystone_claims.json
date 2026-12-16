@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "template": "persistent_story",
+  "id": "event.ne_waystone_claims",
+  "state_prefix": "NE0117.Waystone.claims",
+  "title": "The Mark on the Stone",
+  "image": "gfx/ui/events/ne_road_lost_road.png",
+  "weight": 15,
+  "text": "A baker travelling from the houses near the standing stone recognises your banner. The waller is her brother. She has brought his rubbing and a request from their reeve.\n\n\"The sheep got their drink,\" she says. \"So did the foot of the grave wall. Three stones have slipped. He has shown the rubbing to everyone who will stand still.\"\n\nThe herder says the reopened runnel follows an older watercourse and the graves were put too close to it. The waller wants the slab back before more earth washes away. The reeve has asked both men to stop work until someone gives them an answer they will accept.\n\n%witness% fetches your copy of the mark. The baker gives it a glance. \"I can sell bread without knowing what that scratch means. They seem to need a priest for everything.\"\n\nShe can carry your proposed remedy home: a higher bypass to the fold, a temporary closure, or an inspection of the old channel before either man shifts another stone.",
+  "chain": {
+    "id": "waystone_mark",
+    "stage": "claims",
+    "delay_days": 1
+  },
+  "conditions": [
+    {
+      "type": "Unpaused"
+    },
+    {
+      "type": "Travelling"
+    },
+    {
+      "type": "CompanyPresent"
+    },
+    {
+      "type": "MinimumDay",
+      "day": 16
+    },
+    {
+      "type": "HasActor",
+      "actor": "witness"
+    }
+  ],
+  "actors": [
+    {
+      "id": "witness",
+      "select": {
+        "type": "FirstWithoutTrait",
+        "trait": "ruthless",
+        "fallback": true
+      }
+    }
+  ],
+  "choices": [
+    {
+      "id": "LongWay",
+      "outcome": "NE0117.Waystone.LongWay",
+      "label": "Ask them to cut a bypass above the graves.",
+      "text": "You sketch a narrow bypass across the upper slope, joining the fold below the burial ground. The baker turns the paper until the houses are the right way up and points out the hard ground.\n\nShe will ask the herder to provide hands and the waller to line the turn. %witness% marks where the temporary cut should stop if they find old masonry. She puts the proposal in her basket, away from the bread.",
+      "close": "Onward.",
+      "requires": [],
+      "effects": [],
+      "transition": {
+        "stage": "pour",
+        "status": "waiting",
+        "postpone": false
+      }
+    },
+    {
+      "id": "Pebble",
+      "outcome": "NE0117.Waystone.Pebble",
+      "label": "Close the runnel until the wall is made safe.",
+      "text": "You ask for the loose slab to be put back as a temporary stop, with a little water carried through by a shallow gutter for the flock. The baker makes you put the gutter in the instruction as well.\n\n\"If you leave that out, he will tell the herder the sheep were your concern.\"\n\n%witness% adds it. She checks the line before taking the paper.",
+      "close": "Onward.",
+      "requires": [],
+      "effects": [],
+      "transition": {
+        "stage": "pour",
+        "status": "waiting",
+        "postpone": false
+      }
+    },
+    {
+      "id": "Pour",
+      "outcome": "NE0117.Waystone.Pour",
+      "label": "Have the reeve inspect the channel before deciding.",
+      "text": "You ask for a mason who works for neither claimant to follow the visible channel, without opening the graves. %witness% sends both rubbings with the request.\n\nThe baker says that will mean each man explaining his side to a stranger. She seems to think this alone may be useful. She takes the papers home with her next load.",
+      "close": "Onward.",
+      "requires": [],
+      "effects": [],
+      "transition": {
+        "stage": "pour",
+        "status": "waiting",
+        "postpone": false
+      }
+    }
+  ]
+}

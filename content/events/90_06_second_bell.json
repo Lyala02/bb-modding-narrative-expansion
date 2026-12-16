@@ -1,0 +1,101 @@
+{
+  "schema_version": 2,
+  "template": "road_company",
+  "id": "event.ne_081_second_bell",
+  "state_prefix": "NE081.Scene.second_bell",
+  "title": "Before the Second Bell",
+  "image": "gfx/ui/events/ne_081_second_bell.png",
+  "weight": 2,
+  "text": "%performer% has packed his blanket before the cook has finished ringing for breakfast. He says a wagon troupe that misses the morning crowd goes hungry, so a man learns to be ready while everyone else is still looking for a boot.\n\n%first% challenges him to get the whole camp moving by the second bell. %second% wants a prize named before accepting. The ropewalker agrees to judge rather than compete; he has already packed half the useful things. For once the men are arguing over who can begin work fastest.",
+  "schedule": {
+    "key": "second_bell",
+    "minimum_day": 20,
+    "maximum_occurrences": 3,
+    "cooldown_days": 40
+  },
+  "setting": {
+    "terrain": "road",
+    "time": "day",
+    "minimum_roster": 5,
+    "performer": true
+  },
+  "actors": [
+    {
+      "id": "performer",
+      "profile": "brother",
+      "background": "caravan_ropewalker"
+    },
+    {
+      "id": "first",
+      "profile": "healthy"
+    },
+    {
+      "id": "second",
+      "profile": "healthy"
+    }
+  ],
+  "choices": [
+    {
+      "id": "Game",
+      "label": "Make a game of it. Keep the food upright.",
+      "text": "Blankets roll and pegs come free. %winner% finishes first, although the cook insists that carrying the kettle away with him ought to count against the result. The camp looks ready before the bell. Nobody has forgotten that the actual marching still lies ahead.",
+      "effects": [
+        {
+          "type": "MoodAll",
+          "amount": 0.15,
+          "reason": "Packed camp in a friendly competition"
+        }
+      ]
+    },
+    {
+      "id": "Prize",
+      "label": "Twenty crowns in the boot for the winner.",
+      "text": "%winner% shakes the boot to make certain the prize is genuine. There follows a dispute about whether it should have been polished first. By the time you settle that question, the wagons are ready and several men have performed work that was never technically part of the contest.",
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "crowns",
+          "amount": -20
+        },
+        {
+          "type": "MoodAll",
+          "amount": 0.2,
+          "reason": "Enjoyed the packing contest"
+        },
+        {
+          "type": "Mood",
+          "actor": "winner",
+          "amount": 0.2,
+          "reason": "Won the captain's packing prize"
+        }
+      ],
+      "requires": {
+        "crowns": 20
+      }
+    },
+    {
+      "id": "Normal",
+      "label": "Pack normally. We have enough competitions.",
+      "text": "The ropewalker shrugs and tightens a strap that another man had left loose. The men return to their ordinary pace. The cook rings the second bell anyway, since he has been waiting to make the point."
+    }
+  ],
+  "when": "CompanyWhen",
+  "on_enter": "CompanyPrepare",
+  "on_choice": "CompanyChoice",
+  "on_preflight": "CompanyPreflight",
+  "contest": {
+    "actors": [
+      "first",
+      "second"
+    ],
+    "weights": {
+      "Initiative": 50,
+      "Stamina": 50
+    }
+  },
+  "variants": [
+    "%performer% has packed before the first breakfast bell. %first% wants to know whether he can teach the rest of the camp the trick. %second% says teaching is unnecessary if a prize is available. The cook holds his bell out of reach until someone supplies an answer.",
+    "A missing boot threatens to delay the morning march. %performer% finds it holding the cook's spare spoons, which leads to a wager about who can pack camp fastest. %first% and %second% each have strong opinions and very little luggage ready.",
+    "The cook announces that he will ring twice: once for breakfast and once for the company to stop pretending it is still asleep. %performer% suggests making the interval useful. %first% agrees. %second% asks whether useful work can be made profitable."
+  ]
+}

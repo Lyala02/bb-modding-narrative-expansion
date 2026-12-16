@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_first_supper",
+  "title": "A Place at Supper",
+  "image": "gfx/ui/events/ne_081_extra_spoon.png",
+  "rarity": "common",
+  "family": "company_welcome",
+  "tags": [
+    "camp",
+    "food",
+    "fresh_service"
+  ],
+  "cooldown_days": 100,
+  "maximum_occurrences": 3,
+  "requirements": {
+    "minimum_day": 5,
+    "minimum_roster": 3,
+    "terrain": "any",
+    "time": "night"
+  },
+  "participants": [
+    {
+      "id": "newcomer",
+      "query": "newest",
+      "maximum_service": 3
+    },
+    {
+      "id": "server",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "first_supper_opening",
+    "first_supper_decision"
+  ],
+  "choices": [
+    {
+      "id": "sit",
+      "label": "That place is yours. Sit and eat.",
+      "text": "{newcomer} sits. The nearest man tells him to pass the bread, which gives him something comprehensible to do. By the end of the meal he refuses to get up for a fellow who wants to reach over him. {server} tells the man to go round.",
+      "effects": [
+        {
+          "id": "mood_small_up",
+          "actor": "newcomer"
+        }
+      ]
+    },
+    {
+      "id": "serve",
+      "label": "Help with the bowls, then take that place.",
+      "text": "The two bowls find their owners. {newcomer} comes back for his and discovers that {server} has kept the seat empty by putting the ladle on it. He moves it carefully. Somebody asks whether the ladle has been promoted out of the serving line.",
+      "effects": []
+    }
+  ],
+  "template": "first_supper",
+  "tone": "warm",
+  "length": "short",
+  "review": {
+    "brief": "A recent hire waits for permission to eat; choose a seat or a practical serving duty.",
+    "status": "sampled",
+    "reviewer": "Codex targeted follow-up, 3 November 2026",
+    "notes": "Targeted response to docs/PROSE_REVIEW_0_15_6.md. Complete branches and conditional compositions checked; only prose and this editorial metadata are revised. Existing selectors, freshness, tokens and effects are preserved. Source/rendered qualification is recorded in the 0.15.7 receipt; human prose acceptance remains open."
+  },
+  "freshness": {
+    "actor": "newcomer",
+    "maximum_service": 3
+  }
+}

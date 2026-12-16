@@ -1,0 +1,87 @@
+{
+  "schema_version": 2,
+  "id": "event.ne_road_sins",
+  "state_prefix": "NE076.sins",
+  "title": "A Stone for Every Sin",
+  "image": "gfx/ui/events/ne_road_sins.png",
+  "weight": 2,
+  "text": "The confessor carries a sack of river stones. For every confession he hears, he sets one beside the road. %brother% asks what happens when the sack is empty. The old man looks at the company and says he has brought another.\n\nThere is no altar, no painted sign, and no claim that the stones have any special power. The confessor says that a man who has carried a thing too long may find it useful to put something down. He asks fifty crowns for his food and travel. It is either an honest fee or an unusually modest fraud.\n\n%brother% has been poor company lately. He rolls a little stone between his fingers and watches the old man make room on a fallen trunk. %witness% waits by the baggage, taking care to be too far away to hear.",
+  "schedule": {
+    "key": "sins",
+    "minimum_day": 25,
+    "cooldown_days": 90,
+    "maximum_occurrences": 2
+  },
+  "setting": {},
+  "actors": [
+    {
+      "id": "brother",
+      "profile": "troubled",
+      "without_trait": "unburdened"
+    },
+    {
+      "id": "witness",
+      "profile": "brother"
+    }
+  ],
+  "choices": [
+    {
+      "id": "Private",
+      "label": "Fifty crowns. Let him speak in private.",
+      "text": "You put the money down and lead the others away. The conversation lasts long enough for the fire to need tending. When %brother% returns, the stone is no longer in his hand.\n\nHe does not tell you what was said. You do not ask. Unburdened gives him three Resolve. Whatever he laid down has not ceased to exist; it has simply become something he can walk without carrying in both hands.",
+      "requires": {
+        "crowns": 50
+      },
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "crowns",
+          "amount": -50
+        },
+        {
+          "type": "AddTrait",
+          "actor": "brother",
+          "trait": "unburdened"
+        },
+        {
+          "type": "Mood",
+          "actor": "brother",
+          "amount": 0.35,
+          "reason": "Spoke privately with a roadside confessor"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "brother",
+          "key": "confession",
+          "memory": "Spoke privately with a roadside confessor after the captain gave him time and privacy. He returned unburdened, with three additional Resolve."
+        }
+      ]
+    },
+    {
+      "id": "Together",
+      "label": "Sit with us. Say what may help all of us.",
+      "text": "The old man talks about roads which divide, debts which cannot be paid, and the difficulty of forgiving a man who is still alive to be annoying. The company listens with varying degrees of attention.\n\nNo confessions are demanded. By the end, a few men have spoken more honestly than they intended. The old man leaves a stone beside the fire. Nobody throws it away.",
+      "effects": [
+        {
+          "type": "MoodAll",
+          "amount": 0.15,
+          "reason": "Heard a roadside confessor beside the company fire"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "brother",
+          "key": "heard",
+          "memory": "Listened with the company as a roadside confessor spoke about burdens, debts, and living with other men."
+        }
+      ]
+    },
+    {
+      "id": "Away",
+      "label": "Keep your stones. We have enough to carry.",
+      "text": "The old man closes his sack. He does not ask for payment or defend the worth of his profession. %brother% puts his little stone down beside the road before following the column.\n\nIt is difficult to tell whether this has helped. You leave the question where he left the stone."
+    }
+  ],
+  "template": "road_adventure"
+}

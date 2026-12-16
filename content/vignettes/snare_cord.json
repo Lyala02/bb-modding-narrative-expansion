@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_snare_cord",
+  "title": "The Cord on the Pack",
+  "image": "gfx/ui/events/ne_count_the_packs.png",
+  "rarity": "common",
+  "family": "camp_stores",
+  "tags": [
+    "camp",
+    "forest",
+    "kit"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 11,
+    "minimum_roster": 2,
+    "terrain": "forest",
+    "time": "day"
+  },
+  "participants": [
+    {
+      "id": "hunter",
+      "query": "any",
+      "backgrounds": [
+        "background.hunter"
+      ]
+    },
+    {
+      "id": "poacher",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "snare_cord_opening",
+    "snare_cord_decision"
+  ],
+  "choices": [
+    {
+      "id": "cut",
+      "label": "Cut it. The pack needs to move.",
+      "text": "{hunter} cuts beside the knot and lifts the pack onto the cart. {poacher} gathers the shortened line and holds it against his arm, measuring what remains.\n\n\"Still cord,\" {hunter} says.\n\n\"It was a snare,\" {poacher} answers. He puts it away somewhere that does not hold up the load.",
+      "effects": []
+    },
+    {
+      "id": "untie",
+      "label": "Untie it. We can wait for one knot.",
+      "text": "You take the pack while {poacher} loosens the loop. He works it free with a twig and winds the whole line around his hand.\n\n{hunter} loads the pack. Before turning away, he asks to see where the snare will ride this time. {poacher} puts it inside his coat.",
+      "effects": []
+    }
+  ],
+  "template": "snare_cord",
+  "tone": "tense",
+  "length": "short",
+  "review": {
+    "brief": "A hunter recognizes useful snare cord but needs a load moved. The owner is merely a company brother with a snare, not a required second poacher specialist.",
+    "status": "sampled",
+    "reviewer": "Codex editorial revision; independent root review pending",
+    "notes": "Complete prompt and both outcomes rewritten from the implementation candidate. Native acceptance and human taste remain unclaimed."
+  }
+}

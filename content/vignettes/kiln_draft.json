@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_kiln_draft",
+  "title": "A Draught Through the Kiln",
+  "image": "gfx/ui/events/ne_road_kiln.png",
+  "rarity": "common",
+  "family": "terrain_shelter",
+  "tags": [
+    "travel",
+    "mountains",
+    "background_work"
+  ],
+  "cooldown_days": 130,
+  "maximum_occurrences": 3,
+  "requirements": {
+    "minimum_day": 5,
+    "minimum_roster": 2,
+    "terrain": "mountains",
+    "time": "any",
+    "location": "wilderness"
+  },
+  "participants": [
+    {
+      "id": "miner",
+      "query": "any",
+      "backgrounds": [
+        "background.miner"
+      ]
+    },
+    {
+      "id": "scout",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "kiln_draft_opening",
+    "kiln_draft_decision"
+  ],
+  "choices": [
+    {
+      "id": "entrance",
+      "label": "Keep the load at the entrance. Nobody goes farther in.",
+      "text": "The packs fit beneath the lip. {miner} sets a branch across the unsafe opening. The first man ducking in to shelter finds every safe place occupied by baggage. {scout} helps pull his coat free, then stands outside with him. The miner says nothing, which makes it worse.",
+      "effects": []
+    },
+    {
+      "id": "outside",
+      "label": "Stay outside. Shelter the load against the wall.",
+      "text": "The load goes beside the outer wall. {miner} checks above while {scout} spreads the cover. The scout leaves the arch in view and asks the next man whether he likes it. Told it looks dry, he directs him to the miner for a second opinion.",
+      "effects": []
+    }
+  ],
+  "template": "kiln_draft",
+  "tone": "mundane",
+  "length": "short",
+  "review": {
+    "brief": "A miner checks a disused kiln proposed as a rain shelter; keep to its sound entrance or remain outside.",
+    "status": "sampled",
+    "reviewer": "Codex editorial rewrite, 2 November 2026",
+    "notes": "Revised from the 2 November full-library assessment. Source and rendered checks are recorded in the new delivery receipt; historical R6 reviews do not certify these words. Human taste remains separate."
+  }
+}

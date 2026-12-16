@@ -1,0 +1,227 @@
+{
+  "schema_version": 2,
+  "template": "road_company",
+  "id": "event.ne_081_rope_meeting",
+  "state_prefix": "NE081.Scene.rope_meeting",
+  "title": "The Rope Above the Ruts",
+  "image": "gfx/ui/events/ne_081_rope_meeting.png",
+  "weight": 2,
+  "text": "A rope hangs above the road, tied between two wagons with wheels of different sizes. The man upon it steps over a split in the hemp while the master below explains that nothing in the performance is dangerous. A boy is filling the hollow underneath with straw.\n\nYour men have stopped pretending they are only waiting for the traffic to clear. Beyond the wagons a woman counts juggling pins, a bear refuses its stool, and somebody is trying to persuade a kettle to boil without enough firewood. The ropewalker asks the boy for another peg, then asks the master whether this morning will count toward the money he is owed.\n\nThe answer is lost beneath an announcement that the company of wonders welcomes all honest travelers. The master looks at your weapons and adds that other travelers are welcome as well.",
+  "schedule": {
+    "key": "rope_meeting",
+    "minimum_day": 15,
+    "maximum_occurrences": 1,
+    "cooldown_days": 40
+  },
+  "setting": {
+    "terrain": "road",
+    "time": "day",
+    "minimum_roster": 4,
+    "near_settlement": 5,
+    "background": "caravan_ropewalker"
+  },
+  "actors": [],
+  "choices": [
+    {
+      "id": "Show",
+      "label": "Sixty crowns. Let us see what they can do.",
+      "text": "The master announces three feats of impossible danger. Two turn out to involve a stool. The third belongs to Wenzel, the man upon the rope, who steps over a bad splice while pretending not to have seen it. Your men applaud with the embarrassing relief of people who paid to be frightened.\n\nAfterward Wenzel asks about your company. Four hundred crowns would release him from his agreement with the master. He can throw, mend and march. He would prefer a trade where the man in charge admits when the work is dangerous.",
+      "next": true,
+      "requires": {
+        "crowns": 60
+      }
+    },
+    {
+      "id": "Repair",
+      "label": "Four tools for the rigging. Then put on your show.",
+      "text": "Wenzel inspects your spare fittings and immediately finds work for them. He and your men make the pole sound enough to disappoint the master, who had been describing its wobble as part of the act.\n\nThe performance earns its applause. When it is finished Wenzel asks if you need another pair of hands. Your help has put the master in an unusually generous mood: three hundred crowns will settle the man's departure. He asks the ordinary wage after that.",
+      "next": true,
+      "requires": {
+        "tools": 4
+      }
+    },
+    {
+      "id": "Talk",
+      "label": "Ask the man above the wagons why he stays up there.",
+      "text": "'Fewer errands,' Wenzel says. He comes down anyway and spends the next several minutes packing other people's belongings. The rope was his work, the mended canvas is his work, and the wagon that brought it all belongs to somebody else.\n\nHe can leave for four hundred crowns. He has handled throwing knives and long roads, though he does not pretend that applause is the same as a battle. You tell him that mercenaries also carry other men's belongings. He asks whether they at least get paid for it.",
+      "next": true
+    },
+    {
+      "id": "Leave",
+      "label": "Clear the road. We cannot stop.",
+      "text": "The rope comes down with an efficiency the performance lacked. A boy carries the stool away before the bear has decided whether to use it. Your company passes between the wagons, each man looking back as though he alone has resisted the temptation to linger."
+    },
+    {
+      "id": "HireShow",
+      "label": "Hire Wenzel: 400 crowns, plus 60 for the show.",
+      "text": "Wenzel counts the coins into the master's hand. The master begins listing everything the troupe has done for him. Wenzel agrees with each item while untying a bundle which somebody else has already packed twice its proper weight.\n\nHe leaves the balancing pole with the boy and takes his own needle from the rigging. Your men make room beside the baggage. Before the wagons are out of sight, he has found a loose strap to mend and asked when the company pays.",
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "crowns",
+          "amount": -60
+        },
+        {
+          "type": "MoodAll",
+          "amount": 0.2,
+          "reason": "Enjoyed the wagon circus"
+        },
+        {
+          "type": "Resource",
+          "resource": "crowns",
+          "amount": -400
+        },
+        {
+          "type": "Recruit",
+          "actor": "recruit",
+          "background": "caravan_ropewalker",
+          "name": "Wenzel",
+          "title": "Caravan Ropewalker"
+        },
+        {
+          "type": "Specialist",
+          "actor": "recruit",
+          "profession": "ropewalker"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "recruit",
+          "key": "joined",
+          "memory": "Left a traveling troupe and joined the company as its caravan ropewalker."
+        }
+      ],
+      "from": "Show",
+      "requires": {
+        "crowns": 460
+      }
+    },
+    {
+      "id": "FarewellShow",
+      "label": "Keep your road. We have our own.",
+      "text": "Wenzel climbs back onto the wagon to finish securing the load. The master announces the departure twice before anyone moves. Your men retrieve their packs with the air of an audience which has remembered it also has work to do.\n\nAt the bend you look back. The boy is walking the lowered rope while Wenzel watches from beside it. The master has already begun describing the danger.",
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "crowns",
+          "amount": -60
+        },
+        {
+          "type": "MoodAll",
+          "amount": 0.2,
+          "reason": "Enjoyed the wagon circus"
+        }
+      ],
+      "from": "Show"
+    },
+    {
+      "id": "HireRepair",
+      "label": "Hire Wenzel: 300 crowns and four tools for the rigging.",
+      "text": "Wenzel counts the coins into the master's hand. The master begins listing everything the troupe has done for him. Wenzel agrees with each item while untying a bundle which somebody else has already packed twice its proper weight.\n\nHe leaves the balancing pole with the boy and takes his own needle from the rigging. Your men make room beside the baggage. Before the wagons are out of sight, he has found a loose strap to mend and asked when the company pays.",
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "tools",
+          "amount": -4
+        },
+        {
+          "type": "MoodAll",
+          "amount": 0.1,
+          "reason": "Helped repair the circus rigging"
+        },
+        {
+          "type": "Resource",
+          "resource": "crowns",
+          "amount": -300
+        },
+        {
+          "type": "Recruit",
+          "actor": "recruit",
+          "background": "caravan_ropewalker",
+          "name": "Wenzel",
+          "title": "Caravan Ropewalker"
+        },
+        {
+          "type": "Specialist",
+          "actor": "recruit",
+          "profession": "ropewalker"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "recruit",
+          "key": "joined",
+          "memory": "Left a traveling troupe and joined the company as its caravan ropewalker."
+        }
+      ],
+      "from": "Repair",
+      "requires": {
+        "crowns": 300
+      }
+    },
+    {
+      "id": "FarewellRepair",
+      "label": "Keep your road. We have our own.",
+      "text": "Wenzel climbs back onto the wagon to finish securing the load. The master announces the departure twice before anyone moves. Your men retrieve their packs with the air of an audience which has remembered it also has work to do.\n\nAt the bend you look back. The boy is walking the lowered rope while Wenzel watches from beside it. The master has already begun describing the danger.",
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "tools",
+          "amount": -4
+        },
+        {
+          "type": "MoodAll",
+          "amount": 0.1,
+          "reason": "Helped repair the circus rigging"
+        }
+      ],
+      "from": "Repair"
+    },
+    {
+      "id": "HireTalk",
+      "label": "400 crowns. Wenzel, take a place under our banner.",
+      "text": "Wenzel counts the coins into the master's hand. The master begins listing everything the troupe has done for him. Wenzel agrees with each item while untying a bundle which somebody else has already packed twice its proper weight.\n\nHe leaves the balancing pole with the boy and takes his own needle from the rigging. Your men make room beside the baggage. Before the wagons are out of sight, he has found a loose strap to mend and asked when the company pays.",
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "crowns",
+          "amount": -400
+        },
+        {
+          "type": "Recruit",
+          "actor": "recruit",
+          "background": "caravan_ropewalker",
+          "name": "Wenzel",
+          "title": "Caravan Ropewalker"
+        },
+        {
+          "type": "Specialist",
+          "actor": "recruit",
+          "profession": "ropewalker"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "recruit",
+          "key": "joined",
+          "memory": "Left a traveling troupe and joined the company as its caravan ropewalker."
+        }
+      ],
+      "from": "Talk",
+      "requires": {
+        "crowns": 400
+      }
+    },
+    {
+      "id": "FarewellTalk",
+      "label": "Keep your road. We have our own.",
+      "text": "Wenzel climbs back onto the wagon to finish securing the load. The master announces the departure twice before anyone moves. Your men retrieve their packs with the air of an audience which has remembered it also has work to do.\n\nAt the bend you look back. The boy is walking the lowered rope while Wenzel watches from beside it. The master has already begun describing the danger.",
+      "from": "Talk"
+    }
+  ],
+  "when": "CompanyWhen",
+  "on_enter": "CompanyPrepare",
+  "on_choice": "CompanyChoice",
+  "on_preflight": "CompanyPreflight",
+  "pack": "Backgrounds"
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "template": "persistent_story",
+  "id": "event.ne_account_miller",
+  "state_prefix": "NE0116.Account.miller",
+  "title": "The Posted Account",
+  "image": "gfx/ui/events/ne_road_letter.png",
+  "weight": 15,
+  "text": "The carrier has answered in his own cramped hand, with the clerk's signature beneath it. He used your company's name because the miller would not otherwise receive a load from a stranger. He cannot explain the disputed weight; he says he passed the sacks on as they were given to him.\n\nHe had promised his sister part of the carrying fee and had no other work waiting. He was afraid of being turned away with the load. Now the miller means to post his name along with your company's denial.\n\nThe clerk has enclosed two drafts. One names the carrier and his admission. The other clears your company but says only that the claim concerns a different man.\n\n%witness% reads the carrier's last line aloud: \"Please leave my sister out of it. She has never heard of your captain.\"\n\nThe messenger says the miller will accept either draft, provided someone finally sends one back.",
+  "chain": {
+    "id": "posted_account",
+    "stage": "post_miller",
+    "delay_days": 1
+  },
+  "conditions": [
+    {
+      "type": "Unpaused"
+    },
+    {
+      "type": "Travelling"
+    },
+    {
+      "type": "CompanyPresent"
+    },
+    {
+      "type": "MinimumDay",
+      "day": 12
+    },
+    {
+      "type": "HasActor",
+      "actor": "witness"
+    }
+  ],
+  "actors": [
+    {
+      "id": "witness",
+      "select": {
+        "type": "FirstWithoutTrait",
+        "trait": "ruthless",
+        "fallback": true
+      }
+    }
+  ],
+  "choices": [
+    {
+      "id": "NameTheMen",
+      "outcome": "NE0116.Account.NamesShortage",
+      "label": "Name the carrier and his admission. Leave his sister out.",
+      "text": "You select the draft naming the carrier and strike out the reason he gave for using your name. The notice records his false claim to speak for the company, leaving the disputed weight for the clerk to examine. His sister will not be made to answer for either.\n\n%witness% seals it. The messenger puts it in the dry inner pocket of his bag, apart from the carrier's letter.",
+      "close": "Onward.",
+      "requires": [],
+      "effects": [],
+      "transition": {
+        "stage": "post_miller",
+        "status": "success",
+        "postpone": false
+      }
+    },
+    {
+      "id": "LeaveBoard",
+      "outcome": "NE0116.Account.MillerCompany",
+      "label": "Clear the company. Let the clerk settle with the carrier privately.",
+      "text": "You choose the draft that clears your company without naming the carrier. A separate line asks the clerk to hear what restitution the man can actually make. You promise no coin or work on his behalf.\n\nThe messenger says the miller will complain that the notice tells only half the story. %witness% gives him both letters. \"Then take him the other half by hand.\"",
+      "close": "Onward.",
+      "requires": [],
+      "effects": [],
+      "transition": {
+        "stage": "post_miller",
+        "status": "success",
+        "postpone": false
+      }
+    },
+    {
+      "id": "DropName",
+      "outcome": "NE0116.Account.DropName",
+      "label": "Withdraw our reply. We are finished with this.",
+      "text": "You tell the messenger to return the carrier's admission to the clerk, but send neither public draft. The clerk can correct his records from the evidence he now has.\n\n%witness% keeps a copy of the letter that names your company. If the dispute comes back, at least it will not begin with the same unanswered question.",
+      "close": "Onward.",
+      "requires": [],
+      "effects": [],
+      "transition": {
+        "stage": "post_miller",
+        "status": "abandoned",
+        "postpone": false
+      }
+    }
+  ]
+}

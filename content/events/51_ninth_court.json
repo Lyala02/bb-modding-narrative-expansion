@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "template": "persistent_story",
+  "id": "event.ne_ninth_court",
+  "state_prefix": "NE075.Event.ninth_seat.court",
+  "title": "The Court of Nine",
+  "image": "gfx/ui/events/ne_ninth_court.png",
+  "weight": 15,
+  "text": "The mountain path ends in a ring of stone seats. Snow lies on the ledge and in the cracks around them. The seats are bare. Below each one a narrow groove leads toward the ninth place.\n\nThe men recognise the arrangement from the rubbing. One says it is a way of passing on a trade. Another says the old courts made men speak until the truth came out. The man beside the ninth seat asks what happens if a man has nothing worth teaching. Nobody finds a good answer quickly enough.\n\nA veteran lays his gloves on a seat. He would spare him a few mistakes if it can be done. Another hopes there is something here that can take a certain night out of his head. They joke about which of their habits the ninth man should refuse.\n\nThen the cold moves through the stone beneath their hands, and the jokes stop.\n\nThere is no voice. There is no agreement about what the marks mean. The pilgrim said all nine returned, then admitted the end of his account was missing. Nothing here settles that omission. The men wait for your word; you cannot tell them what the rite will take.",
+  "chain": {
+    "id": "ninth_seat",
+    "stage": "court",
+    "delay_days": 3
+  },
+  "actors": [],
+  "choices": [
+    {
+      "id": "Accept",
+      "outcome": "NE075.Accepted",
+      "label": "Begin the rite. All eight may be lost.",
+      "text": "[img]gfx/ui/events/ne_ninth_dawn.png[/img]They sit. You ask the first man to speak of something he learned. He begins with an ordinary summer's work. Another remembers a wet road, another the sound a boar makes before it charges.\n\nThe words overlap. You raise your hand to quiet them and find that you cannot pick out which voice to address.\n\nFor a moment the ninth man is laughing in eight different ways.\n\nThen the chairs are empty.\n\nThere are eight small heaps of clothes and weapons. You count them, and count them again, as though arithmetic might improve the result. The ninth man is on his knees. He ties a fallen strap with a dead man's hands.\n\nBelow the mountain someone asks where his tent mate is. You find that the answer will not come out in one piece.\n\nAt night the ninth man wakes to make room beside him. He calls the watch by a name nobody living should answer to. You wait for the reply, and find that sleep will not return.",
+      "close": "Leave nine places in memory.",
+      "requires": [],
+      "effects": [],
+      "transition": {
+        "stage": "court",
+        "status": "success",
+        "postpone": false
+      }
+    },
+    {
+      "id": "Leave",
+      "outcome": "NE075.WalkedAway",
+      "label": "Get up. We are leaving.",
+      "text": "Nobody argues. You pick up the gloves and put them in their owner's hands. He holds them for a while before remembering to put them on.\n\nAt the foot of the mountain the ninth man asks whether they should have tried. A veteran tells him to carry the kettle and learn something useful. The reply is rough enough to restore ordinary conversation.\n\nNine men have come down. You let someone else count them a second time.",
+      "close": "Count them at the foot of the mountain.",
+      "requires": [],
+      "effects": [],
+      "transition": {
+        "stage": "court",
+        "status": "abandoned",
+        "postpone": false
+      }
+    }
+  ]
+}

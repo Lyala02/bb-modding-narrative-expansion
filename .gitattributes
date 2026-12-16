@@ -1,0 +1,18 @@
+* text=auto eol=lf
+
+*.png binary
+*.zip binary
+
+# Preserve release, provenance and validation bytes in fresh checkouts.
+/assets-source/** -text whitespace=blank-at-eol,space-before-tab,cr-at-eol
+/content/** -text whitespace=blank-at-eol,space-before-tab,cr-at-eol
+/mod/** -text whitespace=blank-at-eol,space-before-tab,cr-at-eol
+/modder/** -text whitespace=blank-at-eol,space-before-tab,cr-at-eol
+/release/** -text whitespace=blank-at-eol,space-before-tab,cr-at-eol
+/tests/** -text whitespace=blank-at-eol,space-before-tab,cr-at-eol
+/tools/** -text whitespace=blank-at-eol,space-before-tab,cr-at-eol
+
+# The player guide's source manifest binds these documentation inputs.
+/CONTENT_FORMAT.md -text
+/docs/ART.md -text
+/docs/LORE_MAP.md -text

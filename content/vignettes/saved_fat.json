@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_saved_fat",
+  "title": "The Saved Fat",
+  "image": "gfx/ui/events/ne_0115_quiet_roof.png",
+  "rarity": "common",
+  "family": "civil_boundary",
+  "tags": [
+    "settlement",
+    "tavern",
+    "food"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 8,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "night",
+    "location": "settlement"
+  },
+  "participants": [
+    {
+      "id": "payer",
+      "query": "any"
+    },
+    {
+      "id": "mate",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "saved_fat_opening",
+    "saved_fat_decision"
+  ],
+  "choices": [
+    {
+      "id": "pay",
+      "label": "Pay for the fat and jug. (20 crowns)",
+      "text": "You put twenty crowns on the table. The landlady counts them, takes away the jug and sets down two wooden cups.\n\n{mate} tests his cup against the table before filling it. {payer} asks whether they may eat the bread.\n\n\"Yes,\" she says. \"That is what I brought it for.\"",
+      "effects": [
+        {
+          "id": "lose_crowns_small"
+        }
+      ]
+    },
+    {
+      "id": "wagon",
+      "label": "Finish outside.",
+      "text": "{payer} wraps the bacon in his own cloth. {mate} leaves the jug where it stands and follows him to the wagon.\n\nThe landlady shuts the door behind them. {mate} tears the bacon in half and hands over the larger piece.\n\n\"Next inn,\" {payer} says, \"we ask about the pan first.\"",
+      "effects": []
+    }
+  ],
+  "template": "saved_fat",
+  "tone": "wry",
+  "length": "short",
+  "review": {
+    "brief": "A spoiled pan of reserved cooking fat and accidental jug damage leave a choice between a stated payment and leaving the inn; both named brothers remain company members.",
+    "status": "sampled",
+    "reviewer": "Codex editorial revision; independent root review pending",
+    "notes": "Complete prompt and both outcomes rewritten from the implementation candidate. Native acceptance and human taste remain unclaimed."
+  }
+}

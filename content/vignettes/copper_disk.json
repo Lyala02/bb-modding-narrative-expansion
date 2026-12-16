@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_copper_disk",
+  "title": "The Copper Disk",
+  "image": "gfx/ui/events/ne_road_copper.png",
+  "rarity": "common",
+  "family": "practice_order",
+  "tags": [
+    "practice",
+    "wilderness"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 9,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "day",
+    "location": "wilderness"
+  },
+  "participants": [
+    {
+      "id": "archer",
+      "query": "any",
+      "equipment": "ranged"
+    },
+    {
+      "id": "witness",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "copper_disk_opening",
+    "copper_disk_decision"
+  ],
+  "choices": [
+    {
+      "id": "pay",
+      "label": "Buy the disk for his target. (20 crowns)",
+      "text": "The farmer pockets the crowns and gets behind you. {archer} takes his shot. The disk jumps on the nail; a fresh groove runs across its edge.\n\nThe farmer pries it loose with {witness}'s knife and turns it in the light.\n\n\"I can still hang that,\" he says.\n\n{archer} asks whether a second shot costs another twenty. The farmer takes the disk away.",
+      "effects": [
+        {
+          "id": "lose_crowns_small"
+        }
+      ]
+    },
+    {
+      "id": "down",
+      "label": "Remove the disk. He can shoot bare wood.",
+      "text": "You hold the disk flat while {witness} works the nail out. The farmer takes it, checks both sides and steps away.\n\n{archer} shoots the bare post. The farmer watches the new mark appear, then looks at the disk in his hand and goes back to his field. {witness} retrieves his knife before anyone makes another target of it.",
+      "effects": []
+    }
+  ],
+  "template": "copper_disk",
+  "tone": "mundane",
+  "length": "short",
+  "review": {
+    "brief": "A farmer asks a stated price before a ranged brother risks damaging his marker. Generic ranged wording works for bows and crossbows without inventing equipped weapon types.",
+    "status": "sampled",
+    "reviewer": "Codex editorial revision; independent root review pending",
+    "notes": "Complete prompt and both outcomes rewritten from the implementation candidate. Native acceptance and human taste remain unclaimed."
+  }
+}

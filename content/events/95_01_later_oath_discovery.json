@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "template": "persistent_story",
+  "id": "event.ne_later_oath_discovery",
+  "state_prefix": "NE0118.LaterOath.discovery",
+  "title": "What the Lane Heard",
+  "image": "gfx/ui/events/ne_road_letter.png",
+  "weight": 2,
+  "text": "The drover puts a printed blade-in-stone on your baggage. Under the picture, a young collector promises a road to the mountain spring and the favour of the stone to those who give enough. Your company apparently stands behind both.\n\n\"My nephew,\" the drover says. \"His mother sent me.\"\n\nThe lad has collected from three villages. He is on his way to a fourth. The drover points out the list of promised blessings with the embarrassed accuracy of a man who has heard each one explained at home.\n\n%witness% fetches the company's account. %oath_fact%\n\nThe paper also says a king owes you a debt. Asked which king, the drover says the printer did not charge extra for that part.\n\n\"If I tell the boy to stop, I never understood the venture. His mother has stopped understanding it as well. We would like him home before the donors go up to see the road.\"\n\nHe offers you the sheet. There is another beneath it, and another beneath that. The boy has spent good money making the promise difficult to lose.",
+  "chain": {
+    "id": "later_oath",
+    "stage": "discovery",
+    "delay_days": 0
+  },
+  "conditions": [
+    {
+      "type": "Unpaused"
+    },
+    {
+      "type": "Travelling"
+    },
+    {
+      "type": "CompanyPresent"
+    },
+    {
+      "type": "MinimumDay",
+      "day": 24
+    },
+    {
+      "type": "HasActor",
+      "actor": "witness"
+    }
+  ],
+  "actors": [
+    {
+      "id": "witness",
+      "select": {
+        "type": "FirstWithoutTrait",
+        "trait": "ruthless",
+        "fallback": true
+      }
+    }
+  ],
+  "choices": [
+    {
+      "id": "Correct",
+      "outcome": "NE0118.LaterOath.Correct",
+      "label": "Send a warning. He is not collecting in our name.",
+      "text": "%witness% writes that the company authorized neither the collection nor its promises. The drover asks for two copies, one for the boy and one for his mother.\n\nYou have him read the warning back. He gives the king's debt a particularly bitter emphasis. When he leaves, he takes every printed sheet with him. Your brother watches them go and remarks that the printer, at least, seems to have been paid.",
+      "close": "Onward.",
+      "requires": [],
+      "effects": [],
+      "transition": {
+        "stage": "book",
+        "status": "waiting",
+        "postpone": false
+      }
+    },
+    {
+      "id": "WalkOff",
+      "outcome": "NE0118.LaterOath.WalkOff",
+      "label": "We have no road to sell. Deal with your own nephew.",
+      "text": "You tell him the company has no road to sell. He asks permission to repeat that answer and receives it.\n\nHe folds the picture inward. Beneath the blade the names of three villages disappear into the crease. Before leaving, he asks how you would make the boy believe you. You tell him that question seems to be the boy's trade. He puts the papers away without finding it funny.",
+      "close": "Onward.",
+      "requires": [],
+      "effects": [],
+      "transition": {
+        "stage": "discovery",
+        "status": "abandoned",
+        "postpone": false
+      }
+    }
+  ]
+}

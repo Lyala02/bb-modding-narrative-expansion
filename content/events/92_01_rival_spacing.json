@@ -1,0 +1,45 @@
+{
+  "schema_version": 2,
+  "template": "road_company",
+  "id": "event.ne_rival_spacing",
+  "state_prefix": "NE0115.Rival.rival_spacing",
+  "title": "A Name Across the Fire",
+  "image": "gfx/ui/events/ne_081_new_banner.png",
+  "weight": 2,
+  "text": "A man from %living_company% is explaining a point with a strip of boot leather. He stops when %spokesman% comes near, then resumes a little louder.\n\n\"Three holes. Count them. He sold me a strap with two.\"\n\nHis companion says an armed company passing within earshot might have concerns beyond his buckle. The man looks up at your banner and moves along the log.\n\n\"What should I call your company?\"\n\n\"Ask him before you borrow anything,\" the companion says.\n\nThe offered space is beside a boot with its fastening in pieces. %spokesman% looks to you. The stranger puts the leather down and makes an attempt to look like a man interested in mercenary affairs.",
+  "schedule": {
+    "key": "rival_spacing",
+    "family": "company",
+    "minimum_day": 5,
+    "cooldown_days": 30,
+    "maximum_occurrences": 1
+  },
+  "setting": {
+    "terrain": "road",
+    "time": "night",
+    "minimum_roster": 2
+  },
+  "actors": [
+    {
+      "id": "spokesman",
+      "profile": "brother"
+    }
+  ],
+  "choices": [
+    {
+      "id": "Introduce",
+      "label": "Introduce the company.",
+      "text": "You give the name: %player_company%. The man repeats it, then introduces %living_company% with considerably less dignity than he intended. He is sitting on the missing piece of leather.\n\n%spokesman% takes the offered place. The companion asks whether your company has a rule about lending kit. Before he can answer, the owner of the boot says this is a question about a dishonest strap seller. He has two witnesses now and means to use them."
+    },
+    {
+      "id": "KeepMoving",
+      "label": "Keep moving.",
+      "text": "You call %spokesman% on. The man on the log lifts his boot clear of the path.\n\n\"They had somewhere to be,\" his companion says.\n\n\"So did I before the strap broke.\"\n\nThe argument follows you for a few paces. Your brother checks his own fastening without stopping, then catches you looking and pretends to brush dust from it."
+    }
+  ],
+  "when": "RivalWhen",
+  "on_enter": "RivalPrepare",
+  "on_preflight": "RivalPreflight",
+  "on_choice": "RivalChoice",
+  "on_result": "RivalResult"
+}

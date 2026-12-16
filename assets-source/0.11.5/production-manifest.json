@@ -1,0 +1,92 @@
+{
+  "version": "0.11.5",
+  "kind": "pending-review",
+  "tool": "built-in image_gen",
+  "prompts_sha256": "ed331cb26614f0affef723aae2df7adefebdd24392b39013c19581dacede0e80",
+  "assets": [
+    {
+      "master": "assets-source/0.11.5/masters/market_corner.png",
+      "master_sha256": "93b9530feb77d9b0bd054c8ad90f0f276c700ec2c99f6dcdad4295a48afd507c",
+      "file": "mod/gfx/ui/events/ne_0115_market_corner.png",
+      "sha256": "55c95108a9dcacba737057fdbbf68dda829ea1bf10d9777d1ff41bf03254dc3e",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.11.5/masters/shoe_nails.png",
+      "master_sha256": "5470e4f7a9e1bf4ca74ed5a7e973928cc045e4d1b64e2aef94cd4033f9bd2d99",
+      "file": "mod/gfx/ui/events/ne_0115_shoe_nails.png",
+      "sha256": "ce5461409f0ffb1cc13eb9f49d5d3d1f223de2944a747811830504628a1f0f48",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.11.5/masters/parcel_seal.png",
+      "master_sha256": "1e01e810695c61d74af19b601a8de90ef6927fe12bf7a2cdb88c305ae3484005",
+      "file": "mod/gfx/ui/events/ne_0115_parcel_seal.png",
+      "sha256": "ba924247a04d5512e86f0f8b11e0bff4cc9bf2728b0085bd61de3aff0666fe4d",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.11.5/masters/quiet_roof.png",
+      "master_sha256": "50caa8dbba703b90121f65a1a5e6ae39b111f79bfc1187666859fb87b2920a24",
+      "file": "mod/gfx/ui/events/ne_0115_quiet_roof.png",
+      "sha256": "40d782b0c6383e466c48f84321e3579bee1fe1e32b97d70707c21eca9a2f332a",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.11.5/masters/oven_door.png",
+      "master_sha256": "904b79f32702c7805bc51ac57182b60702c2c375bc93d09d021be62059ac9572",
+      "file": "mod/gfx/ui/events/ne_0115_oven_door.png",
+      "sha256": "d7fb13e5d7363b99899fc2cbe7fbc1a65902dab6a8e98fbb6840e155957a1c36",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.11.5/masters/practice_audience.png",
+      "master_sha256": "1710e937229ebfbf17b82f790f0e51805afb60548ae9f3f77f39d9fcbcac75a5",
+      "file": "mod/gfx/ui/events/ne_0115_practice_audience.png",
+      "sha256": "72974f78895cbdda8387f261038e6dfad8ae81aa059b1f1e0cb06c844a5fadfa",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.11.5/masters/board_piece.png",
+      "master_sha256": "75b74a6b77c8cbc4b49190adc7470295cb4e51985e48fae7cd54a93c0dc95d7d",
+      "file": "mod/gfx/ui/events/ne_0115_board_piece.png",
+      "sha256": "f260ec9b6c4ae09f81d3adba3330eae7c1bedfb3a72a156302771c7bede8912d",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.11.5/masters/survey_book.png",
+      "master_sha256": "b5d483f8e3c30c03f2dd96ce32f20d34a8775d55f15f400d4d0b6c4c997f0c6f",
+      "file": "mod/gfx/ui/events/ne_0115_survey_book.png",
+      "sha256": "a55e1dfb6fbf0554b2847914f74a16dd521521b2625677265907aad3ceaa7092",
+      "size": [
+        210,
+        210
+      ]
+    }
+  ],
+  "packed": {
+    "sources": {},
+    "outputs": {}
+  }
+}

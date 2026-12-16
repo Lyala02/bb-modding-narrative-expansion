@@ -1,0 +1,42 @@
+{
+  "version": "0.16.0",
+  "kind": "pending-review",
+  "tool": "built-in image_gen",
+  "prompts_sha256": "1f2d3227e33b704a1e47eea5dcde544179e15ee66e8b13d441969d9486fbf979",
+  "assets": [
+    {
+      "master": "assets-source/0.16.0/masters/item_last_yew.png",
+      "master_sha256": "edb3a0a3b6a466ac3f48b9567ea6e884b3240f25f7c02b8dbbb772cbab09c641",
+      "file": "mod/gfx/ui/items/weapons/ranged/ne_last_yew.png",
+      "sha256": "2fd9c7f9872752a12cc16486f15cbd74a43b83ebef96b0ef3ad04bd40b479ac1",
+      "size": [
+        70,
+        140
+      ]
+    },
+    {
+      "master": "assets-source/0.16.0/masters/item_last_yew.png",
+      "master_sha256": "edb3a0a3b6a466ac3f48b9567ea6e884b3240f25f7c02b8dbbb772cbab09c641",
+      "file": "mod/gfx/ui/items/weapons/ranged/ne_last_yew_70x70.png",
+      "sha256": "901fc6436c4095ab348d8952c28c0e8f9c911a71757d41d0bff51eecf77c0916",
+      "size": [
+        70,
+        70
+      ]
+    },
+    {
+      "master": "assets-source/0.16.0/masters/ne_artifact_last_yew.png",
+      "master_sha256": "f5f604272322ebd796b1b1a47d09e854ba34b955f7742692b2241dee12aa4b98",
+      "file": "mod/gfx/ui/events/ne_artifact_last_yew.png",
+      "sha256": "82c5a2c7b213f15fe9ae4ae14fd84c5027dd01318235aab9180532e0a890bf98",
+      "size": [
+        210,
+        210
+      ]
+    }
+  ],
+  "packed": {
+    "sources": {},
+    "outputs": {}
+  }
+}

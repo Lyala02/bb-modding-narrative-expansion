@@ -1,0 +1,110 @@
+{
+  "content/events/013_01_sapper_recruit.json": {
+    "mechanics_sha256": "98d38fce265d273f7430a338eaa6b2b53efdba427baefd4abfa162103b799d3f",
+    "scene_words": 229,
+    "choice_words": {
+      "Hire": 94,
+      "HelpHire": 89,
+      "Leave": 57
+    }
+  },
+  "content/events/013_02_sapper_measure.json": {
+    "mechanics_sha256": "cb100a88088e6661a110a4661c2215edb5f47ce6c61571fcc1784fe36ffceec2",
+    "scene_words": 204,
+    "choice_words": {
+      "Inspect": 99,
+      "Pay": 92,
+      "Refuse": 80
+    }
+  },
+  "content/events/013_03_sapper_finale.json": {
+    "mechanics_sha256": "6c47e5d3112c7ac249580e1c75af0f79cd527b83dc8d7de7fe15df8baeebb14f",
+    "scene_words": 209,
+    "choice_words": {
+      "Brace": 106,
+      "Prop": 101,
+      "Leave": 65
+    }
+  },
+  "content/events/013_04_bailiff_hire.json": {
+    "mechanics_sha256": "ed2e1770096b889704aace2870ee8edd9c79deaa125e513204f187cbc9c9b470",
+    "scene_words": 225,
+    "choice_words": {
+      "Hire": 83,
+      "SettleHire": 84,
+      "Leave": 61
+    }
+  },
+  "content/events/013_05_bailiff_accuse.json": {
+    "mechanics_sha256": "d264f91c92d71d519dfe130150748ab06e6c006a550d4aebfd30ce20fe4a8540",
+    "scene_words": 207,
+    "choice_words": {
+      "Hear": 90,
+      "Restitution": 90,
+      "Dismiss": 73
+    }
+  },
+  "content/events/013_06_bailiff_finale.json": {
+    "mechanics_sha256": "d55ace7e7e88eed419d98f173d14da7f5367fb65b94e2ee5c2b90d6d164edb1e",
+    "scene_words": 215,
+    "choice_words": {
+      "Support": 98,
+      "Testify": 98,
+      "Decline": 80
+    }
+  },
+  "content/events/013_07_veteran_hire.json": {
+    "mechanics_sha256": "34012be325b6b17235486b72042906e384221a949f9202fa580d7daab81b7673",
+    "scene_words": 218,
+    "choice_words": {
+      "Hire": 99,
+      "ShareHire": 93,
+      "Leave": 73
+    }
+  },
+  "content/events/013_08_veteran_rear.json": {
+    "mechanics_sha256": "e1fbadfcfac9859c00bf18fd9dd128e6367ee1773167cca323792084abfb697c",
+    "scene_words": 206,
+    "choice_words": {
+      "Share": 99,
+      "Details": 80,
+      "End": 88
+    }
+  },
+  "content/events/013_09_veteran_finale.json": {
+    "mechanics_sha256": "7f3c5810b641394dfd2e4306b5351fdc2cbbae456ff1517dd23c37a7d34c1fcc",
+    "scene_words": 200,
+    "choice_words": {
+      "Remembrance": 103,
+      "Names": 91,
+      "PutAway": 72
+    }
+  },
+  "content/events/013_10_company_intro.json": {
+    "mechanics_sha256": "9c0357e36d8ff8bfbd0d491a957d615bab63cc9501c239dde02e38265f307402",
+    "scene_words": 207,
+    "choice_words": {
+      "Listen": 96,
+      "Share": 96,
+      "Part": 79
+    }
+  },
+  "content/events/013_11_company_change.json": {
+    "mechanics_sha256": "ed842195c1bc304be64e7da277e81b8b029e88043b7e7b27326214778deae6e5",
+    "scene_words": 208,
+    "choice_words": {
+      "Hear": 77,
+      "Experience": 75,
+      "Leave": 67
+    }
+  },
+  "content/events/013_12_company_end.json": {
+    "mechanics_sha256": "1fd28eb4f7cb9e2611f4fcf8d2f9bb2c53c9b754b9f831478d9d149dab3c52ac",
+    "scene_words": 173,
+    "choice_words": {
+      "Account": 82,
+      "Names": 69,
+      "Decline": 61
+    }
+  }
+}

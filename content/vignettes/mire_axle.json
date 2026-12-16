@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_mire_axle",
+  "title": "The Leaning Load",
+  "image": "gfx/ui/events/ne_road_mire.png",
+  "rarity": "common",
+  "family": "terrain_obstacle",
+  "tags": [
+    "travel",
+    "marsh",
+    "baggage"
+  ],
+  "cooldown_days": 120,
+  "maximum_occurrences": 3,
+  "requirements": {
+    "minimum_day": 5,
+    "minimum_roster": 2,
+    "terrain": "marsh",
+    "time": "any",
+    "location": "wilderness"
+  },
+  "participants": [
+    {
+      "id": "hauler",
+      "query": "any"
+    },
+    {
+      "id": "driver",
+      "query": "any",
+      "backgrounds": [
+        "background.caravan_hand"
+      ]
+    }
+  ],
+  "text": [
+    "mire_axle_opening",
+    "mire_axle_decision"
+  ],
+  "choices": [
+    {
+      "id": "repack",
+      "label": "Repack it. Heavy bundles low and in the middle.",
+      "text": "The heavy bundle goes below. The empty basket rides on top. At the next rut {hauler} walks beside the cart with both hands ostentatiously free. {driver} asks whether he will help if it leans again. He says he is saving himself for a heavier empty basket.",
+      "effects": []
+    },
+    {
+      "id": "carry",
+      "label": "Carry that bundle separately over this stretch.",
+      "text": "You take one end of the bundle. {hauler} takes the other. The cart straightens and sets off with remarkable ease. Its driver offers advice about keeping pace. Neither carrier has breath to answer, which he appears to mistake for agreement.",
+      "effects": []
+    }
+  ],
+  "template": "mire_axle",
+  "tone": "mundane",
+  "length": "short",
+  "review": {
+    "brief": "A marsh cart keeps leaning because its load is high on one side; repack it or carry the upper bundle separately.",
+    "status": "sampled",
+    "reviewer": "Codex editorial rewrite, 2 November 2026",
+    "notes": "Revised from the 2 November full-library assessment. Source and rendered checks are recorded in the new delivery receipt; historical R6 reviews do not certify these words. Human taste remains separate."
+  }
+}

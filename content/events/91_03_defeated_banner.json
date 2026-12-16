@@ -1,0 +1,46 @@
+{
+  "schema_version": 2,
+  "template": "road_company",
+  "id": "event.ne_pilot_defeated_banner",
+  "state_prefix": "NE.Pilot.defeated_banner",
+  "title": "The Defeated Banner",
+  "image": "gfx/ui/events/ne_081_new_banner.png",
+  "weight": 2,
+  "text": "The latest report credits your company with destroying %rival_company%. %witness% sets it clear of your supper and asks whether you want a copy kept.\n\nAt the fire the same victory is being described with considerable improvements. A man who could scarcely see beyond his shield has acquired an excellent view of the whole field. The enemy captain's speech grows longer with each telling.\n\n\"He'd have been killed twice before finishing that,\" %witness% says.\n\nThe storyteller objects that nobody has asked him to write a deposition. Your brother holds up the report. Someone is going to write something. He would like to know whether the company papers should contain the version shouted over the pot.\n\nThe reader waits with a clean scrap. Behind him a third man begins explaining where the first two have omitted his contribution. Neither gives him much encouragement.",
+  "schedule": {
+    "key": "defeated_banner",
+    "family": "company",
+    "minimum_day": 20,
+    "cooldown_days": 30,
+    "maximum_occurrences": 1
+  },
+  "setting": {
+    "terrain": "any",
+    "time": "night",
+    "minimum_roster": 2
+  },
+  "actors": [
+    {
+      "id": "witness",
+      "profile": "brother"
+    }
+  ],
+  "choices": [
+    {
+      "id": "Record",
+      "label": "Keep the report. We will give a plain account of the victory.",
+      "text": "You keep the report and ask for the parts the men actually saw. This removes most of the captain's speech and several excellent views of the field.\n\nThe storyteller says it will make a poor song. %witness% agrees and writes it down anyway. The account names %rival_company% and your company's victory, with enough awkward moments left in to draw objections from both sides of the fire.\n\nHe puts it away before anyone can dictate a better ending."
+    },
+    {
+      "id": "Leave",
+      "label": "Let the men tell it. We need no special account.",
+      "text": "You leave the report to the ordinary talk. %witness% returns with it to the fire, where his objection to the speech is immediately challenged.\n\nThe man left out of both versions takes the opportunity to put himself in. By the time your bowl is empty, he has persuaded the others to shorten the captain's speech considerably. There would be no room for his part otherwise."
+    }
+  ],
+  "when": "PilotWhen",
+  "on_enter": "PilotPrepare",
+  "on_preflight": "PilotPreflight",
+  "on_prompt": "PilotPrompt",
+  "on_choice": "PilotChoice",
+  "on_result": "PilotResult"
+}

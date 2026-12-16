@@ -1,0 +1,201 @@
+{
+  "version": "0.8.0",
+  "kind": "pending-review",
+  "tool": "built-in image_gen",
+  "prompts_sha256": "a77b95c80322be4cb02c1033ba69a92d4fb048d1fd2963d675f589df548b4987",
+  "assets": [
+    {
+      "master": "assets-source/0.8.0/masters/ne_first_water_pin.png",
+      "master_sha256": "5980f8f5c8231c4a86a80a2a533e324c4070fe1ded6ca5f14803f4a19ec776e7",
+      "file": "mod/gfx/ui/events/ne_first_water_pin.png",
+      "sha256": "07ad9accb47cc77c0adebe564137f1517d06e9f221e42aad471d6184298ba4ad",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.8.0/masters/ne_dry_well.png",
+      "master_sha256": "e95b2995247428b9002de1e02e149674479f45950b7aed95e27a1311f9cea1d4",
+      "file": "mod/gfx/ui/events/ne_dry_well.png",
+      "sha256": "058c12f23c3dd3f149a0dd140e755d92ea6c8789eeb9103e1559beade2cdaea1",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.8.0/masters/ne_ninth_bowl.png",
+      "master_sha256": "c599e627308fdec0849f939d8a95ada554034f4712b24357e21d9db62cae88ab",
+      "file": "mod/gfx/ui/events/ne_ninth_bowl.png",
+      "sha256": "073ddea6bfe502331b1c67ff69a7bbbf2b2ec4056439c2edab89b2371f47756a",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.8.0/masters/ne_quarry_court.png",
+      "master_sha256": "6aff9a4d800baa13742530b8eda59199876174259806c57d0e9891735912682a",
+      "file": "mod/gfx/ui/events/ne_quarry_court.png",
+      "sha256": "8025371dca98db1bd0606d331ab1131a24ce47bc4ce56c4bee36b6aab7537c17",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.8.0/masters/ne_barber_faces.png",
+      "master_sha256": "aba0cc228a648edaea22afc07deadb8c72a11b2da95f023c7826559352260d97",
+      "file": "mod/gfx/ui/events/ne_barber_faces.png",
+      "sha256": "cb633321e0303add446d3a018dd20856f149706634d226ea21e4c6d990ee01b3",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.8.0/masters/ne_soldier_scars.png",
+      "master_sha256": "0979a5dc1dd8978d50507d9f1c247e86e0983823a231fff19282e46539880acb",
+      "file": "mod/gfx/ui/events/ne_soldier_scars.png",
+      "sha256": "12875debe4c0243b26dd17e2fd20f37b3cb94c60274a581c92eb8f629a19812d",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.8.0/masters/ne_mirror_approach.png",
+      "master_sha256": "ac48722cd623f2e390518f02b04404bfc570ca63813058f0e1c90ef18ca497d0",
+      "file": "mod/gfx/ui/events/ne_mirror_approach.png",
+      "sha256": "a6ef86195453d3c0eb4b7e81211e24316458ca0642dc674661a4e6bd4bac48a3",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.8.0/masters/ne_mirror_battle.png",
+      "master_sha256": "b6a60ee203546a63ff2abf919d6e84e3c0c95321161277b113b6cb21776bdd52",
+      "file": "mod/gfx/ui/events/ne_mirror_battle.png",
+      "sha256": "bb21f92b40014edc833c8e773620f6370c730cfc5b75797f2021d0849842109c",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.8.0/masters/ne_mirror_victory.png",
+      "master_sha256": "7d77fe9245740054dfe56d0434c93c2ed8e436a1732b5058da946986ed0e12a5",
+      "file": "mod/gfx/ui/events/ne_mirror_victory.png",
+      "sha256": "b0a288b6d8926374244e457d5cd2bba1552305d379377a07364d9bc198a87fbc",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.8.0/masters/ne_mirror_defeat.png",
+      "master_sha256": "271d5ae42bb00a39e69e06e3f1d916d48629df16f565f70bd291bcdea8c79919",
+      "file": "mod/gfx/ui/events/ne_mirror_defeat.png",
+      "sha256": "75e026c7b16f5f1e9433d01df010daec54cc4762bac18d852f9497eea809169e",
+      "size": [
+        210,
+        210
+      ]
+    },
+    {
+      "master": "assets-source/0.8.0/masters/ne_third_witness_world.png",
+      "master_sha256": "1cc74b51e9726b838635bc7fe49187415dbac7bf2209688cb9bd9a0383dd004d",
+      "file": "assets-source/0.8.0/sprites/ne_third_witness_world.png",
+      "sha256": "39f320856204492ccf8177953bb37bc6b86c6a3367b7fb64e894b9540219073e",
+      "size": [
+        112,
+        90
+      ]
+    },
+    {
+      "master": "assets-source/0.8.0/masters/ne_unquiet_sleep.png",
+      "master_sha256": "ef00d6ba7075fc2f79c88e2be6ae810a138d7b271308498fec4b6267b3c03101",
+      "file": "mod/gfx/ui/traits/ne_unquiet_sleep.png",
+      "sha256": "e1d0ee1d4a7a69db4716ba60c79bdfd00c016223a9006b245bc476a7995343de",
+      "size": [
+        56,
+        56
+      ]
+    },
+    {
+      "master": "assets-source/0.8.0/masters/ne_uncounted.png",
+      "master_sha256": "7ccf1fd2479cd918e9d93410c1fd1e4d7d08d8109759fbda9d9bc25c22d24a58",
+      "file": "mod/gfx/ui/backgrounds/ne_uncounted.png",
+      "sha256": "345cb813fcb1b77d89b125433770a6788bd50b73b06b358ba38e2d0bd5e663ee",
+      "size": [
+        56,
+        56
+      ]
+    },
+    {
+      "master": "assets-source/0.8.0/masters/ne_twice_tested.png",
+      "master_sha256": "e8ae9d96d8da8b7247f9da5e7d805b3333aad32bdbcf58e20739e9eaa191dfe4",
+      "file": "mod/gfx/ui/skills/ne_twice_tested.png",
+      "sha256": "4fa2a69f33ea6c0c9f054913221c8449b2592607d05166eb3fe2b53d829c2d3b",
+      "size": [
+        56,
+        56
+      ]
+    },
+    {
+      "master": "assets-source/0.8.0/masters/ne_third_face.png",
+      "master_sha256": "32636bb60ca1df2cbe4521ddfbec1e212db0780175b77bb07ba2d05a8c488d7f",
+      "file": "mod/gfx/ui/items/helmets/ne_third_face.png",
+      "sha256": "ff2c72c7704122c1525c1cd80c0e4a150aaedc11438fab68dddc2444bcc4a457",
+      "size": [
+        70,
+        70
+      ]
+    },
+    {
+      "master": "assets-source/0.8.0/masters/ne_third_face.png",
+      "master_sha256": "32636bb60ca1df2cbe4521ddfbec1e212db0780175b77bb07ba2d05a8c488d7f",
+      "file": "assets-source/0.8.0/sprites/ne_third_face.png",
+      "sha256": "6df0fe603b03eafc5f710a5129f574c20f4dfaed4a12745cab07b508c1db1da7",
+      "size": [
+        60,
+        80
+      ]
+    },
+    {
+      "master": "assets-source/0.8.0/masters/ne_third_face_damaged.png",
+      "master_sha256": "4b9e873c9605a889414b01ed59d5bf4a1776bd3839ee685f39c2a503897c0668",
+      "file": "assets-source/0.8.0/sprites/ne_third_face_damaged.png",
+      "sha256": "48ef1dac63a12dc6b1e76cd69d703b9b8f938bc9557b83911904e55ed9b99ec1",
+      "size": [
+        60,
+        80
+      ]
+    },
+    {
+      "master": "assets-source/0.8.0/masters/ne_third_face_dead.png",
+      "master_sha256": "6dc2dda125b29beb7eb5eec0f22e1a553f12f5beb8116a49afc12da0dcc5755e",
+      "file": "assets-source/0.8.0/sprites/ne_third_face_dead.png",
+      "sha256": "ace3dd55b8c48a6e1c05fc9cbe4690a8839c7fe88433e2087fe8c40cc2f02dd3",
+      "size": [
+        70,
+        66
+      ]
+    }
+  ],
+  "packed": {
+    "sources": {
+      "assets-source/0.8.0/sprites/metadata.xml": "7c95d87793111515aa3743dd150053f5a738ba9d3230b05f69b4d519400f550c",
+      "assets-source/0.8.0/sprites/ne_third_face.png": "6df0fe603b03eafc5f710a5129f574c20f4dfaed4a12745cab07b508c1db1da7",
+      "assets-source/0.8.0/sprites/ne_third_face_damaged.png": "48ef1dac63a12dc6b1e76cd69d703b9b8f938bc9557b83911904e55ed9b99ec1",
+      "assets-source/0.8.0/sprites/ne_third_face_dead.png": "ace3dd55b8c48a6e1c05fc9cbe4690a8839c7fe88433e2087fe8c40cc2f02dd3",
+      "assets-source/0.8.0/sprites/ne_third_witness_world.png": "39f320856204492ccf8177953bb37bc6b86c6a3367b7fb64e894b9540219073e"
+    },
+    "outputs": {
+      "mod/brushes/ne_080.brush": "c82ee9e27fbd002169df8d1ef9cdda40793d041222bec1da94f675aa98513b02",
+      "mod/gfx/ne_080.png": "f3d3f68d5295785cd0b0353f3b18709b71795eb6123006f0a229c321b8c9be5c"
+    }
+  }
+}

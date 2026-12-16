@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "owner": "mod_ne_roadside_example",
+  "name": "Roadside Example",
+  "version": "1.0.0",
+  "review": {
+    "status": "sampled",
+    "reviewer": "Example review",
+    "notes": "Read both complete choices. Illustrates an optional one-tool expense and a free exit."
+  },
+  "stories": [
+    {
+      "id": "loose_peg",
+      "title": "The Loose Peg",
+      "brother": true,
+      "day": 7,
+      "terrain": "road",
+      "time": "any",
+      "cooldown": 30,
+      "occurrences": 1,
+      "rarity": "uncommon",
+      "body": "At the halt, {brother} notices a cart losing a wheel peg. Its owner holds it in place with his boot. He asks for a spare from the tool roll.",
+      "choices": [
+        {"id": "lend", "label": "Give him a spare. (1 Tool)", "text": "{brother} hands over a peg. The carter drives it home with a stone and waves the company on.", "effect": "lose_tools_small"},
+        {"id": "leave", "label": "We need our own spares.", "text": "The carter props a stone against the wheel, then goes to look for a branch he can trim.", "effect": "no_effect"}
+      ]
+    }
+  ]
+}

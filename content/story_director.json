@@ -1,0 +1,861 @@
+{
+  "schema_version": 1,
+  "global_cooldown_days": 3,
+  "buckets": {
+    "major": {
+      "score": 14,
+      "cooldown_days": 8
+    },
+    "continuation": {
+      "score": 4,
+      "cooldown_days": 2
+    },
+    "adventure": {
+      "score": 8,
+      "cooldown_days": 6
+    },
+    "character": {
+      "score": 8,
+      "cooldown_days": 4
+    },
+    "vignette": {
+      "score": 6,
+      "cooldown_days": 5
+    }
+  },
+  "stories": [
+    {
+      "id": "event.ne_stage1_stranger_by_the_road",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "common",
+      "family": "recruitment"
+    },
+    {
+      "id": "event.ne_stage2a_resolve_drill",
+      "bucket": "major",
+      "authority": 3,
+      "rarity": "uncommon",
+      "family": "major_story"
+    },
+    {
+      "id": "event.ne_stage2a_keepsake_blade",
+      "bucket": "major",
+      "authority": 3,
+      "rarity": "uncommon",
+      "family": "major_story"
+    },
+    {
+      "id": "event.ne_deed_ferryman",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "rare",
+      "family": "deed_survival"
+    },
+    {
+      "id": "event.ne_deed_applause",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "rare",
+      "family": "deed_arena"
+    },
+    {
+      "id": "event.ne_deed_hundred_fires",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "rare",
+      "family": "deed_service"
+    },
+    {
+      "id": "event.ne_story_stitch_left_open",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "rare",
+      "family": "deed_first_kill"
+    },
+    {
+      "id": "event.ne_story_count_the_packs",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "rare",
+      "family": "deed_withdrawals"
+    },
+    {
+      "id": "event.ne_story_name_behind_the_boast",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "rare",
+      "family": "deed_champion"
+    },
+    {
+      "id": "event.ne_story_dry_blanket",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "rare",
+      "family": "deed_veteran"
+    },
+    {
+      "id": "event.ne_story_water_in_the_basin",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "rare",
+      "family": "deed_kraken"
+    },
+    {
+      "id": "event.ne_tools_for_the_dead",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "rare",
+      "family": "recruitment"
+    },
+    {
+      "id": "event.ne_broken_ferry",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "rare",
+      "family": "recruitment"
+    },
+    {
+      "id": "event.ne_wrong_colours",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "rare",
+      "family": "recruitment"
+    },
+    {
+      "id": "event.ne_shield_and_door",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "rare",
+      "family": "instruction"
+    },
+    {
+      "id": "event.ne_ten_breaths_before_shot",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "rare",
+      "family": "instruction"
+    },
+    {
+      "id": "event.ne_ashen_discovery",
+      "bucket": "major",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "chain_ashen_oath"
+    },
+    {
+      "id": "event.ne_ashen_trial",
+      "bucket": "continuation",
+      "authority": 3,
+      "rarity": "uncommon",
+      "family": "chain_ashen_oath",
+      "preferred_after_days": 22,
+      "urgency_step_days": 7,
+      "earliest_after_days": 1
+    },
+    {
+      "id": "event.ne_tale_discovery",
+      "bucket": "major",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "chain_last_tale"
+    },
+    {
+      "id": "event.ne_tale_investigation",
+      "bucket": "continuation",
+      "authority": 3,
+      "rarity": "uncommon",
+      "family": "chain_last_tale",
+      "preferred_after_days": 22,
+      "urgency_step_days": 7,
+      "earliest_after_days": 1
+    },
+    {
+      "id": "event.ne_tale_commitment",
+      "bucket": "continuation",
+      "authority": 3,
+      "rarity": "uncommon",
+      "family": "chain_last_tale",
+      "preferred_after_days": 21,
+      "urgency_step_days": 7,
+      "earliest_after_days": 0
+    },
+    {
+      "id": "event.ne_tale_finale",
+      "bucket": "continuation",
+      "authority": 3,
+      "rarity": "uncommon",
+      "family": "chain_last_tale",
+      "preferred_after_days": 22,
+      "urgency_step_days": 7,
+      "earliest_after_days": 1
+    },
+    {
+      "id": "event.ne_tale_aftermath",
+      "bucket": "continuation",
+      "authority": 3,
+      "rarity": "uncommon",
+      "family": "chain_last_tale",
+      "preferred_after_days": 35,
+      "urgency_step_days": 7,
+      "earliest_after_days": 14
+    },
+    {
+      "id": "event.ne_ninth_rumor",
+      "bucket": "major",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "chain_ninth_seat"
+    },
+    {
+      "id": "event.ne_ninth_court",
+      "bucket": "continuation",
+      "authority": 3,
+      "rarity": "uncommon",
+      "family": "chain_ninth_seat",
+      "preferred_after_days": 24,
+      "urgency_step_days": 7,
+      "earliest_after_days": 3
+    },
+    {
+      "id": "event.ne_road_swim",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "rare",
+      "family": "company_scene"
+    },
+    {
+      "id": "event.ne_road_stone",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "rare",
+      "family": "company_scene"
+    },
+    {
+      "id": "event.ne_road_onion",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "rare",
+      "family": "company_scene"
+    },
+    {
+      "id": "event.ne_road_copper",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "rare",
+      "family": "company_scene"
+    },
+    {
+      "id": "event.ne_road_verse",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "rare",
+      "family": "company_scene"
+    },
+    {
+      "id": "event.ne_road_letter",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "rare",
+      "family": "company_scene"
+    },
+    {
+      "id": "event.ne_road_dice",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "rare",
+      "family": "company_scene"
+    },
+    {
+      "id": "event.ne_road_mire",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "rare",
+      "family": "company_scene"
+    },
+    {
+      "id": "event.ne_road_password",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "rare",
+      "family": "company_scene"
+    },
+    {
+      "id": "event.ne_road_brawl",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "company_scene"
+    },
+    {
+      "id": "event.ne_road_red_book",
+      "bucket": "adventure",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "road_scene"
+    },
+    {
+      "id": "event.ne_road_fencing",
+      "bucket": "adventure",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "road_scene"
+    },
+    {
+      "id": "event.ne_road_bell",
+      "bucket": "adventure",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "road_scene"
+    },
+    {
+      "id": "event.ne_road_watchman",
+      "bucket": "adventure",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "road_scene"
+    },
+    {
+      "id": "event.ne_road_grave_sword",
+      "bucket": "adventure",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "road_scene"
+    },
+    {
+      "id": "event.ne_last_due",
+      "bucket": "adventure",
+      "authority": 3,
+      "rarity": "rare",
+      "family": "road_scene"
+    },
+    {
+      "id": "event.ne_blacksmiths_hammer",
+      "bucket": "adventure",
+      "authority": 3,
+      "rarity": "rare",
+      "family": "road_scene"
+    },
+    {
+      "id": "event.ne_coffin_knife",
+      "bucket": "adventure",
+      "authority": 3,
+      "rarity": "rare",
+      "family": "road_scene"
+    },
+    {
+      "id": "event.ne_road_tollhouse",
+      "bucket": "adventure",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "road_scene"
+    },
+    {
+      "id": "event.ne_road_sins",
+      "bucket": "adventure",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "road_scene"
+    },
+    {
+      "id": "event.ne_road_dead_pay",
+      "bucket": "adventure",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "road_scene"
+    },
+    {
+      "id": "event.ne_road_kiln",
+      "bucket": "adventure",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "road_scene"
+    },
+    {
+      "id": "event.ne_road_lost_road",
+      "bucket": "adventure",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "road_scene"
+    },
+    {
+      "id": "event.ne_rumor_first_water_pin",
+      "bucket": "adventure",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "road_scene"
+    },
+    {
+      "id": "event.ne_rumor_dry_well",
+      "bucket": "adventure",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "road_scene"
+    },
+    {
+      "id": "event.ne_rumor_ninth_bowl",
+      "bucket": "adventure",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "road_scene"
+    },
+    {
+      "id": "event.ne_rumor_quarry_court",
+      "bucket": "adventure",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "road_scene"
+    },
+    {
+      "id": "event.ne_rumor_barber_faces",
+      "bucket": "adventure",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "road_scene"
+    },
+    {
+      "id": "event.ne_rumor_soldier_scars",
+      "bucket": "adventure",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "road_scene"
+    },
+    {
+      "id": "event.ne_081_cantor_meeting",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "company_scene"
+    },
+    {
+      "id": "event.ne_081_rope_meeting",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "company_scene"
+    },
+    {
+      "id": "event.ne_081_boots_chorus",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "company_scene"
+    },
+    {
+      "id": "event.ne_081_unfinished_song",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "company_scene"
+    },
+    {
+      "id": "event.ne_081_rain_needle",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "company_scene"
+    },
+    {
+      "id": "event.ne_081_second_bell",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "company_scene"
+    },
+    {
+      "id": "event.ne_081_name_rings",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "company_scene"
+    },
+    {
+      "id": "event.ne_081_no_refrain",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "company_scene"
+    },
+    {
+      "id": "event.ne_081_old_name",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "company_scene"
+    },
+    {
+      "id": "event.ne_081_crown_chorus",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "company_scene"
+    },
+    {
+      "id": "event.ne_081_new_banner",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "company_scene"
+    },
+    {
+      "id": "event.ne_081_watchman_dawn",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "company_scene"
+    },
+    {
+      "id": "event.ne_081_carter_room",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "company_scene"
+    },
+    {
+      "id": "event.ne_081_dry_crossing",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "company_scene"
+    },
+    {
+      "id": "event.ne_081_muster_name",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "company_scene"
+    },
+    {
+      "id": "event.ne_081_kept_bandage",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "company_scene"
+    },
+    {
+      "id": "event.ne_081_ninth_place",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "company_scene"
+    },
+    {
+      "id": "event.ne_081_extra_spoon",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "company_scene"
+    },
+    {
+      "id": "event.ne_081_different_pay",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "company_scene"
+    },
+    {
+      "id": "event.ne_081_hundred_days",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "company_scene"
+    },
+    {
+      "id": "event.ne_old_craft_road",
+      "bucket": "major",
+      "authority": 3,
+      "rarity": "uncommon",
+      "family": "old_craft",
+      "cooldown_days": 7
+    },
+    {
+      "id": "event.ne_pilot_timber_account",
+      "bucket": "character",
+      "authority": 2,
+      "rarity": "uncommon",
+      "family": "company_account",
+      "length": "standard"
+    },
+    {
+      "id": "event.ne_pilot_name_on_roll",
+      "bucket": "character",
+      "authority": 2,
+      "rarity": "uncommon",
+      "family": "company_account",
+      "length": "standard"
+    },
+    {
+      "id": "event.ne_pilot_defeated_banner",
+      "bucket": "character",
+      "authority": 2,
+      "rarity": "uncommon",
+      "family": "company_account",
+      "length": "standard"
+    },
+    {
+      "id": "event.ne_pilot_survey_book",
+      "bucket": "character",
+      "authority": 2,
+      "rarity": "rare",
+      "family": "company_account",
+      "length": "standard"
+    },
+    {
+      "id": "event.ne_rival_spacing",
+      "bucket": "character",
+      "authority": 2,
+      "rarity": "rare",
+      "family": "observed_rival",
+      "length": "short"
+    },
+    {
+      "id": "event.ne_rival_account",
+      "bucket": "character",
+      "authority": 2,
+      "rarity": "rare",
+      "family": "observed_rival",
+      "length": "short"
+    },
+    {
+      "id": "event.ne_rival_bandage",
+      "bucket": "character",
+      "authority": 2,
+      "rarity": "rare",
+      "family": "observed_rival",
+      "length": "short"
+    },
+    {
+      "id": "event.ne_account_discovery",
+      "bucket": "major",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "chain_posted_account",
+      "length": "long"
+    },
+    {
+      "id": "event.ne_account_hearing",
+      "bucket": "continuation",
+      "authority": 3,
+      "rarity": "uncommon",
+      "family": "chain_posted_account",
+      "length": "chain",
+      "earliest_after_days": 2,
+      "preferred_after_days": 22,
+      "urgency_step_days": 7
+    },
+    {
+      "id": "event.ne_account_company",
+      "bucket": "continuation",
+      "authority": 3,
+      "rarity": "uncommon",
+      "family": "chain_posted_account",
+      "length": "chain",
+      "earliest_after_days": 1,
+      "preferred_after_days": 22,
+      "urgency_step_days": 7
+    },
+    {
+      "id": "event.ne_account_miller",
+      "bucket": "continuation",
+      "authority": 3,
+      "rarity": "uncommon",
+      "family": "chain_posted_account",
+      "length": "chain",
+      "earliest_after_days": 1,
+      "preferred_after_days": 22,
+      "urgency_step_days": 7
+    },
+    {
+      "id": "event.ne_waystone_discovery",
+      "bucket": "major",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "chain_waystone",
+      "length": "long"
+    },
+    {
+      "id": "event.ne_waystone_claims",
+      "bucket": "continuation",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "chain_waystone",
+      "length": "chain",
+      "earliest_after_days": 1,
+      "preferred_after_days": 35,
+      "urgency_step_days": 7
+    },
+    {
+      "id": "event.ne_waystone_pour",
+      "bucket": "continuation",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "chain_waystone",
+      "length": "chain",
+      "earliest_after_days": 1,
+      "preferred_after_days": 35,
+      "urgency_step_days": 7
+    },
+    {
+      "id": "event.ne_later_oath_discovery",
+      "bucket": "major",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "chain_later_oath",
+      "length": "long"
+    },
+    {
+      "id": "event.ne_later_oath_book",
+      "bucket": "continuation",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "chain_later_oath",
+      "length": "chain",
+      "earliest_after_days": 1,
+      "preferred_after_days": 35,
+      "urgency_step_days": 7
+    },
+    {
+      "id": "event.ne_later_oath_master",
+      "bucket": "continuation",
+      "authority": 3,
+      "rarity": "very_rare",
+      "family": "chain_later_oath",
+      "length": "chain",
+      "earliest_after_days": 1,
+      "preferred_after_days": 35,
+      "urgency_step_days": 7
+    },
+    {
+      "id": "event.ne_013_sapper_recruit",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "rare",
+      "family": "recruitment",
+      "length": "standard"
+    },
+    {
+      "id": "event.ne_013_sapper_measure",
+      "bucket": "continuation",
+      "authority": 3,
+      "rarity": "uncommon",
+      "family": "personal_sapper",
+      "length": "chain",
+      "earliest_after_days": 0,
+      "preferred_after_days": 14,
+      "urgency_step_days": 7
+    },
+    {
+      "id": "event.ne_013_sapper_finale",
+      "bucket": "continuation",
+      "authority": 3,
+      "rarity": "uncommon",
+      "family": "personal_sapper",
+      "length": "chain",
+      "earliest_after_days": 0,
+      "preferred_after_days": 14,
+      "urgency_step_days": 7
+    },
+    {
+      "id": "event.ne_013_bailiff_hire",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "rare",
+      "family": "recruitment",
+      "length": "standard"
+    },
+    {
+      "id": "event.ne_013_bailiff_accuse",
+      "bucket": "continuation",
+      "authority": 3,
+      "rarity": "uncommon",
+      "family": "personal_bailiff",
+      "length": "chain",
+      "earliest_after_days": 0,
+      "preferred_after_days": 14,
+      "urgency_step_days": 7
+    },
+    {
+      "id": "event.ne_013_bailiff_finale",
+      "bucket": "continuation",
+      "authority": 3,
+      "rarity": "uncommon",
+      "family": "personal_bailiff",
+      "length": "chain",
+      "earliest_after_days": 0,
+      "preferred_after_days": 14,
+      "urgency_step_days": 7
+    },
+    {
+      "id": "event.ne_013_veteran_hire",
+      "bucket": "character",
+      "authority": 3,
+      "rarity": "rare",
+      "family": "recruitment",
+      "length": "standard"
+    },
+    {
+      "id": "event.ne_013_veteran_rear",
+      "bucket": "continuation",
+      "authority": 3,
+      "rarity": "uncommon",
+      "family": "personal_veteran",
+      "length": "chain",
+      "earliest_after_days": 0,
+      "preferred_after_days": 14,
+      "urgency_step_days": 7
+    },
+    {
+      "id": "event.ne_013_veteran_finale",
+      "bucket": "continuation",
+      "authority": 3,
+      "rarity": "uncommon",
+      "family": "personal_veteran",
+      "length": "chain",
+      "earliest_after_days": 0,
+      "preferred_after_days": 14,
+      "urgency_step_days": 7
+    },
+    {
+      "id": "event.ne_013_company_intro",
+      "bucket": "adventure",
+      "authority": 3,
+      "rarity": "uncommon",
+      "family": "company_lives",
+      "length": "standard"
+    },
+    {
+      "id": "event.ne_013_company_change",
+      "bucket": "continuation",
+      "authority": 3,
+      "rarity": "uncommon",
+      "family": "company_lives",
+      "length": "chain",
+      "earliest_after_days": 0,
+      "preferred_after_days": 14,
+      "urgency_step_days": 7
+    },
+    {
+      "id": "event.ne_013_company_end",
+      "bucket": "continuation",
+      "authority": 3,
+      "rarity": "uncommon",
+      "family": "company_lives",
+      "length": "chain",
+      "earliest_after_days": 0,
+      "preferred_after_days": 14,
+      "urgency_step_days": 7
+    }
+  ],
+  "old_craft_followups": {
+    "Fish": {
+      "earliest_after_days": 30,
+      "preferred_after_days": 44,
+      "urgency_step_days": 7
+    },
+    "Personal": {
+      "earliest_after_days": 7,
+      "preferred_after_days": 14,
+      "urgency_step_days": 7
+    }
+  }
+}

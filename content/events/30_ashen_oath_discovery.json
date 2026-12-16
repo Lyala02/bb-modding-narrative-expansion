@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "template": "persistent_story",
+  "id": "event.ne_ashen_discovery",
+  "state_prefix": "NE070.Event.ashen_oath.discovery",
+  "title": "A Blade Above the Clouds",
+  "image": "gfx/ui/events/ne_ashen_oath_rumor.png",
+  "weight": 2,
+  "text": "The travelling historian carries his books in a grain sack. He apologises for the sack before asking whether your company has found a blade standing in a stone above the mountain springs.\n\nHe spreads a map by the fire. The hills have been drawn by several hands. A blue stain might be a lake, a spilled drink or a place the first draughtsman did not care to explain.\n\nThe old songs call her the Lady of the First Water. He says this cautiously. In one she lends a sword to a drowned king so he can finish an oath. In another he has killed her, and the blade is what remains of the account between them. Both put the stone high above the springs. Neither explains why.\n\nHe has copied a mark from a broken conduit: a straight cut between two curves. A mason called it a fitting. A priest burned the copy. The historian made another.\n\nHe wants to know which of them was correct. You have men who would rather know what the sword is worth.",
+  "chain": {
+    "id": "ashen_oath",
+    "stage": "discovery",
+    "delay_days": 10
+  },
+  "actors": [],
+  "choices": [
+    {
+      "id": "Investigate",
+      "outcome": "NE070.Investigate",
+      "label": "Pursue the account.",
+      "text": "You keep the copy and its uncertain directions. The historian asks that, if the blade is found, someone remember how the water sounded.",
+      "close": "Onward.",
+      "requires": [],
+      "effects": [],
+      "transition": {
+        "stage": "trial",
+        "status": "waiting",
+        "postpone": false
+      }
+    },
+    {
+      "id": "Leave",
+      "outcome": "NE080.AshenRefused",
+      "label": "Leave old iron where it lies.",
+      "text": "He folds the map without arguing. At the fire a brother says a sword left in a stone was probably left there for a reason. Another says that is true of most things worth taking.",
+      "close": "Onward.",
+      "requires": [],
+      "effects": [],
+      "transition": {
+        "stage": "discovery",
+        "status": "abandoned",
+        "postpone": false
+      }
+    }
+  ]
+}

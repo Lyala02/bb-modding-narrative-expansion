@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "template": "persistent_story",
+  "id": "event.ne_ashen_trial",
+  "state_prefix": "NE070.Event.ashen_oath.trial",
+  "title": "The Ashen Oath",
+  "image": "gfx/ui/events/ne_ashen_oath_stone.png",
+  "weight": 15,
+  "text": "The stone stands where a thin spring comes out of the mountain. Someone cut a channel beneath it long ago. Water has found another course, leaving the blade dry. Its hilt is worn smooth where a hand would close around it.\n\nThe historian's mark is near the base: two curves beside a straight cut. A brother crouches to compare the copy. Another says a clamp was pulled out there. A third asks what sort of clamp needs a sword.\n\nNobody touches it while they argue. Then one man does, briefly, with two fingers on the pommel. Nothing settles the question for him.\n\nThree brothers stand close enough to try. The rest have found reasons to give them room. Someone offers advice about lifting with the legs and is told to come forward if he has discovered a trade secret.\n\nYou look at the old wear on the grip. Plenty of hands have closed around it before these. Whatever each owner expected, the blade is still here.\n\nThe three wait for you to choose. The little spring goes on making a sound altogether too ordinary for the occasion.",
+  "chain": {
+    "id": "ashen_oath",
+    "stage": "trial",
+    "delay_days": 1
+  },
+  "actors": [
+    {
+      "id": "candidate1",
+      "select": {
+        "type": "SwordCandidate",
+        "index": 0
+      }
+    },
+    {
+      "id": "candidate2",
+      "select": {
+        "type": "SwordCandidate",
+        "index": 1
+      }
+    },
+    {
+      "id": "candidate3",
+      "select": {
+        "type": "SwordCandidate",
+        "index": 2
+      }
+    }
+  ],
+  "choices": [
+    {
+      "id": "Candidate1",
+      "outcome": "NE070.Candidate1",
+      "label": "%candidate1% will draw the sword.",
+      "text": "%candidate1% rubs the damp from his palm and steps over the channel. He puts one hand on the grip, then the other. Behind him the advice stops. He tests where his feet will hold before taking the weight.",
+      "close": "Leave the height.",
+      "requires": [],
+      "effects": [],
+      "transition": {
+        "stage": "trial",
+        "status": "success",
+        "postpone": false
+      }
+    },
+    {
+      "id": "Candidate2",
+      "outcome": "NE070.Candidate2",
+      "label": "%candidate2% will draw the sword.",
+      "text": "%candidate2% asks the nearest man to stand clear of the channel. He studies the worn hilt once more, closes his hand around it and sets his boots. The spring runs over the toe of one without drawing his attention.",
+      "close": "Leave the height.",
+      "requires": [],
+      "effects": [],
+      "transition": {
+        "stage": "trial",
+        "status": "success",
+        "postpone": false
+      }
+    },
+    {
+      "id": "Candidate3",
+      "outcome": "NE070.Candidate3",
+      "label": "%candidate3% will draw the sword.",
+      "text": "%candidate3% hands his loose kit to a companion. A buckle rattles; somebody stills it. He takes the grip and looks at you once before turning his whole attention to the blade.",
+      "close": "Leave the height.",
+      "requires": [],
+      "effects": [],
+      "transition": {
+        "stage": "trial",
+        "status": "success",
+        "postpone": false
+      }
+    },
+    {
+      "id": "Wait",
+      "outcome": "NE070.TrialDeferred",
+      "label": "Leave the sword for now.",
+      "text": "You call the men away from the stone. One asks if you mean to come back. You tell him to mark the path.",
+      "close": "Back down the mountain.",
+      "requires": [],
+      "effects": [],
+      "transition": {
+        "stage": "trial",
+        "status": "waiting",
+        "postpone": true
+      }
+    }
+  ]
+}

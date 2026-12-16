@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_wagon_patch",
+  "title": "The Flapping Corner",
+  "image": "gfx/ui/events/ne_081_rain_needle.png",
+  "rarity": "common",
+  "family": "camp_shelter",
+  "tags": [
+    "camp",
+    "maintenance",
+    "background_work"
+  ],
+  "cooldown_days": 90,
+  "maximum_occurrences": 3,
+  "requirements": {
+    "minimum_day": 5,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "any"
+  },
+  "participants": [
+    {
+      "id": "tailor",
+      "query": "any",
+      "backgrounds": [
+        "background.tailor"
+      ]
+    },
+    {
+      "id": "holder",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "wagon_patch_opening",
+    "wagon_patch_decision"
+  ],
+  "choices": [
+    {
+      "id": "patch",
+      "label": "Hold it steady. Let him sew the patch.",
+      "text": "{holder} keeps the canvas taut. The first gust tests his attention; the second tests the new stitches. Both hold. {tailor} passes the loose cord back and tells him he may tighten something else. The holder chooses his own belt and receives no objection.",
+      "effects": []
+    },
+    {
+      "id": "fold",
+      "label": "Fold the corner under and bind it for today.",
+      "text": "The sound edge is bound over the folded corner. It stops flapping. A man asks for the kettle. All three of you look at the binding. {holder} begins untying it while {tailor} puts the unused needle away with great care.",
+      "effects": []
+    }
+  ],
+  "template": "wagon_patch",
+  "tone": "mundane",
+  "length": "short",
+  "review": {
+    "brief": "A tailor proposes a proper cover patch instead of tying down a loose wagon-canvas corner.",
+    "status": "sampled",
+    "reviewer": "Codex editorial rewrite, 2 November 2026",
+    "notes": "Revised from the 2 November full-library assessment. Source and rendered checks are recorded in the new delivery receipt; historical R6 reviews do not certify these words. Human taste remains separate."
+  }
+}

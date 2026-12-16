@@ -1,0 +1,127 @@
+{
+  "schema_version": 2,
+  "id": "event.ne_road_kiln",
+  "state_prefix": "NE076.kiln",
+  "title": "Breath in the Black",
+  "image": "gfx/ui/events/ne_road_kiln.png",
+  "weight": 2,
+  "text": "There is knocking inside the abandoned kiln. The opening is too narrow for an armoured man, the smoke too thick for a dog. From within, someone calls instructions on how to breathe. He speaks with the irritation of a tradesman whose apprentices have disappointed him before.\n\n%learner% clears a little ash from the mouth of the kiln. Beneath it are stones fitted so tightly that the men cannot see how anyone entered. %companion% finds a loose section higher up. A careful recovery is possible, with rope, tools, and somebody willing to go where the air is bad.\n\nThe voice tells your men to keep a little breath for the way back. It has not once asked for help. When you ask how long the speaker has been inside, he says that depends on whether the firing is finished.\n\nYour brother has one hand on the loose stone. He waits for your decision.",
+  "schedule": {
+    "key": "kiln"
+  },
+  "setting": {
+    "terrain": "mountains"
+  },
+  "actors": [
+    {
+      "id": "learner",
+      "profile": "learner",
+      "perk": "banked_breath"
+    },
+    {
+      "id": "companion",
+      "profile": "healthy",
+      "stat": "Stamina"
+    }
+  ],
+  "choices": [
+    {
+      "id": "Careful",
+      "label": "Four tools, two medicine, and a line around him. Work slowly.",
+      "text": "The stones come away one at a time. %learner% goes in with a rope around his waist and %companion% holding the line. He follows the voice's count until he can find the strength to turn around.\n\nThe men pull him out coughing. A little medicine cleans the abrasions. He says he brought the charcoal burner to the opening, but the company is already arguing over which way the stranger walked.\n\nBanked Breath is available to learn with an ordinary perk point: a little more endurance and a steadier recovery. Your man can still repeat the count without thinking.",
+      "requires": {
+        "tools": 4,
+        "medicine": 2
+      },
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "tools",
+          "amount": -4
+        },
+        {
+          "type": "Resource",
+          "resource": "medicine",
+          "amount": -2
+        },
+        {
+          "type": "Mood",
+          "actor": "learner",
+          "amount": 0.2,
+          "reason": "Returned from the smoke after a careful recovery"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "learner",
+          "key": "returned",
+          "memory": "Entered a smoking kiln during a recovery and returned with an unexplained charcoal burner's breathing lesson.",
+          "reward": "banked_breath",
+          "distinction": "smoke_breather"
+        }
+      ]
+    },
+    {
+      "id": "Rush",
+      "label": "%learner%, see if you can reach him now.",
+      "text": "He leaves his heavier gear outside and works his shoulders through the opening. The voice begins counting. Above ground, the men count the same beats without meaning to.",
+      "check": {
+        "actor": "learner",
+        "weights": {
+          "Stamina": 65,
+          "Bravery": 35
+        },
+        "difficulty": 35
+      },
+      "success": {
+        "text": "He emerges before the rope is ready, dragging someone the men immediately crowd around. In the confusion, the rescued man gets to his feet and walks out of sight. By the time you ask his name, nobody agrees on who spoke to him.\n\n%learner% sits with his hands on his knees, breathing to a slow count. Banked Breath is available to learn with an ordinary perk point. He has brought back something useful, whether or not the others can agree on the rest.",
+        "effects": [
+          {
+            "type": "Mood",
+            "actor": "learner",
+            "amount": 0.35,
+            "reason": "Reached the kiln's occupant and returned from the smoke"
+          }
+        ],
+        "dcd": [
+          {
+            "actor": "learner",
+            "key": "returned",
+            "memory": "Rushed into a smoking kiln and returned with an unexplained charcoal burner's breathing lesson.",
+            "reward": "banked_breath",
+            "distinction": "smoke_breather"
+          }
+        ]
+      },
+      "failure": {
+        "text": "The counting stops. %companion% goes in far enough to catch your man's belt, and the company pulls them both into clean air. %learner% needs treatment after the scramble through the stones. He remembers none of the instructions clearly enough to keep them.\n\nFrom inside the kiln, the voice says the firing is not yet finished. You leave the opening wide enough for an ordinary man and take your own men back to the road.",
+        "effects": [
+          {
+            "type": "Injury",
+            "actor": "learner",
+            "severity": "helping"
+          },
+          {
+            "type": "Mood",
+            "actor": "learner",
+            "amount": -0.25,
+            "reason": "Was hurt and overcome by smoke inside an old kiln"
+          }
+        ],
+        "dcd": [
+          {
+            "actor": "learner",
+            "key": "rescued",
+            "memory": "Was pulled from an old smoking kiln after a rushed recovery went wrong. He was injured and mastered no breathing lesson."
+          }
+        ]
+      }
+    },
+    {
+      "id": "Leave",
+      "label": "Keep your breath. We are leaving.",
+      "text": "The voice continues counting while your men collect their things. %companion% leaves a cup of water outside the opening.\n\nThe last thing you hear is an impatient instruction to start again. Nobody in the company answers."
+    }
+  ],
+  "template": "road_adventure"
+}

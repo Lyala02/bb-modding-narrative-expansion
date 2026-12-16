@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_watch_word",
+  "title": "The Password Was Too Long",
+  "image": "gfx/ui/events/ne_road_password.png",
+  "rarity": "common",
+  "family": "watch_routine",
+  "tags": [
+    "camp",
+    "watch",
+    "fresh_service"
+  ],
+  "cooldown_days": 100,
+  "maximum_occurrences": 3,
+  "requirements": {
+    "minimum_day": 5,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "night"
+  },
+  "participants": [
+    {
+      "id": "sentry",
+      "query": "newest",
+      "maximum_service": 7
+    },
+    {
+      "id": "relief",
+      "query": "any",
+      "minimum_service": 14
+    }
+  ],
+  "text": [
+    "watch_word_opening",
+    "watch_word_decision"
+  ],
+  "choices": [
+    {
+      "id": "short",
+      "label": "Use the short version. Tell every man on watch.",
+      "text": "The shorter word goes round the posts. {sentry} makes the relief give it twice. On the third attempt you ask him to provide the answer himself. He does, then tries to make the other man forget it by starting a different conversation. The relief refuses to be helped.",
+      "effects": []
+    },
+    {
+      "id": "repeat",
+      "label": "Keep it. Practise the whole exchange together.",
+      "text": "You rehearse the full exchange. They change places, say it again and finally agree on the colour. {sentry} insists on one last attempt without help. He gets it right. The relief congratulates him with such solemnity that you have to send both men to their posts before the argument changes subject.",
+      "effects": []
+    }
+  ],
+  "template": "watch_word",
+  "tone": "wry",
+  "length": "short",
+  "review": {
+    "brief": "A recent hire cannot repeat the watch password; shorten it or rehearse the full exchange.",
+    "status": "sampled",
+    "reviewer": "Codex editorial rewrite, 2 November 2026",
+    "notes": "Revised from the 2 November full-library assessment. Source and rendered checks are recorded in the new delivery receipt; historical R6 reviews do not certify these words. Human taste remains separate."
+  },
+  "freshness": {
+    "actor": "sentry",
+    "maximum_service": 7
+  }
+}

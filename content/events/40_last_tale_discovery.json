@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "template": "persistent_story",
+  "id": "event.ne_tale_discovery",
+  "state_prefix": "NE070.Event.last_tale.discovery",
+  "title": "Beyond the Last Tale",
+  "weight": 2,
+  "text": "The old man has made himself a desk of a milestone. His paper is weighted with four little stones. He asks whether your company has seen a beast beneath the black water, an ancient line which would not break, a library sunk from the daylight and the terror that walked the northern snow.\n\nThe men stop joking. He turns a page toward you. It describes a fighting man dying: the ground beneath his knees, the hand which fails to hold him, the words nobody will hear. There is no name, no company banner, nothing to tell you whose death this is meant to be.\n\nYou ask the writer's name. He dips his quill instead of answering. At the bottom of the page, beneath the last line, the ink is still wet.",
+  "chain": {
+    "id": "last_tale",
+    "stage": "discovery",
+    "delay_days": 0
+  },
+  "actors": [],
+  "choices": [
+    {
+      "id": "Investigate",
+      "outcome": "NE070.Investigate",
+      "label": "Follow the account.",
+      "text": "You reach for the page. The old man lets you take it, though he keeps a finger beneath the last line until you have read it twice. A narrow road is marked on the back.\n\nOne of the men asks who the account is about. The old man taps the road and returns to his writing. You fold the paper and put it inside your coat. For now, you have a place to look and no name to look for.",
+      "close": "Continue",
+      "requires": [],
+      "effects": [],
+      "transition": {
+        "stage": "investigation",
+        "status": "waiting",
+        "postpone": false
+      }
+    },
+    {
+      "id": "Later",
+      "outcome": "NE070.Later",
+      "label": "We will return to this.",
+      "text": "You leave the paper beneath its stones. The old man puts his quill down. He seems willing to wait, which is less reassuring than an argument would have been.\n\nOn the road, the men argue about the account. A man dying on his knees could be anyone, one says. Another asks why the writer stopped your company. Neither has an answer.",
+      "close": "Continue",
+      "requires": [],
+      "effects": [],
+      "transition": {
+        "stage": "discovery",
+        "status": "waiting",
+        "postpone": true
+      }
+    }
+  ]
+}

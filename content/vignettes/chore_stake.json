@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_chore_stake",
+  "title": "Not for a Watch",
+  "image": "gfx/ui/events/ne_0115_board_piece.png",
+  "rarity": "uncommon",
+  "family": "company_pastimes",
+  "tags": [
+    "camp",
+    "night",
+    "wager"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 11,
+    "minimum_roster": 4,
+    "terrain": "any",
+    "time": "night"
+  },
+  "participants": [
+    {
+      "id": "gambler",
+      "query": "any",
+      "backgrounds": [
+        "background.gambler"
+      ]
+    },
+    {
+      "id": "monk",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "chore_stake_opening",
+    "chore_stake_decision"
+  ],
+  "choices": [
+    {
+      "id": "nothing",
+      "label": "Bowls, not watches. Play on.",
+      "text": "{gambler} loses on the next move. {monk} immediately produces his bowl, which still has supper round its rim.\n\n\"You could at least have finished it,\" {gambler} says.\n\n\"I did. That is the part you have won.\" The watch goes out as assigned while {gambler} looks for a rag.",
+      "effects": []
+    },
+    {
+      "id": "stop",
+      "label": "No duties on the board. Finish for the game itself.",
+      "text": "{monk} puts his bowl away. {gambler} makes the last move and loses. He spreads both hands as if this proves something about your judgement.\n\nHis opponent begins putting the pieces away. \"Shall we try your wager when you are winning?\" he asks.",
+      "effects": []
+    }
+  ],
+  "template": "chore_stake",
+  "tone": "wry",
+  "length": "short",
+  "review": {
+    "brief": "A board-game wager reaches company duties; the captain confines it to bowls or ends the stakes.",
+    "status": "sampled",
+    "reviewer": "Codex independent editorial review and rewrite after Grok implementation",
+    "notes": "Complete prompt and both outcomes rewritten after independent audit. Existing exact selectors retained or corrected as recorded in JSON; no age or invented tracked achievement inferred. Reused owned artwork reviewed at native size; human taste and new native acceptance remain pending."
+  }
+}

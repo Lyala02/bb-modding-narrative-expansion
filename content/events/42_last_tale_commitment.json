@@ -1,0 +1,110 @@
+{
+  "schema_version": 1,
+  "template": "persistent_story",
+  "id": "event.ne_tale_commitment",
+  "state_prefix": "NE070.Event.last_tale.commitment",
+  "title": "Beyond the Last Tale",
+  "weight": 15,
+  "text": "The table is too small for the room. On it lie a clean page and a quill with no ink beside it. The chronicler waits behind the chair, his hands folded over its back.\n\nHe looks past the younger men. The one who sits here must have returned from the Kraken, the Black Monolith, the Sunken Library and the Ijirok. The account has followed those deeds this far; it will follow only one man beyond them. A brother asks whether the writer has ever had to stand where he puts other men. The old man pulls the chair out.\n\nChoose one of the named brothers below, or leave the chair empty for now. Once a man commits, this campaign has no second attempt. His death, departure or later refusal ends the opportunity; another brother cannot take his place.",
+  "chain": {
+    "id": "last_tale",
+    "stage": "commitment",
+    "delay_days": 0
+  },
+  "actors": [
+    {
+      "id": "candidate1",
+      "select": {
+        "type": "TaleCandidate",
+        "index": 0
+      }
+    },
+    {
+      "id": "candidate2",
+      "select": {
+        "type": "TaleCandidate",
+        "index": 1
+      }
+    },
+    {
+      "id": "candidate3",
+      "select": {
+        "type": "TaleCandidate",
+        "index": 2
+      }
+    }
+  ],
+  "choices": [
+    {
+      "id": "Candidate1",
+      "outcome": "NE070.Candidate1",
+      "label": "Take the page, %candidate1%.",
+      "text": "%candidate1% sits down. The chronicler pushes the sheet toward him. Letters appear where the quill's shadow crosses it, though its point has not yet touched the paper.\n\nYour brother reads without speaking. When he rises, his name remains at the top. The old man takes the chair away. There will be no substitute.",
+      "close": "Continue",
+      "requires": [
+        {
+          "type": "HasActor",
+          "actor": "candidate1"
+        }
+      ],
+      "effects": [],
+      "transition": {
+        "stage": "finale",
+        "status": "waiting",
+        "postpone": false
+      }
+    },
+    {
+      "id": "Candidate2",
+      "outcome": "NE070.Candidate2",
+      "label": "Take the page, %candidate2%.",
+      "text": "%candidate2% sits down. The chronicler pushes the sheet toward him. Letters appear where the quill's shadow crosses it, though its point has not yet touched the paper.\n\nYour brother reads without speaking. When he rises, his name remains at the top. The old man takes the chair away. There will be no substitute.",
+      "close": "Continue",
+      "requires": [
+        {
+          "type": "HasActor",
+          "actor": "candidate2"
+        }
+      ],
+      "effects": [],
+      "transition": {
+        "stage": "finale",
+        "status": "waiting",
+        "postpone": false
+      }
+    },
+    {
+      "id": "Candidate3",
+      "outcome": "NE070.Candidate3",
+      "label": "Take the page, %candidate3%.",
+      "text": "%candidate3% sits down. The chronicler pushes the sheet toward him. Letters appear where the quill's shadow crosses it, though its point has not yet touched the paper.\n\nYour brother reads without speaking. When he rises, his name remains at the top. The old man takes the chair away. There will be no substitute.",
+      "close": "Continue",
+      "requires": [
+        {
+          "type": "HasActor",
+          "actor": "candidate3"
+        }
+      ],
+      "effects": [],
+      "transition": {
+        "stage": "finale",
+        "status": "waiting",
+        "postpone": false
+      }
+    },
+    {
+      "id": "Later",
+      "outcome": "NE070.Later",
+      "label": "Nobody sits here today.",
+      "text": "You leave the chair empty. The chronicler places the quill across the clean page. He makes no mark as the men file out.\n\nOne brother asks whether the old man will be here when you return. You tell him to keep walking. For now, no name has been given.",
+      "close": "Continue",
+      "requires": [],
+      "effects": [],
+      "transition": {
+        "stage": "commitment",
+        "status": "waiting",
+        "postpone": true
+      }
+    }
+  ]
+}

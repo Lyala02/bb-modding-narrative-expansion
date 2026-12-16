@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_washing_line",
+  "title": "The Last Dry Shirt",
+  "image": "gfx/ui/events/ne_road_swim.png",
+  "rarity": "common",
+  "family": "personal_upkeep",
+  "tags": [
+    "travel",
+    "washing",
+    "water"
+  ],
+  "cooldown_days": 120,
+  "maximum_occurrences": 3,
+  "requirements": {
+    "minimum_day": 5,
+    "minimum_roster": 4,
+    "terrain": "forest",
+    "time": "day",
+    "location": "wilderness"
+  },
+  "participants": [
+    {
+      "id": "washer",
+      "query": "any"
+    },
+    {
+      "id": "holder",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "washing_line_opening",
+    "washing_line_decision"
+  ],
+  "choices": [
+    {
+      "id": "line",
+      "label": "Run a line to the branch. Keep the dry things at one end.",
+      "text": "A line goes up. {holder} returns the dry shirt and begins separating the belts. {washer} wrings each garment before hanging it. The fellow who demanded dryness immediately offers advice about knotting the line. Nobody agrees to hold his shirt while he demonstrates.",
+      "effects": []
+    },
+    {
+      "id": "turns",
+      "label": "Half out, half in. Wash in turns.",
+      "text": "The first men come out to dress. {holder} hands the shirt back and finally goes into the water. Its owner starts advising him from the dry bank. The first splash misses the boots. The second does not. {washer} declares that pair clean enough without further work.",
+      "effects": []
+    }
+  ],
+  "template": "washing_line",
+  "tone": "wry",
+  "length": "short",
+  "review": {
+    "brief": "Men washing at a stream have left only one shirt dry; choose a washing rotation or a line.",
+    "status": "sampled",
+    "reviewer": "Codex editorial rewrite, 2 November 2026",
+    "notes": "Revised from the 2 November full-library assessment. Source and rendered checks are recorded in the new delivery receipt; historical R6 reviews do not certify these words. Human taste remains separate."
+  }
+}

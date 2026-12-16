@@ -1,0 +1,323 @@
+{
+  "schema_version": 2,
+  "id": "event.ne_road_copper",
+  "state_prefix": "NE076.copper",
+  "title": "A Copper on the Post",
+  "image": "gfx/ui/events/ne_road_copper.png",
+  "weight": 5,
+  "text": "A copper has been nailed to a fencepost. Whoever hits it may keep it, although the ammunition already scattered in the grass suggests that the company has misunderstood commerce.\n\n%first% says the wind has shifted. %second% says the post is leaning. %third% examines the coin and asks whether anyone has checked that it is real. The spectators offer to hold the post steady until you point out what this would involve.\n\nThere is room for a safe shooting lane here. You clear everyone from beyond the target and consider whether the men should be practising, competing, or gathering up the ammunition they have already spent.",
+  "schedule": {
+    "key": "copper",
+    "competition": true
+  },
+  "setting": {
+    "terrain": "open",
+    "time": "day",
+    "resources": {
+      "ammo": 5
+    }
+  },
+  "actors": [
+    {
+      "id": "first",
+      "profile": "healthy",
+      "stat": "RangedSkill"
+    },
+    {
+      "id": "second",
+      "profile": "healthy",
+      "stat": "RangedSkill"
+    },
+    {
+      "id": "third",
+      "profile": "healthy",
+      "stat": "RangedSkill"
+    }
+  ],
+  "choices": [
+    {
+      "id": "Contest",
+      "label": "Five ammunition for a proper contest.",
+      "text": "The post is measured, the distance agreed, and the spectators placed well behind the shooters. The copper has acquired more scratches than value. Three brothers step forward; you may back one of them or simply watch the shooting.",
+      "next": true,
+      "requires": {
+        "ammo": 5
+      }
+    },
+    {
+      "id": "Practice",
+      "label": "Spend five ammunition. Let them practise without wagers.",
+      "text": "The competition becomes a patient exercise in aim and recovery. %first% marks the useful shots. %second% retrieves what can be used again. By the last round, %winner% has the tightest group and a copper which will never again pass for an undamaged coin.\n\nThe men keep the lesson to themselves. It was an afternoon's practice, not a revelation, and you are content with that.",
+      "requires": {
+        "ammo": 5
+      },
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "ammo",
+          "amount": -5
+        },
+        {
+          "type": "Mood",
+          "actor": "winner",
+          "amount": 0.3,
+          "reason": "Shot the best group at the roadside target"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "winner",
+          "key": "first_win",
+          "memory": "Shot the best group during company marksmanship practice at a roadside post."
+        }
+      ]
+    },
+    {
+      "id": "Collect",
+      "label": "Collect the arrows. The post has surrendered.",
+      "text": "The men search the grass. Some of the recovered shafts are beyond help; others are not theirs, a discovery which inspires a short and unhelpful discussion of previous captains. The copper returns to the purse of the man who provided it. It has earned its retirement."
+    },
+    {
+      "id": "Back_first",
+      "label": "%first%, take your place.",
+      "text": "He takes the marked line.",
+      "from": "Contest",
+      "requires": {
+        "ammo": 5
+      },
+      "check": {
+        "actor": "first",
+        "contest": true
+      },
+      "success": {
+        "text": "Your chosen shooter lets the noise behind him settle before he looses. The winning shot clips the copper against the post. It is a small sound, but the audience provides the rest.\n\n%winner% prises the bent coin free and holds it up. Nobody believes the account he begins telling of the distance. They were all standing there, which seems only to encourage him.",
+        "effects": [
+          {
+            "type": "Resource",
+            "resource": "ammo",
+            "amount": -5
+          },
+          {
+            "type": "Mood",
+            "actor": "first",
+            "amount": 0.5,
+            "reason": "Won the marksmanship contest with the captain's backing"
+          }
+        ],
+        "dcd": [
+          {
+            "actor": "winner",
+            "key": "first_win",
+            "memory": "Won the company's marksmanship contest, striking a copper nailed to a post."
+          }
+        ]
+      },
+      "failure": {
+        "text": "The shot is respectable. It is also beaten. %winner% puts a tighter group around the mark, then removes the copper with a shot which leaves little room for argument.\n\nYour chosen shooter examines his weapon as though it has disappointed him personally. The spectators are invited to try doing better. None accept. Five ammunition have bought practice and a tolerable story, which is more than some battles provide.",
+        "effects": [
+          {
+            "type": "Resource",
+            "resource": "ammo",
+            "amount": -5
+          },
+          {
+            "type": "Mood",
+            "actor": "winner",
+            "amount": 0.4,
+            "reason": "Won the company's marksmanship contest"
+          },
+          {
+            "type": "Mood",
+            "actor": "first",
+            "amount": -0.1,
+            "reason": "Was beaten after the captain backed his shooting"
+          }
+        ],
+        "dcd": [
+          {
+            "actor": "winner",
+            "key": "first_win",
+            "memory": "Won the company's marksmanship contest, striking a copper nailed to a post."
+          }
+        ]
+      }
+    },
+    {
+      "id": "Back_second",
+      "label": "%second%, take your place.",
+      "text": "He takes the marked line.",
+      "from": "Contest",
+      "requires": {
+        "ammo": 5
+      },
+      "check": {
+        "actor": "second",
+        "contest": true
+      },
+      "success": {
+        "text": "Your chosen shooter lets the noise behind him settle before he looses. The winning shot clips the copper against the post. It is a small sound, but the audience provides the rest.\n\n%winner% prises the bent coin free and holds it up. Nobody believes the account he begins telling of the distance. They were all standing there, which seems only to encourage him.",
+        "effects": [
+          {
+            "type": "Resource",
+            "resource": "ammo",
+            "amount": -5
+          },
+          {
+            "type": "Mood",
+            "actor": "second",
+            "amount": 0.5,
+            "reason": "Won the marksmanship contest with the captain's backing"
+          }
+        ],
+        "dcd": [
+          {
+            "actor": "winner",
+            "key": "first_win",
+            "memory": "Won the company's marksmanship contest, striking a copper nailed to a post."
+          }
+        ]
+      },
+      "failure": {
+        "text": "The shot is respectable. It is also beaten. %winner% puts a tighter group around the mark, then removes the copper with a shot which leaves little room for argument.\n\nYour chosen shooter examines his weapon as though it has disappointed him personally. The spectators are invited to try doing better. None accept. Five ammunition have bought practice and a tolerable story, which is more than some battles provide.",
+        "effects": [
+          {
+            "type": "Resource",
+            "resource": "ammo",
+            "amount": -5
+          },
+          {
+            "type": "Mood",
+            "actor": "winner",
+            "amount": 0.4,
+            "reason": "Won the company's marksmanship contest"
+          },
+          {
+            "type": "Mood",
+            "actor": "second",
+            "amount": -0.1,
+            "reason": "Was beaten after the captain backed his shooting"
+          }
+        ],
+        "dcd": [
+          {
+            "actor": "winner",
+            "key": "first_win",
+            "memory": "Won the company's marksmanship contest, striking a copper nailed to a post."
+          }
+        ]
+      }
+    },
+    {
+      "id": "Back_third",
+      "label": "%third%, take your place.",
+      "text": "He takes the marked line.",
+      "from": "Contest",
+      "requires": {
+        "ammo": 5
+      },
+      "check": {
+        "actor": "third",
+        "contest": true
+      },
+      "success": {
+        "text": "Your chosen shooter lets the noise behind him settle before he looses. The winning shot clips the copper against the post. It is a small sound, but the audience provides the rest.\n\n%winner% prises the bent coin free and holds it up. Nobody believes the account he begins telling of the distance. They were all standing there, which seems only to encourage him.",
+        "effects": [
+          {
+            "type": "Resource",
+            "resource": "ammo",
+            "amount": -5
+          },
+          {
+            "type": "Mood",
+            "actor": "third",
+            "amount": 0.5,
+            "reason": "Won the marksmanship contest with the captain's backing"
+          }
+        ],
+        "dcd": [
+          {
+            "actor": "winner",
+            "key": "first_win",
+            "memory": "Won the company's marksmanship contest, striking a copper nailed to a post."
+          }
+        ]
+      },
+      "failure": {
+        "text": "The shot is respectable. It is also beaten. %winner% puts a tighter group around the mark, then removes the copper with a shot which leaves little room for argument.\n\nYour chosen shooter examines his weapon as though it has disappointed him personally. The spectators are invited to try doing better. None accept. Five ammunition have bought practice and a tolerable story, which is more than some battles provide.",
+        "effects": [
+          {
+            "type": "Resource",
+            "resource": "ammo",
+            "amount": -5
+          },
+          {
+            "type": "Mood",
+            "actor": "winner",
+            "amount": 0.4,
+            "reason": "Won the company's marksmanship contest"
+          },
+          {
+            "type": "Mood",
+            "actor": "third",
+            "amount": -0.1,
+            "reason": "Was beaten after the captain backed his shooting"
+          }
+        ],
+        "dcd": [
+          {
+            "actor": "winner",
+            "key": "first_win",
+            "memory": "Won the company's marksmanship contest, striking a copper nailed to a post."
+          }
+        ]
+      }
+    },
+    {
+      "id": "Watch",
+      "label": "I will watch without backing anyone.",
+      "text": "You keep your judgement until the final shot. %winner% earns the bent copper. The spectators claim to have favoured him all along, although several have just changed sides of the post.",
+      "from": "Contest",
+      "requires": {
+        "ammo": 5
+      },
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "ammo",
+          "amount": -5
+        },
+        {
+          "type": "Mood",
+          "actor": "winner",
+          "amount": 0.4,
+          "reason": "Won the company's marksmanship contest"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "winner",
+          "key": "first_win",
+          "memory": "Won the company's marksmanship contest, striking a copper nailed to a post."
+        }
+      ]
+    },
+    {
+      "id": "End",
+      "label": "Save the ammunition.",
+      "text": "The marked line is scuffed away. The post remains undefeated until a spectator removes the coin with a knife, a technique the shooters refuse to recognise.",
+      "from": "Contest"
+    }
+  ],
+  "contest": {
+    "actors": [
+      "first",
+      "second",
+      "third"
+    ],
+    "weights": {
+      "RangedSkill": 85,
+      "Initiative": 15
+    }
+  },
+  "template": "road_company"
+}

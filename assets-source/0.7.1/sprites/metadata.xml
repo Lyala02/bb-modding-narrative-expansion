@@ -1,0 +1,6 @@
+<brush name="gfx/ne_070.png" version="17">
+<sprite id="ne_ashen_oath_armament" offsetY="35" ic="FFFFFFFF" width="130" height="142" img="ne_ashen_oath_armament.png" left="-64" right="32" top="-61" bottom="49" />
+<sprite id="ne_echo_hex" ic="FFFFFFFF" width="32" height="32" img="ne_echo_hex.png" />
+<sprite id="ne_echo_hex_soft" ic="FFFFFFFF" width="32" height="32" img="ne_echo_hex_soft.png" />
+<sprite id="ne_echo_hex_bright" ic="FFFFFFFF" width="32" height="32" img="ne_echo_hex_bright.png" />
+</brush>

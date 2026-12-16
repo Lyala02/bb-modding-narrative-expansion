@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_foreign_pot",
+  "title": "The Borrowed Pot",
+  "image": "gfx/ui/events/ne_road_kiln.png",
+  "rarity": "uncommon",
+  "family": "ordinary_courtesy",
+  "tags": [
+    "mountains",
+    "background_work"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 14,
+    "minimum_roster": 2,
+    "terrain": "mountains",
+    "time": "day",
+    "location": "wilderness"
+  },
+  "participants": [
+    {
+      "id": "mason",
+      "query": "any",
+      "backgrounds": [
+        "background.mason"
+      ]
+    },
+    {
+      "id": "helper",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "foreign_pot_opening",
+    "foreign_pot_decision"
+  ],
+  "choices": [
+    {
+      "id": "outside",
+      "label": "Help carry her clay. We did borrow the pot.",
+      "text": "You take a basket and give the other to {helper}. The potter shows you where the good clay starts beneath the grit.\n\nBy the time both baskets are back, she has stopped arguing. {mason} leaves the pot on her bench with the crack facing up. She hands {helper} a scrap of cloth to wipe his hands. He checks it for holes before accepting it.",
+      "effects": []
+    },
+    {
+      "id": "pull",
+      "label": "Return the pot. An old crack is not our debt.",
+      "text": "{mason} sets the pot on the bench. The potter runs a nail down the sooty crack and asks whether he is always this helpful with other people's property.\n\n{helper} starts to answer. You send him back to the wagon before he can. As you leave, the potter is already examining the pot from inside, holding it toward the kiln's light.",
+      "effects": []
+    }
+  ],
+  "template": "foreign_pot",
+  "tone": "tense",
+  "length": "standard",
+  "review": {
+    "brief": "A borrowed vessel cracks at an active potter's kiln; a knowledgeable brother can identify an old defect but the captain decides responsibility. Replaces implausible company brick-firing and stays distinct from shelter-at-kiln scenes.",
+    "status": "sampled",
+    "reviewer": "Codex editorial revision; independent root review pending",
+    "notes": "Complete prompt and both outcomes rewritten from the implementation candidate. Native acceptance and human taste remain unclaimed."
+  }
+}

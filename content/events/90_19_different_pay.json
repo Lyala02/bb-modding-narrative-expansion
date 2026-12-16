@@ -1,0 +1,82 @@
+{
+  "schema_version": 2,
+  "template": "road_company",
+  "id": "event.ne_081_different_pay",
+  "state_prefix": "NE081.Scene.different_pay",
+  "title": "Same Fire, Different Pay",
+  "image": "gfx/ui/events/ne_081_different_pay.png",
+  "weight": 2,
+  "text": "By the time the laughter stops, %high% has already said the number twice. He says it a third time, more quietly: %high_pay% crowns a day. %low% is still holding up the coins in his own palm. His daily rate is %low_pay%. The two men have learned the same number of hard lessons.\n\nYour best-paid man looks from one face to another. He thought everybody knew. He thought everybody was paid much the same. Now the cook is counting, and the watch has come over to hear the answer.\n\nThe men want thirty percent more. They are not asking you to cut %high%'s agreed wage. They want the rest raised from the rate each man receives today. The affected daily payroll is %old_bill% crowns; a thirty-percent settlement would make it approximately %new_bill%.\n\nThere is room to bargain once. There is also a road out of the company, and %leave0% and %leave1% are already standing nearer it than before.",
+  "schedule": {
+    "key": "different_pay",
+    "minimum_day": 40,
+    "maximum_occurrences": 1,
+    "cooldown_days": 40
+  },
+  "setting": {
+    "terrain": "any",
+    "time": "night",
+    "minimum_roster": 8
+  },
+  "actors": [],
+  "choices": [
+    {
+      "id": "Thirty",
+      "label": "Thirty percent. Put it in the book.",
+      "text": "The spokesman listens while you repeat the terms. Nobody asks the best-paid man to surrender what was already agreed to him. The rest will receive the increase calculated from their present wage. There are still differences between the purses, but there is now an answer to the question that brought them here."
+    },
+    {
+      "id": "Twenty",
+      "label": "Twenty percent. An 80% chance to settle it here.",
+      "text": "You lay out the cost of food, steel and the men who have not yet been paid by your employers. The spokesman listens. He has heard accounts used as an excuse before, but this time you have put the figures where he can see them.",
+      "next": true
+    },
+    {
+      "id": "Ten",
+      "label": "Ten percent. A 45% chance of agreement.",
+      "text": "You offer ten percent and explain how much of the next payment is already owed to people who do not carry a company spear. The spokesman folds his arms. The men behind him wait to discover whether that answer is enough.",
+      "next": true
+    },
+    {
+      "id": "Zero",
+      "label": "No increase. Hear the accounts first. A 15% chance.",
+      "text": "You offer the accounts instead of a raise. It is a difficult argument to make beside a man whose purse is twice his companion's. Still, the company has survived difficult arguments before. You wait while the spokesman decides whether this can be one of them.",
+      "next": true
+    },
+    {
+      "id": "Bonus",
+      "label": "Five days' pay now. No new daily rate.",
+      "text": "You offer a single payment instead of an increase to the daily bill. The men count what that means for their own purses. It is money they can hold today, which gives it an advantage over promises about future contracts. The spokesman agrees to carry the offer back to the fire.",
+      "when": "CanBonus"
+    },
+    {
+      "id": "Refuse",
+      "label": "No raise. Those two leave the company.",
+      "text": "The answer reaches the men before the spokesman has finished turning around. Two of the smallest purses are set beside the fire, then taken up again with the rest of their owners' belongings. No man has died, but the company has become smaller in a way that does not feel like an ordinary dismissal.",
+      "when": "CanRefusePay"
+    },
+    {
+      "id": "SettleTwenty",
+      "label": "Put the agreement in the book.",
+      "text": "The last offer is repeated plainly, so that no man can leave this fire claiming he heard a different figure. The spokesman nods. The company has its answer, and you will have to live with its cost.",
+      "from": "Twenty"
+    },
+    {
+      "id": "SettleTen",
+      "label": "Put the agreement in the book.",
+      "text": "The last offer is repeated plainly, so that no man can leave this fire claiming he heard a different figure. The spokesman nods. The company has its answer, and you will have to live with its cost.",
+      "from": "Ten"
+    },
+    {
+      "id": "SettleZero",
+      "label": "Put the agreement in the book.",
+      "text": "The last offer is repeated plainly, so that no man can leave this fire claiming he heard a different figure. The spokesman nods. The company has its answer, and you will have to live with its cost.",
+      "from": "Zero"
+    }
+  ],
+  "when": "PayWhen",
+  "on_enter": "PayPrepare",
+  "on_choice": "PayChoice",
+  "on_preflight": "CompanyPreflight",
+  "on_prompt": "PayPrompt"
+}

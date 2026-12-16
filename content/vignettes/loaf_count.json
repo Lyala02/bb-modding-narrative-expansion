@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_loaf_count",
+  "title": "The Missing Sack",
+  "image": "gfx/ui/events/ne_0115_oven_door.png",
+  "rarity": "common",
+  "family": "small_trade",
+  "tags": [
+    "settlement",
+    "food",
+    "trade"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 8,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "day",
+    "location": "settlement"
+  },
+  "participants": [
+    {
+      "id": "miller",
+      "query": "any",
+      "backgrounds": [
+        "background.miller"
+      ]
+    },
+    {
+      "id": "hand",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "loaf_count_opening",
+    "loaf_count_decision"
+  ],
+  "choices": [
+    {
+      "id": "sack",
+      "label": "Wait for the missing sack.",
+      "text": "{miller} goes inside and identifies the sack personally. The assistant emerges apologizing to everyone except the workmen carrying the door. {hand} pulls the cart clear. One workman asks whether anyone would like to count the hinges. The miller checks the tally before allowing an answer.",
+      "effects": []
+    },
+    {
+      "id": "less",
+      "label": "Let the bakery sort it out. Move the cart.",
+      "text": "You help {hand} clear the street. {miller} stays with the baker and the missing sack. Her assistant catches up carrying it on his shoulder. He drops it onto the cart and says the door is in. Your brother asks whether the count is now correct. The assistant has already left.",
+      "effects": []
+    }
+  ],
+  "template": "loaf_count",
+  "tone": "mundane",
+  "length": "short",
+  "review": {
+    "brief": "A bakery delivery is short one sack while an oven door blocks the street; the captain chooses which work to move first.",
+    "status": "sampled",
+    "reviewer": "Codex editorial rewrite, 2 November 2026",
+    "notes": "Revised from the 2 November full-library assessment. Source and rendered checks are recorded in the new delivery receipt; historical R6 reviews do not certify these words. Human taste remains separate."
+  }
+}

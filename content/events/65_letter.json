@@ -1,0 +1,115 @@
+{
+  "schema_version": 2,
+  "id": "event.ne_road_letter",
+  "state_prefix": "NE076.letter",
+  "title": "What the Letter Says",
+  "image": "gfx/ui/events/ne_road_letter.png",
+  "weight": 5,
+  "text": "The letter begins 'To my beloved wife.' %recipient% asks whether that sounds too familiar. Beside him, %writer% has already crossed out three accounts of the same battle. In the first, your men were outnumbered. In the second, they were asleep. In the third, nobody mentions the pigs.\n\nThe writer puts down his quill and asks which version is to be believed. %recipient% says the purpose is to stop his family worrying, not to provide evidence for a court. A little way off, another man has been waiting for the use of the ink. He is pretending not to listen.\n\nThe road does not grow shorter because a man has people at its other end. Sometimes a few lines can make it easier to walk.",
+  "schedule": {
+    "key": "letter",
+    "cooldown_days": 40,
+    "maximum_occurrences": 2
+  },
+  "setting": {
+    "time": "night",
+    "minimum_roster": 2
+  },
+  "actors": [
+    {
+      "id": "writer",
+      "profile": "writer"
+    },
+    {
+      "id": "recipient",
+      "profile": "brother"
+    }
+  ],
+  "choices": [
+    {
+      "id": "Comfort",
+      "label": "Tell them enough to sleep. Leave out the pigs.",
+      "text": "The battle becomes difficult, the company steadfast, and the pay reliable. %writer% draws the line at describing the captain as handsome; there is only so much ink.\n\n%recipient% folds the finished letter with unusual care. He knows which parts of it are kindness. That seems to make them more valuable to him.",
+      "effects": [
+        {
+          "type": "Mood",
+          "actor": "recipient",
+          "amount": 0.3,
+          "reason": "Wrote a reassuring letter home"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "recipient",
+          "key": "letter",
+          "memory": "Sent a reassuring letter home with the captain's approval, softening the account of life on the road."
+        }
+      ]
+    },
+    {
+      "id": "Truth",
+      "label": "Write what happened. He can decide what to send.",
+      "text": "%writer% produces a fourth account. It contains the pigs. %recipient% reads it aloud twice, asks for one sentence to be removed, then decides it should stay.\n\nWhen the letter is folded, he looks relieved in a way a better story did not seem likely to produce. The truth will travel slowly. For once, that may be an advantage.",
+      "effects": [
+        {
+          "type": "Mood",
+          "actor": "recipient",
+          "amount": 0.2,
+          "reason": "Sent an honest account of his life to his family"
+        },
+        {
+          "type": "Mood",
+          "actor": "writer",
+          "amount": 0.1,
+          "reason": "Was allowed to write an honest letter"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "recipient",
+          "key": "letter",
+          "memory": "Sent an honest letter home after the captain left the final account in his hands."
+        }
+      ]
+    },
+    {
+      "id": "Post",
+      "label": "Forty crowns for paper and postage. Let everyone write.",
+      "text": "Paper is divided, ink stretched, and men who have not held a quill in years discover that their hands can still betray them in peacetime. %writer% serves as scribe until his fingers cramp.\n\nThe packet is thicker than you expected. You pay a reliable carrier forty crowns and watch several men follow it with their eyes. The company feels a little less like a place from which nobody ever returns.",
+      "requires": {
+        "crowns": 40
+      },
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "crowns",
+          "amount": -40
+        },
+        {
+          "type": "MoodAll",
+          "amount": 0.2,
+          "reason": "The captain paid for letters home"
+        },
+        {
+          "type": "Mood",
+          "actor": "writer",
+          "amount": 0.1,
+          "reason": "Helped his companions write home"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "recipient",
+          "key": "letter",
+          "memory": "Sent a letter home when the captain paid for paper and reliable postage for the company."
+        },
+        {
+          "actor": "writer",
+          "key": "scribe",
+          "memory": "Helped his companions write home when the captain arranged paper and postage."
+        }
+      ]
+    }
+  ],
+  "template": "road_company"
+}

@@ -1,0 +1,1097 @@
+{
+  "schema_version": 1,
+  "templates": {
+    "quiet_work": {
+      "roles": [
+        "brother"
+      ],
+      "sections": [
+        "equipment_opening",
+        "equipment_reply"
+      ],
+      "brief": "A quiet maintenance halt; modest mood relief."
+    },
+    "road_interval": {
+      "roles": [],
+      "sections": [
+        "weather_opening",
+        "weather_ending"
+      ],
+      "brief": "Mundane travel without forced personalization."
+    },
+    "short_account": {
+      "roles": [
+        "elder",
+        "recruit"
+      ],
+      "sections": [
+        "veteran_opening",
+        "veteran_detail",
+        "veteran_ending"
+      ],
+      "brief": "A genuine veteran gives an unheroic account to a newcomer."
+    },
+    "small_purchase": {
+      "roles": [
+        "buyer",
+        "witness"
+      ],
+      "sections": [
+        "whetstone_opening",
+        "whetstone_ending"
+      ],
+      "brief": "A tiny tools purchase with a free refusal."
+    },
+    "tent_runoff": {
+      "roles": [
+        "keeper"
+      ],
+      "sections": [
+        "tent_runoff_opening",
+        "tent_runoff_decision"
+      ],
+      "brief": "Rain runs beneath a tent; choose a small drainage cut or move the bedding uphill."
+    },
+    "letter_margin": {
+      "roles": [
+        "writer",
+        "reader"
+      ],
+      "sections": [
+        "letter_margin_opening",
+        "letter_margin_decision"
+      ],
+      "brief": "A messenger helps a brother shorten an ordinary letter without choosing his words for him."
+    },
+    "bowl_measure": {
+      "roles": [
+        "server",
+        "complainer"
+      ],
+      "sections": [
+        "bowl_measure_opening",
+        "bowl_measure_decision"
+      ],
+      "brief": "Unequal bowls cause a ration complaint; settle equal serving by ladle or rotate the first turn."
+    },
+    "pack_places": {
+      "roles": [
+        "newcomer",
+        "keeper"
+      ],
+      "sections": [
+        "pack_places_opening",
+        "pack_places_decision"
+      ],
+      "brief": "A recent hire cannot find his bowl in the shared baggage; choose a personal bundle or a marked pocket."
+    },
+    "wagon_patch": {
+      "roles": [
+        "tailor",
+        "holder"
+      ],
+      "sections": [
+        "wagon_patch_opening",
+        "wagon_patch_decision"
+      ],
+      "brief": "A tailor proposes a proper cover patch instead of tying down a loose wagon-canvas corner."
+    },
+    "first_supper": {
+      "roles": [
+        "newcomer",
+        "server"
+      ],
+      "sections": [
+        "first_supper_opening",
+        "first_supper_decision"
+      ],
+      "brief": "A recent hire waits for permission to eat; choose a seat or a practical serving duty."
+    },
+    "watch_word": {
+      "roles": [
+        "sentry",
+        "relief"
+      ],
+      "sections": [
+        "watch_word_opening",
+        "watch_word_decision"
+      ],
+      "brief": "A recent hire cannot repeat the watch password; shorten it or rehearse the full exchange."
+    },
+    "dawn_relief": {
+      "roles": [
+        "outgoing",
+        "incoming"
+      ],
+      "sections": [
+        "dawn_relief_opening",
+        "dawn_relief_decision"
+      ],
+      "brief": "Two men both wait for the other to finish a dawn watch handover; define the handover or take the lantern."
+    },
+    "helmet_hair": {
+      "roles": [
+        "customer",
+        "cutter"
+      ],
+      "sections": [
+        "helmet_hair_opening",
+        "helmet_hair_decision"
+      ],
+      "brief": "Hair catches under a helmet rim; choose a short trim or a tied cloth strip."
+    },
+    "uphill_stone": {
+      "roles": [
+        "hauler",
+        "spotter"
+      ],
+      "sections": [
+        "uphill_stone_opening",
+        "uphill_stone_decision"
+      ],
+      "brief": "A loose boulder blocks a mountain baggage path; shift it a little or lead the load around."
+    },
+    "mire_axle": {
+      "roles": [
+        "hauler",
+        "driver"
+      ],
+      "sections": [
+        "mire_axle_opening",
+        "mire_axle_decision"
+      ],
+      "brief": "A marsh cart keeps leaning because its load is high on one side; repack it or carry the upper bundle separately."
+    },
+    "washing_line": {
+      "roles": [
+        "washer",
+        "holder"
+      ],
+      "sections": [
+        "washing_line_opening",
+        "washing_line_decision"
+      ],
+      "brief": "Men washing at a stream have left only one shirt dry; choose a washing rotation or a line."
+    },
+    "clean_basin": {
+      "roles": [
+        "worker",
+        "butcher"
+      ],
+      "sections": [
+        "clean_basin_opening",
+        "clean_basin_decision"
+      ],
+      "brief": "A butcher objects to washing dirty work cloths in the hand basin; separate the washing or replace the water."
+    },
+    "bow_wait": {
+      "roles": [
+        "archer",
+        "waiting"
+      ],
+      "sections": [
+        "bow_wait_opening",
+        "bow_wait_decision"
+      ],
+      "brief": "One archer keeps resetting a practice shot while another waits; set a shot limit or a spoken count."
+    },
+    "shield_at_door": {
+      "roles": [
+        "carrier",
+        "helper"
+      ],
+      "sections": [
+        "shield_at_door_opening",
+        "shield_at_door_decision"
+      ],
+      "brief": "A shield catches a store doorway while unloading; change the passing method or use the outer yard."
+    },
+    "flour_sieve": {
+      "roles": [
+        "miller",
+        "cook"
+      ],
+      "sections": [
+        "flour_sieve_opening",
+        "flour_sieve_decision"
+      ],
+      "brief": "A miller finds grit in a little flour set aside for supper; sieve it carefully or thicken the pot another way."
+    },
+    "kindling_stack": {
+      "roles": [
+        "woodman",
+        "stacker"
+      ],
+      "sections": [
+        "kindling_stack_opening",
+        "kindling_stack_decision"
+      ],
+      "brief": "A lumberjack finds the dry kindling buried under wet logs; reorder the stack or split a little dry heartwood."
+    },
+    "kiln_draft": {
+      "roles": [
+        "miner",
+        "scout"
+      ],
+      "sections": [
+        "kiln_draft_opening",
+        "kiln_draft_decision"
+      ],
+      "brief": "A miner checks a disused kiln proposed as a rain shelter; keep to its sound entrance or remain outside."
+    },
+    "tally_copy": {
+      "roles": [
+        "scribe",
+        "keeper"
+      ],
+      "sections": [
+        "tally_copy_opening",
+        "tally_copy_decision"
+      ],
+      "brief": "A historian copying the supply list mixes bundles and individual pieces; choose units or a drawn example."
+    },
+    "bandage_water": {
+      "roles": [
+        "patient",
+        "helper"
+      ],
+      "sections": [
+        "bandage_water_opening",
+        "bandage_water_decision"
+      ],
+      "brief": "A currently hurt brother needs a fresh outer dressing; use medicine for a new one or wash spare cloth."
+    },
+    "shared_battle_map": {
+      "roles": [
+        "first",
+        "second"
+      ],
+      "sections": [
+        "shared_battle_map_opening",
+        "shared_battle_map_decision"
+      ],
+      "brief": "Two recorded participants in a recent shared battle keep turning a shared sketch to face their own way."
+    },
+    "first_kill_supper": {
+      "roles": [
+        "brother"
+      ],
+      "sections": [
+        "first_kill_supper_opening",
+        "first_kill_supper_decision"
+      ],
+      "brief": "A brother with a newly observed first lifetime kill has left his supper untouched; offer company or a quiet place."
+    },
+    "handover_marks": {
+      "roles": [
+        "newcomer",
+        "keeper"
+      ],
+      "sections": [
+        "handover_marks_opening",
+        "handover_marks_decision"
+      ],
+      "brief": "A recent hire mistakes a tally on the duty board for a work assignment; write initials or replace crossed tasks."
+    },
+    "hook_line": {
+      "roles": [
+        "fisher",
+        "loader"
+      ],
+      "sections": [
+        "hook_line_opening",
+        "hook_line_decision"
+      ],
+      "brief": "A fisherman finds a baggage knot hidden beneath its own load; retie it on top or add a visible pull loop."
+    },
+    "borrowed_cup": {
+      "roles": [
+        "owner",
+        "borrower"
+      ],
+      "sections": [
+        "borrowed_cup_opening",
+        "borrowed_cup_decision"
+      ],
+      "brief": "A Borrowed Cup"
+    },
+    "shoe_nails": {
+      "roles": [
+        "brother"
+      ],
+      "sections": [
+        "shoe_nails_opening",
+        "shoe_nails_decision"
+      ],
+      "brief": "The Short Nails"
+    },
+    "parcel_seal": {
+      "roles": [
+        "brother"
+      ],
+      "sections": [
+        "parcel_seal_opening",
+        "parcel_seal_decision"
+      ],
+      "brief": "Beside the New Seal"
+    },
+    "market_witness": {
+      "roles": [
+        "witness",
+        "companion"
+      ],
+      "sections": [
+        "market_witness_opening",
+        "market_witness_decision"
+      ],
+      "brief": "Where the Price Ends"
+    },
+    "quiet_roof": {
+      "roles": [
+        "performer",
+        "witness"
+      ],
+      "sections": [
+        "quiet_roof_opening",
+        "quiet_roof_decision"
+      ],
+      "brief": "Under the Bedroom"
+    },
+    "oven_door": {
+      "roles": [
+        "helper",
+        "witness"
+      ],
+      "sections": [
+        "oven_door_opening",
+        "oven_door_decision"
+      ],
+      "brief": "The Oven Door"
+    },
+    "practice_audience": {
+      "roles": [
+        "practiser",
+        "witness"
+      ],
+      "sections": [
+        "practice_audience_opening",
+        "practice_audience_decision"
+      ],
+      "brief": "Behind the Line"
+    },
+    "board_piece": {
+      "roles": [
+        "player",
+        "opponent"
+      ],
+      "sections": [
+        "board_piece_opening",
+        "board_piece_decision"
+      ],
+      "brief": "The Last Move"
+    },
+    "stall_ambition": {
+      "roles": [
+        "brother"
+      ],
+      "sections": [
+        "stall_ambition_opening",
+        "stall_ambition_decision"
+      ],
+      "brief": "An Empty Stall"
+    },
+    "withdrawal_orders": {
+      "roles": [
+        "speaker",
+        "listener"
+      ],
+      "sections": [
+        "withdrawal_orders_opening",
+        "withdrawal_orders_decision"
+      ],
+      "brief": "The Word Along the File"
+    },
+    "saved_fat": {
+      "roles": [
+        "payer",
+        "mate"
+      ],
+      "sections": [
+        "saved_fat_opening",
+        "saved_fat_decision"
+      ],
+      "brief": "A spoiled pan of reserved cooking fat and accidental jug damage leave a choice between a stated payment and leaving the inn; both named brothers remain company members."
+    },
+    "boundary_stone": {
+      "roles": [
+        "herder",
+        "hauler"
+      ],
+      "sections": [
+        "boundary_stone_opening",
+        "boundary_stone_decision"
+      ],
+      "brief": "A local land boundary competes with wagon clearance. The roster shepherd advises; the local owns the flock, and no player brother departs."
+    },
+    "copper_disk": {
+      "roles": [
+        "archer",
+        "witness"
+      ],
+      "sections": [
+        "copper_disk_opening",
+        "copper_disk_decision"
+      ],
+      "brief": "A farmer asks a stated price before a ranged brother risks damaging his marker. Generic ranged wording works for bows and crossbows without inventing equipped weapon types."
+    },
+    "wet_sack": {
+      "roles": [
+        "seller",
+        "witness"
+      ],
+      "sections": [
+        "wet_sack_opening",
+        "wet_sack_decision"
+      ],
+      "brief": "A brother disputes spoiled grain bought from his own purse. Both outcomes explicitly settle that local purchase; the company wallet is unaffected."
+    },
+    "clasp_weight": {
+      "roles": [
+        "owner",
+        "witness"
+      ],
+      "sections": [
+        "clasp_weight_opening",
+        "clasp_weight_decision"
+      ],
+      "brief": "A brother offers decorative clasps from an ordinary spare coat for a bounded company sale. The first clasp stays attached until the choice, so refusal leaves the coat intact."
+    },
+    "odd_boot": {
+      "roles": [
+        "clerk",
+        "owner"
+      ],
+      "sections": [
+        "odd_boot_opening",
+        "odd_boot_decision"
+      ],
+      "brief": "A shared kit count misidentifies a misplaced boot. The captain chooses finishing the count or searching now, without unsupported native pay deductions."
+    },
+    "river_shirt": {
+      "roles": [
+        "swimmer",
+        "watcher"
+      ],
+      "sections": [
+        "river_shirt_opening",
+        "river_shirt_decision"
+      ],
+      "brief": "A fisherman probes a marsh channel while another brother guards his clothes. Terrain is genuinely marsh, not an invented river predicate. This differs from laundry by its crossing judgment and possible theft."
+    },
+    "short_rope": {
+      "roles": [
+        "hauler",
+        "driver"
+      ],
+      "sections": [
+        "short_rope_opening",
+        "short_rope_decision"
+      ],
+      "brief": "A damaged towing rope forces a choice between sacrificing a tent line safely or risking a hard pull. Captain supplies the extra hands; no unstated four-brother minimum is needed."
+    },
+    "cistern_short": {
+      "roles": [
+        "holder",
+        "climber"
+      ],
+      "sections": [
+        "cistern_short_opening",
+        "cistern_short_decision"
+      ],
+      "brief": "A stuck water bucket gives a clear physical reason to lower a man into a cistern or abandon the bucket. No unsupported new map marker, water statistic or day-long travel is promised."
+    },
+    "foreign_pot": {
+      "roles": [
+        "mason",
+        "helper"
+      ],
+      "sections": [
+        "foreign_pot_opening",
+        "foreign_pot_decision"
+      ],
+      "brief": "A borrowed vessel cracks at an active potter's kiln; a knowledgeable brother can identify an old defect but the captain decides responsibility. Replaces implausible company brick-firing and stays distinct from shelter-at-kiln scenes."
+    },
+    "half_speed": {
+      "roles": [
+        "teacher",
+        "pupil"
+      ],
+      "sections": [
+        "half_speed_opening",
+        "half_speed_decision"
+      ],
+      "brief": "A newly hired brother needs a boundary on an exhausting drill. The retired soldier's occupation supports instruction, but neither actor's age or battle record is invented."
+    },
+    "salt_helmet": {
+      "roles": [
+        "gambler",
+        "owner"
+      ],
+      "sections": [
+        "salt_helmet_opening",
+        "salt_helmet_decision"
+      ],
+      "brief": "A withdrawn salt wager creates a small, intelligible camp dispute with distinct outcomes and no unsupported company-wallet or food-store effects."
+    },
+    "sentries_first": {
+      "roles": [
+        "hungry",
+        "cook"
+      ],
+      "sections": [
+        "sentries_first_opening",
+        "sentries_first_decision"
+      ],
+      "brief": "An actual four-brother meal-and-sentry cast decides whether the two guards eat before deployment or receive food on post. No mood or roster action is promised beyond the scene."
+    },
+    "written_rate": {
+      "roles": [
+        "elder",
+        "recruit"
+      ],
+      "sections": [
+        "written_rate_opening",
+        "written_rate_decision"
+      ],
+      "brief": "A fixed disputed joining payment replaces the unsupported recurring-wage promise and day-count arithmetic; only the existing twenty-crown effect remains."
+    },
+    "yard_manure": {
+      "roles": [
+        "speaker",
+        "witness"
+      ],
+      "sections": [
+        "yard_manure_opening",
+        "yard_manure_decision"
+      ],
+      "brief": "A local reeve makes an unproved complaint and pressures one family-run stall. Refusal does not falsely disable the town's native market or assert the company actually held a contract here."
+    },
+    "shroud_shovel": {
+      "roles": [
+        "digger",
+        "witness"
+      ],
+      "sections": [
+        "shroud_shovel_opening",
+        "shroud_shovel_decision"
+      ],
+      "brief": "An explicit empty memorial for recorded company losses replaces the incoherent unseen corpse burial. No recent-death, body-location, burial-history or priest claim is invented."
+    },
+    "one_at_a_time": {
+      "roles": [
+        "guide",
+        "crosser"
+      ],
+      "sections": [
+        "one_at_a_time_opening",
+        "one_at_a_time_decision"
+      ],
+      "brief": "A caravan hand regulates load and spacing on a weak footbridge. The second bridge/status story is replaced separately so this is the only new physical footbridge premise."
+    },
+    "morning_word": {
+      "roles": [
+        "sentry",
+        "older"
+      ],
+      "sections": [
+        "morning_word_opening",
+        "morning_word_decision"
+      ],
+      "brief": "A properly followed but superseded order collides with a changed password; the issue is distribution of authority, distinct from forgetting an overlong password."
+    },
+    "two_cloths": {
+      "roles": [
+        "picker",
+        "mate"
+      ],
+      "sections": [
+        "two_cloths_opening",
+        "two_cloths_decision"
+      ],
+      "brief": "A camp identifies its lookout against changing backgrounds. Observer/wearer positions and color visibility now agree; no invented new company banner is implied."
+    },
+    "drinking_basin": {
+      "roles": [
+        "hurt",
+        "keeper"
+      ],
+      "sections": [
+        "drinking_basin_opening",
+        "drinking_basin_decision"
+      ],
+      "brief": "Generic HP recovery supports a dirty dressing-cover scene, without claiming current bleeding, a particular wound location or healing effects. This concerns sharing a drinking vessel, distinct from the old bread-basin hygiene dispute."
+    },
+    "old_name_song": {
+      "roles": [
+        "singer",
+        "sellsword"
+      ],
+      "sections": [
+        "old_name_song_opening",
+        "old_name_song_decision"
+      ],
+      "brief": "A new mocking nickname in a company chorus replaces unproved former-employer history. The captain chooses public teasing or respecting a brother's own name; no native rename or permanent social statistic is claimed."
+    },
+    "unfinished_line": {
+      "roles": [
+        "singer",
+        "monk"
+      ],
+      "sections": [
+        "unfinished_line_opening",
+        "unfinished_line_decision"
+      ],
+      "brief": "A monk objects to being made the target of a comic saint song, not an unexplained stool. Captain changes the tune or makes the performer carry the joke himself."
+    },
+    "dawn_cup": {
+      "roles": [
+        "sleeper",
+        "ringer"
+      ],
+      "sections": [
+        "dawn_cup_opening",
+        "dawn_cup_decision"
+      ],
+      "brief": "A late riser and an impatient company man make a concrete small discipline choice. Neither actor needs an exact rare trade background."
+    },
+    "snare_cord": {
+      "roles": [
+        "hunter",
+        "poacher"
+      ],
+      "sections": [
+        "snare_cord_opening",
+        "snare_cord_decision"
+      ],
+      "brief": "A hunter recognizes useful snare cord but needs a load moved. The owner is merely a company brother with a snare, not a required second poacher specialist."
+    },
+    "green_plank": {
+      "roles": [
+        "cutter",
+        "carter"
+      ],
+      "sections": [
+        "green_plank_opening",
+        "green_plank_decision"
+      ],
+      "brief": "A lumberjack's knowledge supports an immediate cart repair versus temporary restraint decision. The other man needs no caravan-hand background."
+    },
+    "song_or_ward": {
+      "roles": [
+        "cultist",
+        "monk"
+      ],
+      "sections": [
+        "song_or_ward_opening",
+        "song_or_ward_decision"
+      ],
+      "brief": "A cultist's attributed private belief about an ended song conflicts with immediate cleaning work. No narrator confirms the warding and no unmotivated command to stop an active protective song remains."
+    },
+    "knife_at_fire": {
+      "roles": [
+        "brawler",
+        "deserter"
+      ],
+      "sections": [
+        "knife_at_fire_opening",
+        "knife_at_fire_decision"
+      ],
+      "brief": "A dispute over an ordinary eating knife reveals company discipline and two defensible responses. The borrower is not assumed to have a deserter history merely because he is accused."
+    },
+    "reed_track": {
+      "roles": [
+        "slayer",
+        "poacher"
+      ],
+      "sections": [
+        "reed_track_opening",
+        "reed_track_decision"
+      ],
+      "brief": "A beast slayer investigates an ambiguous dragged trace rather than an invented monster or guaranteed fight. A real track-inspection painting replaces the stuck-cart painting; the second brother needs no poacher background."
+    },
+    "well_crack": {
+      "roles": [
+        "nomad",
+        "mason"
+      ],
+      "sections": [
+        "well_crack_opening",
+        "well_crack_decision"
+      ],
+      "brief": "A nomad's caution about a marked unused well competes with a bounded visible inspection. No automatic river journey, new water supply, masonry qualification for an unqualified brother or afternoon cost is invented."
+    },
+    "salt_tomorrow": {
+      "roles": [
+        "raider",
+        "butcher"
+      ],
+      "sections": [
+        "salt_tomorrow_opening",
+        "salt_tomorrow_decision"
+      ],
+      "brief": "A hungry brother wants flavor now; a cook keeps a planned share for morning. This is ordinary menu choice rather than invented food-store changes; current art is thematic only and a precise new-art brief is handed to root."
+    },
+    "crossing_order": {
+      "roles": [
+        "knight",
+        "militia"
+      ],
+      "sections": [
+        "crossing_order_opening",
+        "crossing_order_decision"
+      ],
+      "brief": "A rank-and-right-of-way dispute with a civilian drover replaces a second weak-footbridge safety test. Both outcomes let the drover finish; the captain decides whether the knight waits or helps."
+    },
+    "short_flour": {
+      "roles": [
+        "miller",
+        "peddler"
+      ],
+      "sections": [
+        "short_flour_opening",
+        "short_flour_decision"
+      ],
+      "brief": "A baker borrows military prestige for a new product and invites a public taste; the company decides whether to lend that impression. Replaces the duplicate short-flour inspection and captured-brother-as-stallholder defect."
+    },
+    "sling_cloth": {
+      "roles": [
+        "tailor",
+        "hurt"
+      ],
+      "sections": [
+        "sling_cloth_opening",
+        "sling_cloth_decision"
+      ],
+      "brief": "A recovering brother asks for pack-strap padding, avoiding an unsupported active arm injury. Both cloths have clear practical advantages; the existing fabric-and-helmet painting fits the actual action."
+    },
+    "leftover_letter": {
+      "roles": [
+        "messenger",
+        "servant"
+      ],
+      "sections": [
+        "leftover_letter_opening",
+        "leftover_letter_decision"
+      ],
+      "brief": "A genuinely illegible outside address makes opening a sealed old letter intelligible. Neither branch fabricates immediate map travel, half-day cost or a completed delivery."
+    },
+    "muster_count": {
+      "roles": [
+        "knight",
+        "counter"
+      ],
+      "sections": [
+        "muster_count_opening",
+        "muster_count_decision"
+      ],
+      "brief": "A knight's impatience competes with a complete muster. The second role is a company counter, not a required militia specialist; the missing man is introduced and minimum cast3 is explicit."
+    },
+    "grip_lesson": {
+      "roles": [
+        "master",
+        "sellsword"
+      ],
+      "sections": [
+        "grip_lesson_opening",
+        "grip_lesson_decision"
+      ],
+      "brief": "A swordmaster offers a specific correction to a resistant brother; the test can actually change his response. No second specialist background or unguaranteed audience is required."
+    },
+    "kiln_lee": {
+      "roles": [
+        "miner",
+        "mason"
+      ],
+      "sections": [
+        "kiln_lee_opening",
+        "kiln_lee_decision"
+      ],
+      "brief": "A brief halt beside stored kiln heat replaces a falsely delivered overnight sleep. The heat hazard differs from the old collapsed-kiln shelter scene; only the miner needs an occupational guard."
+    },
+    "cup_sale": {
+      "roles": [
+        "vagabond",
+        "peddler"
+      ],
+      "sections": [
+        "cup_sale_opening",
+        "cup_sale_decision"
+      ],
+      "brief": "A brother voluntarily offers an ordinary sentimental possession for a public company sale; an actual unnamed outside buyer supplies the crowns. No player brother is cast as a departing merchant."
+    },
+    "defeat_verse": {
+      "roles": [
+        "singer",
+        "militia"
+      ],
+      "sections": [
+        "defeat_verse_opening",
+        "defeat_verse_decision"
+      ],
+      "brief": "A disputed secondhand song uses a genuine company defeat without asserting either brother witnessed it, native wounded-carrier details or a particular reason for the loss."
+    },
+    "lantern_post": {
+      "roles": [
+        "seated",
+        "relief"
+      ],
+      "sections": [
+        "lantern_post_opening",
+        "lantern_post_decision"
+      ],
+      "brief": "A visible guiding light competes with camp concealment while two foragers are actually introduced in the scene. Replaces repeated lantern/oil/relief ownership; minimum cast4 is explicit."
+    },
+    "spare_shovel": {
+      "roles": [
+        "robber",
+        "digger"
+      ],
+      "sections": [
+        "spare_shovel_opening",
+        "spare_shovel_decision"
+      ],
+      "brief": "A farmer asks to borrow a company shovel; a protective digger would rather do the work himself."
+    },
+    "wheel_hand": {
+      "roles": [
+        "wild",
+        "carter"
+      ],
+      "sections": [
+        "wheel_hand_opening",
+        "wheel_hand_decision"
+      ],
+      "brief": "Two haulers disagree about freeing a loaded wheel while keeping the lift and pull coordinated."
+    },
+    "river_hitch": {
+      "roles": [
+        "fisher",
+        "swimmer"
+      ],
+      "sections": [
+        "river_hitch_opening",
+        "river_hitch_decision"
+      ],
+      "brief": "A borrowed shirt has been torn in an improvised fishing net; its owner wants the borrower to carry and mend it."
+    },
+    "point_stays": {
+      "roles": [
+        "squire",
+        "knight"
+      ],
+      "sections": [
+        "point_stays_opening",
+        "point_stays_decision"
+      ],
+      "brief": "A hedge knight prolongs a safe practice demonstration until a squire names the opening he left."
+    },
+    "own_name": {
+      "roles": [
+        "bastard",
+        "noble"
+      ],
+      "sections": [
+        "own_name_opening",
+        "own_name_decision"
+      ],
+      "brief": "A man objects to a public claim about his parentage replacing the name under which he joined."
+    },
+    "open_purse": {
+      "roles": [
+        "thief",
+        "noble"
+      ],
+      "sections": [
+        "open_purse_opening",
+        "open_purse_decision"
+      ],
+      "brief": "A brother counts his private coins in front of a campfire audience and attracts unwanted attention."
+    },
+    "witnessed_days": {
+      "roles": [
+        "veteran",
+        "recruit"
+      ],
+      "sections": [
+        "witnessed_days_opening",
+        "witnessed_days_decision"
+      ],
+      "brief": "A service letter mixes a brother's earlier employment claim with days a longer-serving companion can actually witness."
+    },
+    "smoke_road": {
+      "roles": [
+        "militia",
+        "carter"
+      ],
+      "sections": [
+        "smoke_road_opening",
+        "smoke_road_decision"
+      ],
+      "brief": "During a greenskin crisis, a report of smoke makes two brothers disagree about a road or rough detour."
+    },
+    "pot_seat": {
+      "roles": [
+        "fighter",
+        "cook"
+      ],
+      "sections": [
+        "pot_seat_opening",
+        "pot_seat_decision"
+      ],
+      "brief": "A cook keeps delaying his own supper after a recent battle; another brother presses him to take a break."
+    },
+    "shared_verse": {
+      "roles": [
+        "first",
+        "second"
+      ],
+      "sections": [
+        "shared_verse_opening",
+        "shared_verse_decision"
+      ],
+      "brief": "Two actual participants disagree about turning a recent shared fight into a camp song."
+    },
+    "loaf_count": {
+      "roles": [
+        "miller",
+        "hand"
+      ],
+      "sections": [
+        "loaf_count_opening",
+        "loaf_count_decision"
+      ],
+      "brief": "A bakery delivery is short one sack while an oven door blocks the street; the captain chooses which work to move first."
+    },
+    "chore_stake": {
+      "roles": [
+        "gambler",
+        "monk"
+      ],
+      "sections": [
+        "chore_stake_opening",
+        "chore_stake_decision"
+      ],
+      "brief": "A board-game wager reaches company duties; the captain confines it to bowls or ends the stakes."
+    },
+    "candle_up": {
+      "roles": [
+        "seated",
+        "mate"
+      ],
+      "sections": [
+        "candle_up_opening",
+        "candle_up_decision"
+      ],
+      "brief": "A historian finishing a private letter shares one candle with a brother searching for a dropped button. Replaces the repeated pan-performance/landlady scene with an immediate courtesy dispute."
+    },
+    "next_gate": {
+      "roles": [
+        "peddler",
+        "knight"
+      ],
+      "sections": [
+        "next_gate_opening",
+        "next_gate_decision"
+      ],
+      "brief": "A stallholder asks the company to shelter a relative from a gambling quarrel for the walk to the gate."
+    },
+    "scrap_number": {
+      "roles": [
+        "historian",
+        "messenger"
+      ],
+      "sections": [
+        "scrap_number_opening",
+        "scrap_number_decision"
+      ],
+      "brief": "Two route lengths turn out to be for different travellers; decide what belongs on the company copy."
+    },
+    "pack_fire": {
+      "roles": [
+        "thief",
+        "carter"
+      ],
+      "sections": [
+        "pack_fire_opening",
+        "pack_fire_decision"
+      ],
+      "brief": "The baggage keeper wants wet packs dried quickly; another brother warns that the heat will damage the leather."
+    },
+    "hem_or_cloth": {
+      "roles": [
+        "tailor",
+        "noble"
+      ],
+      "sections": [
+        "hem_or_cloth_opening",
+        "hem_or_cloth_decision"
+      ],
+      "brief": "A noble wants a cloak repaired with cloth the tailor has reserved for the baggage."
+    },
+    "half_shave": {
+      "roles": [
+        "knight",
+        "mate"
+      ],
+      "sections": [
+        "half_shave_opening",
+        "half_shave_decision"
+      ],
+      "brief": "A hedge knight has arranged a shave without enough coin and requests a company advance; the known optional cost is twenty crowns."
+    },
+    "bare_knock": {
+      "roles": [
+        "deserter",
+        "militia"
+      ],
+      "sections": [
+        "bare_knock_opening",
+        "bare_knock_decision"
+      ],
+      "brief": "Two brothers disagree about looking threatening while asking a householder for water."
+    },
+    "sack_mouth": {
+      "roles": [
+        "hand",
+        "peddler"
+      ],
+      "sections": [
+        "sack_mouth_opening",
+        "sack_mouth_decision"
+      ],
+      "brief": "A stallholder needs her borrowed container returned while the company moves an already bought small purchase. No inspection, substituted grain, company-wallet change or inventory reward is promised."
+    },
+    "dry_claim": {
+      "roles": [
+        "newer",
+        "longer"
+      ],
+      "sections": [
+        "dry_claim_opening",
+        "dry_claim_decision"
+      ],
+      "brief": "A blanket saved by one brother is claimed by another under the rules of shared baggage."
+    },
+    "snagged_rope": {
+      "roles": [
+        "monk",
+        "miner"
+      ],
+      "sections": [
+        "snagged_rope_opening",
+        "snagged_rope_decision"
+      ],
+      "brief": "A caravan hand offers unsolicited trade advice to a proud teamster. The captain manages how help is offered, not a snag, shaft, cut rope, dangerous pull or newly repaired native vehicle."
+    }
+  }
+}

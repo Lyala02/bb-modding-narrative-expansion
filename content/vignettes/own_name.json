@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_own_name",
+  "title": "The Name He Uses",
+  "image": "gfx/ui/events/ne_081_muster_name.png",
+  "rarity": "uncommon",
+  "family": "company_outlook",
+  "tags": [
+    "camp",
+    "records"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 16,
+    "minimum_roster": 3,
+    "terrain": "any",
+    "time": "day"
+  },
+  "participants": [
+    {
+      "id": "bastard",
+      "query": "any",
+      "backgrounds": [
+        "background.bastard"
+      ]
+    },
+    {
+      "id": "noble",
+      "query": "any",
+      "backgrounds": [
+        "background.disowned_noble"
+      ]
+    }
+  ],
+  "text": [
+    "own_name_opening",
+    "own_name_decision"
+  ],
+  "choices": [
+    {
+      "id": "own",
+      "label": "Use the name he gave us.",
+      "text": "{noble} reads the name on the roll. {bastard} answers it and steps back into place.\n\nThe next name gets an answer before it is quite finished. Everyone suddenly seems keen to have the muster done.",
+      "effects": []
+    },
+    {
+      "id": "once",
+      "label": "Mention the clerk's claim once. Then use his own name.",
+      "text": "{noble} repeats the clerk's claim as something said, not something proved, and follows it with the name on the roll. {bastard} answers the second.\n\nWhen the file breaks, he stays long enough to ask you whether the next clerk will get a turn as well.",
+      "effects": []
+    }
+  ],
+  "template": "own_name",
+  "tone": "tense",
+  "length": "short",
+  "review": {
+    "brief": "A man objects to a public claim about his parentage replacing the name under which he joined.",
+    "status": "sampled",
+    "reviewer": "Codex independent editorial review and rewrite after Grok implementation",
+    "notes": "Complete prompt and both outcomes rewritten after independent audit. Existing exact selectors retained or corrected as recorded in JSON; no age or invented tracked achievement inferred. Reused owned artwork reviewed at native size; human taste and new native acceptance remain pending."
+  }
+}

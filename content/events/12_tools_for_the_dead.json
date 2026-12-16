@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_tools_for_the_dead",
+  "state_prefix": "NE.060.tools_for_the_dead",
+  "title": "Tools for the Dead",
+  "image": "gfx/ui/events/ne_tools_for_the_dead.png",
+  "weight": 6,
+  "pack": "Backgrounds",
+  "text": "A burial cart stands beside the road. Its owner wants to discuss your dead. One of the company, who has fought enough things that ought to have stayed buried, asks whether he can handle the living as well. The carter turns his shovel over. 'The living complain more. Seventy-five crowns, and I will try.'",
+  "conditions": [
+    {
+      "type": "Once"
+    },
+    {
+      "type": "Unpaused"
+    },
+    {
+      "type": "Travelling"
+    },
+    {
+      "type": "CompanyPresent"
+    },
+    {
+      "type": "HasActor",
+      "actor": "witness"
+    },
+    {
+      "type": "BackgroundAllowed",
+      "background": "corpse_carter"
+    }
+  ],
+  "actors": [
+    {
+      "id": "witness",
+      "select": {
+        "type": "BackgroundWitness",
+        "kind": "undead"
+      }
+    }
+  ],
+  "choices": [
+    {
+      "id": "Hire",
+      "outcome": "carter_hired",
+      "label": "Seventy-five crowns. Take work among the living.",
+      "text": "The carter secures his tools and joins your column. He asks which tent is his, then whether the occupants are breathing. The experienced brother assures him that most of them are. He introduces himself as Gerwin.",
+      "close": "Back to the road.",
+      "requires": [
+        {
+          "type": "Crowns",
+          "amount": 75
+        },
+        {
+          "type": "RosterRoom"
+        }
+      ],
+      "effects": [
+        {
+          "type": "SpendCrowns",
+          "amount": 75
+        },
+        {
+          "type": "Recruit",
+          "actor": "recruit",
+          "background": "corpse_carter",
+          "name": "Gerwin",
+          "title": "the Corpse Carter"
+        },
+        {
+          "type": "RecruitmentRecord",
+          "actor": "recruit",
+          "text": "The company hired him after meeting his burial cart beside the road."
+        }
+      ]
+    },
+    {
+      "id": "Supplies",
+      "outcome": "carter_supplied",
+      "label": "Give him two medicine. The road will have work for him.",
+      "text": "He accepts the medicine for the men who still come out of his cart alive. He does not join the company, but says he will remember the help.",
+      "close": "Back to the road.",
+      "requires": [
+        {
+          "type": "Medicine",
+          "amount": 2
+        }
+      ],
+      "effects": [
+        {
+          "type": "SpendMedicine",
+          "amount": 2
+        }
+      ]
+    },
+    {
+      "id": "Leave",
+      "outcome": "carter_left",
+      "label": "We have enough men and enough graves.",
+      "text": "The carter nods as though these are quantities that should never be confused. He draws the cart aside and lets the company pass.",
+      "close": "Back to the road.",
+      "requires": [],
+      "effects": []
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_coffin_knife",
+  "state_prefix": "NE.CoffinKnife",
+  "title": "The Coffin Knife",
+  "image": "gfx/ui/events/ne_coffin_knife.png",
+  "weight": 2,
+  "pack": "Stories",
+  "text": "An old gravedigger stands over a fire in a pit beside the road. He pushes a board down with his spade. An iron knife lies on the low stone wall behind him.\n\n\"We opened seven graves after the dead walked. Six lids had been kicked apart. We had to pry the seventh one off. My father drove that knife through the lid when we buried the man. We burned him and his coffin this morning. I dug the knife out of the ashes.\"\n\nHe nods toward it. \"I don't mean to carry it home. Take it if you like.\"",
+  "conditions": [
+    {"type": "Once"},
+    {"type": "MinimumDay", "day": 60},
+    {"type": "Unpaused"},
+    {"type": "Travelling"},
+    {"type": "CompanyPresent"},
+    {"type": "StashRoom"}
+  ],
+  "actors": [],
+  "choices": [
+    {
+      "id": "Take",
+      "outcome": "kept",
+      "label": "It might do some good in living hands.",
+      "text": "You wrap the knife and put it with the spare arms. The gravedigger watches until it's out of sight, then shovels a little soil over the fire.",
+      "close": "Back to the road.",
+      "requires": [{"type": "StashRoom"}],
+      "effects": [{"type": "AddItem", "actor": "knife", "item": "coffin_knife"}]
+    },
+    {
+      "id": "Leave",
+      "outcome": "left",
+      "label": "Leave the dead their knife.",
+      "text": "He puts it back in the pit and heaps earth over it. There's still a little smoke rising when you look back from the road.",
+      "close": "Onward.",
+      "requires": [],
+      "effects": []
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_wheel_hand",
+  "title": "The Hand at the Wheel",
+  "image": "gfx/ui/events/ne_road_mire.png",
+  "rarity": "uncommon",
+  "family": "terrain_obstacle",
+  "tags": [
+    "marsh",
+    "wagon",
+    "march"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 12,
+    "minimum_roster": 2,
+    "terrain": "marsh",
+    "time": "day"
+  },
+  "participants": [
+    {
+      "id": "wild",
+      "query": "any"
+    },
+    {
+      "id": "carter",
+      "query": "any",
+      "backgrounds": [
+        "background.caravan_hand"
+      ]
+    }
+  ],
+  "text": [
+    "wheel_hand_opening",
+    "wheel_hand_decision"
+  ],
+  "choices": [
+    {
+      "id": "wheel",
+      "label": "Straighten the rope. Lift together on the count.",
+      "text": "{carter} changes his footing. On your count the wheel rises enough for reeds to go underneath. {wild} frees his hands before the next pull. Once the cart is clear he shows the carter ten muddy fingers. The driver asks whether he should count the reeds as well.",
+      "effects": []
+    },
+    {
+      "id": "rope",
+      "label": "Both on the rope. Free the wheel from the side.",
+      "text": "{wild} clears the rim and takes the rope. Two steady pulls bring the cart free. He looks back at the rut, then at his clean place on the rope. The carter points towards the next sound strip of ground. For once the other man walks there before being told twice.",
+      "effects": []
+    }
+  ],
+  "template": "wheel_hand",
+  "tone": "tense",
+  "length": "short",
+  "review": {
+    "brief": "Two haulers disagree about freeing a loaded wheel while keeping the lift and pull coordinated.",
+    "status": "sampled",
+    "reviewer": "Codex editorial rewrite, 2 November 2026",
+    "notes": "Revised from the 2 November full-library assessment. Source and rendered checks are recorded in the new delivery receipt; historical R6 reviews do not certify these words. Human taste remains separate."
+  }
+}

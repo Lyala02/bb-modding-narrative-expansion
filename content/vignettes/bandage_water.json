@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_bandage_water",
+  "title": "A Clean Strip",
+  "image": "gfx/ui/events/ne_081_kept_bandage.png",
+  "rarity": "common",
+  "family": "camp_care",
+  "tags": [
+    "camp",
+    "current_injury",
+    "supplies"
+  ],
+  "cooldown_days": 100,
+  "maximum_occurrences": 3,
+  "requirements": {
+    "minimum_day": 5,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "any"
+  },
+  "participants": [
+    {
+      "id": "patient",
+      "query": "injured"
+    },
+    {
+      "id": "helper",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "bandage_water_opening",
+    "bandage_water_decision"
+  ],
+  "choices": [
+    {
+      "id": "fresh",
+      "label": "Use a fresh strip from the medicine roll. (1 medicine)",
+      "text": "{helper} changes the cover carefully. {patient} complains about the knot until offered the ends to tie himself. He tucks his hands away and allows it to be finished. The used cloth goes into the wash. His companion hangs it directly in his line of sight.",
+      "effects": [
+        {
+          "id": "lose_medicine_small"
+        },
+        {
+          "id": "mood_small_up",
+          "actor": "patient"
+        }
+      ]
+    },
+    {
+      "id": "wash",
+      "label": "Wash the spare strip and dry it by the fire.",
+      "text": "{helper} washes the spare and keeps turning it before the fire. {patient} offers increasingly confident advice on drying cloth. Once it is ready, his companion makes him hold an end. The new knot meets with no criticism. Both men have run out of patience for discussing it.",
+      "effects": []
+    }
+  ],
+  "template": "bandage_water",
+  "tone": "warm",
+  "length": "short",
+  "review": {
+    "brief": "A currently hurt brother needs a fresh outer dressing; use medicine for a new one or wash spare cloth.",
+    "status": "sampled",
+    "reviewer": "Codex editorial rewrite, 2 November 2026",
+    "notes": "Revised from the 2 November full-library assessment. Source and rendered checks are recorded in the new delivery receipt; historical R6 reviews do not certify these words. Human taste remains separate."
+  }
+}

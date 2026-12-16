@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_song_or_ward",
+  "title": "Ash for the Pots",
+  "image": "gfx/ui/events/ne_081_boots_chorus.png",
+  "rarity": "uncommon",
+  "family": "company_pastimes",
+  "tags": [
+    "camp",
+    "night",
+    "belief"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 14,
+    "minimum_roster": 3,
+    "terrain": "forest",
+    "time": "night"
+  },
+  "participants": [
+    {
+      "id": "cultist",
+      "query": "any",
+      "backgrounds": [
+        "background.cultist"
+      ]
+    },
+    {
+      "id": "monk",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "song_or_ward_opening",
+    "song_or_ward_decision"
+  ],
+  "choices": [
+    {
+      "id": "stop",
+      "label": "Leave the ash tonight. Wash the pots with what you have.",
+      "text": "{monk} takes the pots to the water and scrubs with grass and grit. He comes back with one clean and the other still black in the corners.\n\n{cultist} moves a loose twig away from the edge of the ash. When the monk sets down the stubborn pot, he offers to finish scouring it in the morning. The monk puts it beside his bedroll.",
+      "effects": []
+    },
+    {
+      "id": "pots",
+      "label": "Use the ash. The pots need cleaning.",
+      "text": "{monk} scoops up the ash he needs and works it into the greasy pots. {cultist} watches, then moves his bedroll farther from the fire.\n\nThe monk offers him the first clean pot to inspect. He turns it over, says the bottom is still black and gives it back. The monk holds it nearer the light to check.",
+      "effects": []
+    }
+  ],
+  "template": "song_or_ward",
+  "tone": "tense",
+  "length": "short",
+  "review": {
+    "brief": "A cultist's attributed private belief about an ended song conflicts with immediate cleaning work. No narrator confirms the warding and no unmotivated command to stop an active protective song remains.",
+    "status": "sampled",
+    "reviewer": "Codex editorial revision; independent root review pending",
+    "notes": "Complete prompt and both outcomes rewritten from the implementation candidate. Native acceptance and human taste remain unclaimed."
+  }
+}

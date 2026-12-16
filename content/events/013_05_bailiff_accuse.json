@@ -1,0 +1,65 @@
+{
+  "schema_version": 2,
+  "template": "road_company",
+  "id": "event.ne_013_bailiff_accuse",
+  "state_prefix": "NE013.Personal.bailiff_accuse",
+  "title": "A Man He Arrested",
+  "image": "gfx/ui/events/ne_013_bailiff.png",
+  "weight": 2,
+  "text": "A cooper comes to camp with a length of wrist binding. He sets it on a barrel and asks for %subject%. When your man arrives, the visitor rolls one sleeve back. There are old marks where the cord bit.\n\n\"You said I swung at you.\"\n\n%subject% remembers a raised arm beside a mallet. The cooper says he was reaching across the bench to close his workshop. Once bound, he could not close it; after the arrest, nobody else did. A season's timber disappeared from the open yard.\n\nYour brother says he expected a neighbour to see to it.\n\n\"Which neighbour?\"\n\nHe names no one. Instead he describes the shouting, the mallet and the difficulty of knowing what a man means to do when he refuses an order. The cooper agrees that he shouted. He remembers having something to shout about.\n\nNeither has brought a witness to the moment beside the bench. The cord proves the arrest, not the blow. The missing timber cannot tell you who took it.\n\nThe cooper wants your man to stop calling him an assailant. Ninety crowns would help replace his wood. He has no wish to hear another explanation of why a workshop without an owner ought to have looked after itself.",
+  "schedule": {
+    "key": "ne013_bailiff_accuse",
+    "family": "company",
+    "minimum_day": 12,
+    "cooldown_days": 30,
+    "maximum_occurrences": 1
+  },
+  "setting": {
+    "terrain": "any",
+    "time": "day",
+    "minimum_roster": 1
+  },
+  "actors": [
+    {
+      "id": "subject",
+      "profile": "brother",
+      "background": "disgraced_bailiff",
+      "filter": "PersonalSubject",
+      "minimum_service": 12
+    }
+  ],
+  "choices": [
+    {
+      "id": "Hear",
+      "label": "Hear both accounts.",
+      "text": "You ask %subject% whether he actually saw a blow. He takes some time answering the smaller question.\n\n\"No. I saw his arm.\"\n\nThe cooper admits pulling away and shouting. He refuses to apologize for either. Your brother agrees to withdraw the claim that he struck at him.\n\nThe visitor coils the binding. \"Tell it wherever you told the other part.\"\n\n%subject% nods once. The cooper has no timber to carry home, and neither man offers a hand to the other. Your brother watches until the binding is out of sight.",
+      "effects": []
+    },
+    {
+      "id": "Restitution",
+      "label": "Pay 90 crowns.",
+      "text": "The cooper counts the ninety crowns on the barrel. He asks who was meant to close the workshop. %subject% looks towards the cord rather than invent a neighbour.\n\n\"I should have made certain.\"\n\n\"Yes.\"\n\nYour brother withdraws the accusation about a blow. The cooper makes him say that separately from the payment, then gathers both coins and binding.\n\nAfter he leaves, %subject% asks whether ninety crowns will replace a season's timber. You suggest he ask a cooper. He accepts the answer badly enough that you suspect he has understood it.",
+      "requires": {
+        "crowns": 90
+      },
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "crowns",
+          "amount": -90
+        }
+      ]
+    },
+    {
+      "id": "Dismiss",
+      "label": "Send him away.",
+      "text": "You send the visitor away. He takes his cord before anyone can touch it and leaves the barrel empty.\n\n%subject% says the arrest was lawful.\n\n\"That was not what he came to ask,\" you tell him.\n\nYour brother starts to answer, stops and takes a turn around the baggage. Later you find him tightening a loose hoop on the barrel. It did not need much work, but he gives it plenty of attention."
+    }
+  ],
+  "when": "PersonalWhen",
+  "on_enter": "PersonalPrepare",
+  "on_preflight": "PersonalPreflight",
+  "on_prompt": "PersonalPrompt",
+  "on_choice": "PersonalChoice",
+  "on_result": "PersonalResult"
+}

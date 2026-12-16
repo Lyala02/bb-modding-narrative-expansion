@@ -1,0 +1,146 @@
+{
+  "schema_version": 2,
+  "id": "event.ne_road_mire",
+  "state_prefix": "NE076.mire",
+  "title": "The Cart in the Mire",
+  "image": "gfx/ui/events/ne_road_mire.png",
+  "weight": 5,
+  "text": "The wheel has sunk to its hub. %first%, who first suggested pushing, is now standing on the cart offering advice. Beneath him the mud makes noises which the men have begun answering.\n\n%second% lays a plank across the rut and watches it disappear. He suggests unloading before the axle follows. From the baggage comes the thin clatter of your possessions settling into a more expensive arrangement. Nobody admits to packing the heaviest crate on that side.\n\nThe road ahead is firmer. The road behind was supposed to have been firmer as well. You can spend supplies making the recovery safer, trust strong backs, or leave part of the load where the marsh plainly wants it.",
+  "schedule": {
+    "key": "mire",
+    "cooldown_days": 45,
+    "maximum_occurrences": 2
+  },
+  "setting": {
+    "terrain": "marsh"
+  },
+  "actors": [
+    {
+      "id": "first",
+      "profile": "healthy",
+      "stat": "Hitpoints"
+    },
+    {
+      "id": "second",
+      "profile": "healthy",
+      "stat": "Stamina"
+    }
+  ],
+  "choices": [
+    {
+      "id": "Unload",
+      "label": "Unload it. Use six provisions and four tools to make a sound crossing.",
+      "text": "The lightest man carries the first load. The heaviest man is persuaded that supervising from the cart is not helping. Planks, rope, and several unnecessary opinions are applied in the proper order.\n\nBy the time the wheel comes free, the men have eaten the food which would otherwise have been fouled in the mud. Four tools are used in the recovery. The baggage is sound, and everyone is tired enough to stop arguing.",
+      "requires": {
+        "food": 6,
+        "tools": 4
+      },
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "food",
+          "amount": -6
+        },
+        {
+          "type": "Resource",
+          "resource": "tools",
+          "amount": -4
+        },
+        {
+          "type": "Mood",
+          "actor": "second",
+          "amount": 0.2,
+          "reason": "Recovered the baggage carefully from the mire"
+        }
+      ]
+    },
+    {
+      "id": "Push",
+      "label": "Put your backs into it. %first% takes the wheel.",
+      "text": "He climbs down without enthusiasm. The men find purchase wherever the ground permits it and prepare to haul. Strength and endurance will help; whether the axle has the same qualities remains to be seen.",
+      "check": {
+        "actor": "first",
+        "weights": {
+          "Hitpoints": 55,
+          "Stamina": 45
+        },
+        "difficulty": 35
+      },
+      "success": {
+        "text": "The wheel rises with a sucking noise which several men repeat until told to stop. %first% braces the cart while the others pull it onto firm ground.\n\nThe baggage is recovered without losing supplies. His shoulders will ache tomorrow, but for now he has the uncommon pleasure of having been proved useful in front of witnesses.",
+        "effects": [
+          {
+            "type": "Mood",
+            "actor": "first",
+            "amount": 0.35,
+            "reason": "Hauled the baggage free of the marsh"
+          }
+        ],
+        "dcd": [
+          {
+            "actor": "first",
+            "key": "recovery",
+            "memory": "Helped haul the company's baggage free when a cart sank into the marsh."
+          }
+        ]
+      },
+      "failure": {
+        "text": "The wheel comes free before %first%'s foot does. He goes down hard and needs help standing. The men unload enough baggage to finish the recovery by hand.\n\nHe sits on a dry crate while someone examines the injury. This time he keeps his advice to himself. The last man through the mud asks whether the next halt can be somewhere without a cart.",
+        "effects": [
+          {
+            "type": "Injury",
+            "actor": "first",
+            "severity": "helping"
+          },
+          {
+            "type": "Mood",
+            "actor": "first",
+            "amount": -0.2,
+            "reason": "Was injured trying to free the baggage cart"
+          }
+        ],
+        "dcd": [
+          {
+            "actor": "first",
+            "key": "injured",
+            "memory": "Was injured while trying to haul the company's baggage out of a marsh."
+          }
+        ]
+      }
+    },
+    {
+      "id": "Abandon",
+      "label": "Leave eight provisions and four tools. Lighten the cart.",
+      "text": "You identify the expendable load before anyone can nominate another man's boots. The men move it to a patch of mud which at least looks shallower, and the lightened cart comes free.\n\nThe marsh keeps eight provisions and four tools. It is a plain, regrettable payment. You prefer it to finding out what a broken axle would cost.",
+      "requires": {
+        "food": 8,
+        "tools": 4
+      },
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "food",
+          "amount": -8
+        },
+        {
+          "type": "Resource",
+          "resource": "tools",
+          "amount": -4
+        }
+      ]
+    },
+    {
+      "id": "Hands",
+      "label": "Unpack it by hand. Take the whole company off the march.",
+      "text": "You put every available man on the work. They form a chain to firm ground, pass the baggage along it, and then recover the cart an inch at a time. The task is safe enough when nobody tries to make it quick.\n\nBy the time the last bundle is loaded, the men are tired and filthy. You have saved the supplies at the price of their patience. They let you know the exchange rate all evening.",
+      "effects": [
+        {
+          "type": "MoodAll",
+          "amount": -0.15,
+          "reason": "Spent a miserable halt unpacking the baggage from marsh mud"
+        }
+      ]
+    }
+  ],
+  "template": "road_company"
+}

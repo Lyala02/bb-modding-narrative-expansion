@@ -1,0 +1,111 @@
+{
+  "schema_version": 2,
+  "id": "event.ne_road_watchman",
+  "state_prefix": "NE076.watchman",
+  "title": "The Man Under His Own Stone",
+  "image": "gfx/ui/events/ne_road_watchman.png",
+  "weight": 2,
+  "text": "The tapping begins while the men are filling their waterskins. %finder% follows it to a grave at the edge of an old burial ground. The stone bears a man's name, the words 'Last Watchman,' and a date thirty years past.\n\nA voice beneath it asks to be relieved.\n\nThe men lever the edge of the lid far enough to speak through. A hand reaches up, muddy and warm. Its owner does not claw at the gap. He waits while you decide what to do, which is less reassuring than you would have expected. Asked his name, he gives the one on the stone. Asked the year, he gives two different answers before saying that the dawn bell is late.\n\nHe can stand and walk if you free him. The mail on his shoulders is worn, his manner patient. You will need a place in the roster and two hundred crowns for treatment, clothes, and the beginnings of a wage. %finder% asks whether the company now hires from below as well as above ground.",
+  "schedule": {
+    "key": "watchman",
+    "minimum_day": 45
+  },
+  "setting": {
+    "terrain": "ruins",
+    "background": "last_watchman"
+  },
+  "actors": [
+    {
+      "id": "finder",
+      "profile": "brother"
+    },
+    {
+      "id": "witness",
+      "profile": "brother"
+    }
+  ],
+  "choices": [
+    {
+      "id": "Hire",
+      "label": "Free him. Two hundred crowns, and a place in the company.",
+      "text": "The lid comes away. The man climbs out, straightens his coat, and thanks the nearest brother for taking over. Nobody accepts the post. He does not seem offended.\n\nWith food and clean clothes he could pass for a tired watchman anywhere on the road. He listens without interrupting and does not flinch when the smith hammers a bent buckle beside his ear. Asked to show how he holds a spear, he sets his feet with the weary precision of a man who has done it through a great many long nights.\n\nThe company calls him Eckhart. He answers readily enough. When camp is made, he asks who else is still expected.",
+      "requires": {
+        "crowns": 200
+      },
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "crowns",
+          "amount": -200
+        },
+        {
+          "type": "Recruit",
+          "actor": "recruit",
+          "background": "last_watchman",
+          "name": "Eckhart",
+          "title": "the Last Watchman"
+        },
+        {
+          "type": "AddTrait",
+          "actor": "recruit",
+          "trait": "grave_quiet"
+        },
+        {
+          "type": "Watchman",
+          "actor": "recruit"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "finder",
+          "key": "freed",
+          "memory": "Helped free a living watchman from beneath his own old gravestone. The man joined the company."
+        }
+      ],
+      "image": "gfx/ui/events/ne_road_watchman_freed.png"
+    },
+    {
+      "id": "Passage",
+      "label": "Free him and give him seventy crowns for the road.",
+      "text": "You free the man and put seventy crowns in his hand. He counts them carefully, then asks which gate he should report to. %finder% points down the road.\n\nThe watchman thanks him and walks away. There is nothing unusual in his stride. By the time the men have finished debating the date on the stone, he is out of sight.",
+      "requires": {
+        "crowns": 70
+      },
+      "effects": [
+        {
+          "type": "Resource",
+          "resource": "crowns",
+          "amount": -70
+        },
+        {
+          "type": "Mood",
+          "actor": "finder",
+          "amount": 0.25,
+          "reason": "Helped a stranger out of an old grave"
+        }
+      ],
+      "dcd": [
+        {
+          "actor": "finder",
+          "key": "freed",
+          "memory": "Helped free a living man from beneath an old gravestone; the captain paid for his passage onward."
+        }
+      ]
+    },
+    {
+      "id": "Leave",
+      "label": "Set it down. We will not open this grave.",
+      "text": "The men lower the edge they have raised. The hand withdraws before it is trapped. From beneath the stone comes a patient question about the next relief.\n\nYou lead the company away. The tapping resumes only after nobody is looking back.",
+      "effects": [
+        {
+          "type": "Mood",
+          "actor": "finder",
+          "amount": -0.15,
+          "reason": "Left the unexplained watchman beneath his stone"
+        }
+      ]
+    }
+  ],
+  "pack": "Backgrounds",
+  "template": "road_adventure"
+}

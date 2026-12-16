@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_shoe_nails",
+  "title": "The Short Nails",
+  "image": "gfx/ui/events/ne_0115_shoe_nails.png",
+  "rarity": "common",
+  "family": "small_trade",
+  "tags": [
+    "settlement",
+    "small_trade"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 5,
+    "minimum_roster": 2,
+    "terrain": "any",
+    "time": "day",
+    "location": "settlement"
+  },
+  "participants": [
+    {
+      "id": "brother",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "shoe_nails_opening",
+    "shoe_nails_decision"
+  ],
+  "choices": [
+    {
+      "id": "pay",
+      "label": "Pay for the proper work. (20 crowns)",
+      "text": "You pay twenty crowns. The cobbler seats the short nails and makes {brother} walk to the door. Nothing flaps. Your man returns with a small criticism of the fit and is offered the box of longer nails. He puts his weight on the sound sole and leaves.",
+      "effects": [
+        {
+          "id": "lose_crowns_small"
+        }
+      ]
+    },
+    {
+      "id": "leave",
+      "label": "Leave it for now.",
+      "text": "{brother} takes the shoe back. The cobbler gives him room to lace it without offering a lower price. Outside, the companion asks what the repair cost. The sole opens with the next step. Your man tells him that advice was free and equally useful.",
+      "effects": []
+    }
+  ],
+  "template": "shoe_nails",
+  "tone": "mundane",
+  "length": "short",
+  "review": {
+    "brief": "The Short Nails",
+    "status": "sampled",
+    "reviewer": "Codex editorial rewrite, 2 November 2026",
+    "notes": "Revised from the 2 November full-library assessment. Source and rendered checks are recorded in the new delivery receipt; historical R6 reviews do not certify these words. Human taste remains separate."
+  }
+}

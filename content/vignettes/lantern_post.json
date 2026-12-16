@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_lantern_post",
+  "title": "A Light for the Latecomers",
+  "image": "gfx/ui/events/ne_081_watchman_dawn.png",
+  "rarity": "uncommon",
+  "family": "watch_routine",
+  "tags": [
+    "camp",
+    "watch",
+    "morning"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 11,
+    "minimum_roster": 4,
+    "terrain": "forest",
+    "time": "night",
+    "location": "wilderness"
+  },
+  "participants": [
+    {
+      "id": "seated",
+      "query": "any"
+    },
+    {
+      "id": "relief",
+      "query": "any",
+      "backgrounds": [
+        "background.militia"
+      ]
+    }
+  ],
+  "text": [
+    "lantern_post_opening",
+    "lantern_post_decision"
+  ],
+  "choices": [
+    {
+      "id": "stay",
+      "label": "Leave the light showing until they come in.",
+      "text": "{seated} hangs the lantern high. {relief} moves outside its glow and watches the slope.\n\nThe two men return with a branch between them. One points up at the light and thanks whoever raised it. {relief} helps lower the branch, then covers the lantern before they have finished untying it.",
+      "effects": []
+    },
+    {
+      "id": "now",
+      "label": "Screen it. Send him to guide them back.",
+      "text": "{relief} screens the lantern while you send {seated} along the path, calling for the woodcutters.\n\nHe meets them at the bend and comes back helping with their branch. They complain that someone should have told them the light would be covered. {relief} takes one end of the wood and says they should come in before dark next time.",
+      "effects": []
+    }
+  ],
+  "template": "lantern_post",
+  "tone": "mundane",
+  "length": "short",
+  "review": {
+    "brief": "A visible guiding light competes with camp concealment while two foragers are actually introduced in the scene. Replaces repeated lantern/oil/relief ownership; minimum cast4 is explicit.",
+    "status": "sampled",
+    "reviewer": "Codex editorial revision; independent root review pending",
+    "notes": "Complete prompt and both outcomes rewritten from the implementation candidate. Native acceptance and human taste remain unclaimed."
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_stage1_stranger_by_the_road",
+  "state_prefix": "NEStage1.Stranger",
+  "title": "The Stranger by the Road",
+  "image": "gfx/ui/events/ne_stranger.png",
+  "weight": 30,
+  "text": "A traveller sits on a stone beside the road, one boot off and a strip of filthy cloth tied around his calf. He tries to stand when the company approaches. The attempt ends with him back on the stone, pretending he only meant to reach his boot.\n\nHe calls himself Anselm. His last employer left him with a wound instead of his wages, he says. He has a little money, no weapon and no wish to discover how far he can crawl before dark. If you can spare clean dressings, he will earn their cost under your banner. One of your men looks at the leg and says he ought to begin by earning a better bandage.",
+  "conditions": [
+    {
+      "type": "Once"
+    },
+    {
+      "type": "MinimumDay",
+      "day": 2
+    },
+    {
+      "type": "Unpaused"
+    },
+    {
+      "type": "Travelling"
+    },
+    {
+      "type": "CompanyPresent"
+    },
+    {
+      "type": "NotOrigin",
+      "origin": "manhunters"
+    }
+  ],
+  "actors": [
+    {
+      "id": "robber",
+      "select": {
+        "type": "FirstWithoutTrait",
+        "trait": "ruthless",
+        "fallback": true
+      }
+    }
+  ],
+  "choices": [
+    {
+      "id": "Help",
+      "outcome": "helped",
+      "label": "Help him. Spend 2 medicine and recruit him.",
+      "text": "You have the old binding cut away and spend two medicine cleaning and dressing the wound. Anselm grips the stone while the work is done. He has enough sense to keep his promises short until it is over.\n\nHe gets his boot on with another man's help. When the baggage moves, he asks where to march. You put him beside the spare packs until his leg is sound. He tests their weight, then asks whether they are always this full. A brother tells him to enjoy the light day.",
+      "close": "Welcome to the company.",
+      "requires": [
+        {
+          "type": "Medicine",
+          "amount": 2
+        },
+        {
+          "type": "RosterRoom"
+        }
+      ],
+      "effects": [
+        {
+          "type": "SpendMedicine",
+          "amount": 2
+        },
+        {
+          "type": "Recruit",
+          "actor": "stranger",
+          "background": "roadside_stranger",
+          "name": "Anselm",
+          "title": "the Roadside Stranger"
+        },
+        {
+          "type": "CharacterFlag",
+          "actor": "stranger",
+          "key": "NEStage1.Rescued",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "Rob",
+      "outcome": "robbed",
+      "label": "Rob him. Take 150 crowns.",
+      "text": "Your man takes the traveller's purse while its owner struggles to stand. There are a hundred and fifty crowns inside, counted into little folds in the leather. Anselm calls it his passage home. The brother carrying it says the road will still be there.\n\nYou hear the traveller swearing after the company has passed him. The man with the purse does not look back. When he rejoins the column, he has stopped explaining why he took it.",
+      "close": "Keep moving.",
+      "requires": [
+        {
+          "type": "HasActor",
+          "actor": "robber"
+        }
+      ],
+      "effects": [
+        {
+          "type": "AddCrowns",
+          "amount": 150
+        },
+        {
+          "type": "AddTrait",
+          "actor": "robber",
+          "trait": "ruthless"
+        },
+        {
+          "type": "CharacterFlag",
+          "actor": "robber",
+          "key": "NEStage1.RobbedStranger",
+          "value": true
+        }
+      ]
+    },
+    {
+      "id": "Leave",
+      "outcome": "left",
+      "label": "Leave him and continue travelling.",
+      "text": "You order the company on. Anselm calls after the last few men, then falls quiet. At the bend you can still see him trying to pull his boot over the dressing. A brother asks how far it is to the next village. You give him the distance. He looks back once before settling his pack.",
+      "close": "Onward.",
+      "requires": [],
+      "effects": []
+    }
+  ],
+  "pack": "Backgrounds"
+}

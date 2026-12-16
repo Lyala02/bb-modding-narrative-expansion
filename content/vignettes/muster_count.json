@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "id": "event.ne_vignette_muster_count",
+  "title": "Before the Column Moves",
+  "image": "gfx/ui/events/ne_081_muster_name.png",
+  "rarity": "common",
+  "family": "orders",
+  "tags": [
+    "camp",
+    "march",
+    "order"
+  ],
+  "cooldown_days": 28,
+  "maximum_occurrences": 1,
+  "requirements": {
+    "minimum_day": 11,
+    "minimum_roster": 3,
+    "terrain": "any",
+    "time": "day",
+    "location": "wilderness"
+  },
+  "participants": [
+    {
+      "id": "knight",
+      "query": "any",
+      "backgrounds": [
+        "background.hedge_knight"
+      ]
+    },
+    {
+      "id": "counter",
+      "query": "any"
+    }
+  ],
+  "text": [
+    "muster_count_opening",
+    "muster_count_decision"
+  ],
+  "choices": [
+    {
+      "id": "wait",
+      "label": "Finish the count before we move.",
+      "text": "The last names are called. A man steps out fastening his belt and gives an answer considerably louder than required. {counter} closes the book. The knight asks whether everyone has permission to breathe now. Nobody volunteers to count that.",
+      "effects": []
+    },
+    {
+      "id": "move",
+      "label": "Start moving. Finish from the wagon.",
+      "text": "{counter} climbs aboard and calls over the wheels. The hidden man answers before the knight can declare him absent. You wait for him to catch up. The knight has already taken the front. The counter asks you to tell him earlier next time if his book is expected to march.",
+      "effects": []
+    }
+  ],
+  "template": "muster_count",
+  "tone": "mundane",
+  "length": "short",
+  "review": {
+    "brief": "A knight's impatience competes with a complete muster. The second role is a company counter, not a required militia specialist; the missing man is introduced and minimum cast3 is explicit.",
+    "status": "sampled",
+    "reviewer": "Codex editorial rewrite, 2 November 2026",
+    "notes": "Revised from the 2 November full-library assessment. Source and rendered checks are recorded in the new delivery receipt; historical R6 reviews do not certify these words. Human taste remains separate."
+  }
+}
